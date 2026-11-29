@@ -5,6 +5,9 @@ DIST=sys.argv[1]; LANG=sys.argv[2]
 def nums(path):
     s=open(path).read()
     m=re.search(r'<main\b.*?</main>',s,re.S); s=m.group(0) if m else s
+    # PeptidProfi authorised a German-only offer. Its numbers are verified by verify-peptidprofi.py.
+    if os.path.relpath(path, DIST) == os.path.join('de', 'vendors', 'peptidprofi', 'index.html'):
+        s=re.sub(r'<section\b[^>]*\bid="peptidprofi-partner"[^>]*>.*?</section>', ' ', s, flags=re.S)
     s=re.sub(r'<script\b.*?</script>|<style\b.*?</style>',' ',s,flags=re.S)
     s=re.sub(r'<[^>]+>',' ',s); s=html.unescape(s)
     s=s.replace('\u00a0',' ').replace('\u202f',' ')

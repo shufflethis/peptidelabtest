@@ -13,6 +13,7 @@ import CompareBox from '../components/CompareBox.astro';
 import FAQ from '../components/FAQ.astro';
 import RelatedLinks from '../components/RelatedLinks.astro';
 import Disclosure from '../components/Disclosure.astro';
+import { AFFILIATE_CONFIG } from '../data/affiliates';
 import { VENDORS } from '../data/vendors';
 import {
   publicVendorRank, isPartner, shopHref, productHref, REL_SPONSORED, codeInfo, alternativesFor, shopPairsFor,
@@ -33,6 +34,9 @@ const nm = shopShort(v.name);
 const partner = isPartner(v.slug);
 const href = shopHref(v.slug);
 const code = codeInfo(v.slug, true);
+// Written exception names the German review. Leave all shared affiliate placements disabled.
+const reviewConfig = lang === 'de' && slug === 'peptidprofi' ? AFFILIATE_CONFIG.peptidprofi : undefined;
+const reviewOffer = reviewConfig?.promoCode && reviewConfig.affiliateUrl && reviewConfig.discountPercent ? reviewConfig : undefined;
 const rank = publicVendorRank(v.slug);
 const st = v.coaStats;
 const labs = v.testingLabs.map((l) => l.replace(/\s*\(.*\)\s*$/, ''));
@@ -82,7 +86,9 @@ const legitShort = [
 ].join(' ');
 
 const codeAnswer =
-  code.kind === 'code'
+  reviewOffer
+    ? 'Das Leserangebot und seine Bedingungen stehen oben im Abschnitt „PeptidProfi-Leserangebot“.'
+    : code.kind === 'code'
     ? t(lang, 'v.codeYes', { shop: v.name, code: code.code, site: SITE_NAME, pct: code.percent ? ` (${t(lang, 'c.forPct', { n: code.percent })})` : '' })
     : code.kind === 'link-only'
       ? t(lang, 'v.codeLinkOnly', { shop: v.name })
@@ -166,7 +172,7 @@ const related = [
           <div class="flex flex-wrap items-center gap-2 text-sm text-slate-700">
             <span class="chip bg-white ring-1 ring-slate-300 text-slate-800"><Icon name="map-pin" class="w-4 h-4" />{v.region} · {v.originCountry}</span>
             <VerifyBadge level={vendorVerify(v)} text={st.opened ? t(lang, 'c.portalOf', { p: st.portalVerified, o: st.opened }) : undefined} />
-            {partner ? <span class="chip bg-teal-50 text-teal-900 ring-1 ring-teal-300">{t(lang, 'v.partnerChip')}</span> : <span class="chip bg-slate-100 text-slate-700 ring-1 ring-slate-300">{t(lang, 'v.notPartnerChip')}</span>}
+            {partner || reviewOffer ? <span class="chip bg-teal-50 text-teal-900 ring-1 ring-teal-300">{t(lang, 'v.partnerChip')}</span> : <span class="chip bg-slate-100 text-slate-700 ring-1 ring-slate-300">{t(lang, 'v.notPartnerChip')}</span>}
           </div>
           <h1 class="h1 mt-4">{h1}</h1>
           <p class="lead mt-4" data-answer>{intro}</p>
@@ -182,7 +188,15 @@ const related = [
             </div>
           </div>
           {partner && code.kind !== 'none' && <CodeBadge slug={v.slug} onOwnPage size="md" />}
-          {href ? (
+          {reviewOffer ? (
+            <section id="peptidprofi-partner" aria-labelledby="peptidprofi-partner-title" class="space-y-3 rounded-xl border border-teal-200 bg-teal-50/60 p-4">
+              <h2 id="peptidprofi-partner-title" class="font-semibold text-slate-900">PeptidProfi-Leserangebot</h2>
+              <p class="text-sm text-slate-700">{reviewOffer.discountPercent} % Rabatt mit <code class="font-mono font-bold text-teal-900">{reviewOffer.promoCode}</code>. Es gelten die Bedingungen des Anbieters.</p>
+              <button type="button" data-copy={reviewOffer.promoCode} class="btn-ghost w-full" aria-label={`Code ${reviewOffer.promoCode} kopieren`}><Icon name="copy" class="w-4 h-4" />Code kopieren</button>
+              <p class="text-sm text-slate-700">Werbung / Affiliate-Link: Bei einem Kauf über diesen Link können wir eine Provision erhalten. Nur für Forschungszwecke.</p>
+              <a href={reviewOffer.affiliateUrl} rel={REL_SPONSORED} target="_blank" class="btn-primary w-full">Zu PeptidProfi <Icon name="external-link" class="w-4 h-4" /></a>
+            </section>
+          ) : href ? (
             <>
               <a href={href} rel={REL_SPONSORED} target="_blank" class="btn-primary w-full">{t(lang, 'c.visit', { shop: nm })} <Icon name="external-link" class="w-4 h-4" /></a>
               <a href="#lab-reports" class="btn-ghost w-full">{t(lang, 'c.seeReports')}</a>
@@ -363,7 +377,9 @@ const related = [
       {code.kind === 'link-only' && (
         <p class="text-slate-700 max-w-[70ch]">{t(lang, 'v.codeLinkOnlyP', { shop: v.name })} <a href={L('/discount-codes/')} class="text-link">{t(lang, 'v.codeShopsWith')}</a></p>
       )}
-      {code.kind === 'none' && (
+      {reviewOffer ? (
+        <p class="text-slate-700 max-w-[70ch]">Den Leser-Code und den gekennzeichneten Partnerlink finden Sie im <a href="#peptidprofi-partner" class="text-link">PeptidProfi-Leserangebot</a>.</p>
+      ) : code.kind === 'none' && (
         <p class="text-slate-700 max-w-[70ch]">{t(lang, 'v.codeNoneP', { shop: v.name })} <a href={L('/discount-codes/')} class="text-link">{t(lang, 'v.codeCompare')}</a></p>
       )}
     </section>
