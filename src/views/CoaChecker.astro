@@ -45,15 +45,15 @@ const related = [
   <PageHero lang={lang} crumbs={crumbs} title={t(lang, 'chk.h1')} eyebrow={t(lang, 'chk.eyebrow')} intro={t(lang, 'chk.intro', V)} checked={COA_REVIEW_COVERAGE.latest} />
   <div class="wrap mt-12 space-y-14">
     <section class="card p-5 sm:p-6 max-w-4xl">
-      <form id="coa-form" class="grid gap-4 sm:grid-cols-[1fr_1.4fr_auto] sm:items-end" novalidate>
-        <label class="grid gap-1.5"><span class="font-semibold text-slate-900">{t(lang, 'chk.shopLabel')}</span>
-          <select id="coa-shop" class="min-h-[44px] rounded-xl border border-slate-300 bg-white px-3 text-slate-900">
+      <form id="coa-form" class="grid grid-cols-1 gap-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)_auto] sm:items-end" novalidate>
+        <label class="grid min-w-0 gap-1.5"><span class="font-semibold text-slate-900">{t(lang, 'chk.shopLabel')}</span>
+          <select id="coa-shop" class="min-h-[44px] w-full min-w-0 max-w-full rounded-xl border border-slate-300 bg-white px-3 text-slate-900">
             <option value="">{t(lang, 'chk.anyShop')}</option>
             {shops.map((s) => <option value={s.slug}>{s.name}</option>)}
           </select>
         </label>
-        <label class="grid gap-1.5"><span class="font-semibold text-slate-900">{t(lang, 'chk.idLabel')}</span>
-          <input id="coa-id" type="text" autocomplete="off" spellcheck="false" class="min-h-[44px] rounded-xl border border-slate-300 bg-white px-3 text-slate-900" />
+        <label class="grid min-w-0 gap-1.5"><span class="font-semibold text-slate-900">{t(lang, 'chk.idLabel')}</span>
+          <input id="coa-id" type="text" autocomplete="off" spellcheck="false" class="min-h-[44px] w-full min-w-0 max-w-full rounded-xl border border-slate-300 bg-white px-3 text-slate-900" />
         </label>
         <button type="submit" class="btn-primary">{t(lang, 'chk.button')}</button>
       </form>
