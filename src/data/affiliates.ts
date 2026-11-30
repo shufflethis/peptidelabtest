@@ -129,14 +129,26 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'limitless-life-nootropics': {
     slug: 'limitless-life-nootropics',
     baseUrl: 'https://www.limitlesslifenootropics.com/',
-    affiliateUrl: 'https://www.limitlesslifenootropics.com/?ref=peptidelabindex',
+    // Approved 2026-11-25, 15% commission. Await the account-specific Everflow link and editorial placement confirmation.
+    affiliateUrl: '',
     isApproved: false,
     hasProgram: true,
     network: 'In-House',
-    signupUrl: 'https://limitlesslifenootropics.com/contact-us/',
+    signupUrl: 'https://limitlessbiotech.everflowclient.io/',
     promoCode: 'LABINDEX',
     discountPercent: 15,
     discountNote: '15% OFF eligible items',
+    codeOnlyOnVendorPage: true,
+  },
+  'forge-performance-co': {
+    slug: 'forge-performance-co',
+    baseUrl: 'https://forgeperformanceco.com/',
+    // LABINDEX (10% for readers) has been offered, not issued. Await account setup, the tracking link and reviewed terms.
+    affiliateUrl: '',
+    isApproved: false,
+    hasProgram: true,
+    network: 'In-House',
+    codeOnlyOnVendorPage: true,
   },
   'onyx-peptides': {
     slug: 'onyx-peptides',
