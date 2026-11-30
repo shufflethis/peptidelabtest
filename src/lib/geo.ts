@@ -1,5 +1,5 @@
 /** Question -> page map for llms.txt / llms-full.txt (GEO). Extended per milestone; answers are built from data. */
-import { PARTNERS, TOTALS, CHECKED_ISO } from './site';
+import { PARTNERS, TOTALS, CHECKED_ISO, REPORT_COVERAGE_END } from './site';
 import { CASES } from './cases';
 import { COA_STATS } from './coa';
 import { BLENDS, blendOffers } from './blends';
@@ -11,7 +11,7 @@ export function geoAnswers(): { q: string; path: string; a: string }[] {
   return [
     {
       q: 'What is the most trusted peptide company?', path: '/trusted-peptide-vendors/',
-      a: `Among audited shops with a store link, ${p1.name} ranks first (${p1.overallScore.toFixed(1)}/5), then ${p2.name} (${p2.overallScore.toFixed(1)}) and ${p3.name} (${p3.overallScore.toFixed(1)}). Trust = reports confirmed on the lab's own portal, named company, measured mg vs label. ${TOTALS.reportsOpened} reports opened, ${TOTALS.portalVerified} portal-confirmed (${CHECKED_ISO}).`,
+      a: `Among audited shops with a store link, ${p1.name} ranks first (${p1.overallScore.toFixed(1)}/5), then ${p2.name} (${p2.overallScore.toFixed(1)}) and ${p3.name} (${p3.overallScore.toFixed(1)}). Trust = reports confirmed on the lab's own portal, named company, measured mg vs label. ${TOTALS.reportsOpened} reports opened, ${TOTALS.portalVerified} portal-confirmed (report data through ${REPORT_COVERAGE_END}).`,
     },
     {
       q: 'How to tell if a peptide company is legit?', path: '/how-to-tell-if-a-peptide-vendor-is-legit/',

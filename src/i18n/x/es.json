@@ -40,7 +40,7 @@
     "crumb": "Tiendas fiables",
     "h1": "Las tiendas de péptidos más fiables de {year}",
     "eyebrow": "Ranking de confianza",
-    "intro": "{top} ocupa el primer puesto entre las tiendas analizadas con enlace (puntuación {topScore} de 5), seguida de {second} ({secondScore}) y {third} ({thirdScore}). El {date} abrimos {reports} informes de laboratorio de {withReports} tiendas; {portal} se pudieron confirmar en el portal del propio laboratorio.",
+    "intro": "{top} ocupa el primer puesto entre las tiendas analizadas con enlace (puntuación {topScore} de 5), seguida de {second} ({secondScore}) y {third} ({thirdScore}). Hasta el {date} abrimos {reports} informes de laboratorio de {withReports} tiendas; {portal} se pudieron confirmar en el portal del propio laboratorio.",
     "statShops": "Tiendas analizadas",
     "statReports": "Informes abiertos",
     "statPortal": "Confirmados en el portal",
@@ -843,12 +843,12 @@
     "videoCaption": "Vídeo de datos sin sonido, unos 30 segundos. Texto en pantalla en inglés; la transcripción completa en español está debajo.",
     "transcriptH": "Transcripción del vídeo",
     "vLab": "{lab} {p} de {o}",
-    "v1": "Auditoría documental, datos revisados el {date}: ¿cuántos informes de laboratorio de péptidos están realmente verificados? Todas las cifras proceden de nuestra auditoría de {shops} tiendas.",
+    "v1": "Auditoría documental, informes revisados hasta el {date}: ¿cuántos informes de laboratorio de péptidos están realmente verificados? Todas las cifras proceden de nuestra auditoría de {shops} tiendas.",
     "v2": "{shops} tiendas auditadas, {opened} informes abiertos, {portal} de ellos confirmados en el portal del propio laboratorio ({pct}). Los otros {copy} solo existen como copia en la web de la tienda.",
     "v3": "Informes por laboratorio, confirmados en el portal sobre los abiertos: {labList}.",
     "v4": "{zero} de {withRep} tiendas que publican informes no tenían ni uno confirmado en el portal del laboratorio. Otras {noRep} tiendas no publicaban ningún informe que pudiéramos abrir.",
     "v5": "Así revisamos un informe: abrimos el informe en la web de la tienda, buscamos la misma clave en el portal del laboratorio y comparamos mg y pureza línea por línea.",
-    "v6": "peptidelabtest.org: {shops} tiendas, {opened} informes de laboratorio y {products} precios por mg comparados. Solo para investigación. Datos revisados el {date}."
+    "v6": "peptidelabtest.org: {shops} tiendas, {opened} informes de laboratorio y {products} precios por mg comparados. Solo para investigación. Informes revisados hasta el {date}."
   },
   "pidx": {
     "title": [

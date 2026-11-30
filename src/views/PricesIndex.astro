@@ -19,7 +19,7 @@ const { lang } = Astro.props;
 const F = fmt(lang);
 const L = (p: string) => lp(lang, p);
 const priced = PRICE_COMPOUNDS.flatMap((c) => offersFor(c)).filter((o) => o.price != null);
-const coverage = reviewCoverage(priced.map((o) => o.vendor));
+const coverage = reviewCoverage(priced.map((o) => ({ reviewedAt: o.product.priceReadAt ?? o.vendor.reviewedAt })));
 const date = coverage ? fmtDateRange(lang, coverage.earliest, coverage.latest) : F.na;
 
 const rows = PRICE_COMPOUNDS.map((c) => {

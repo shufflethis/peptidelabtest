@@ -109,7 +109,7 @@ const faqs = [
   { q: t(lang, 'v.fqShip', V), a: t(lang, 'v.faShip', { ships: v.shipsTo, dispatch: v.dispatchSummary }) },
   ...(cheapest ? [{
     q: t(lang, 'v.fqPrice', V),
-    a: [t(lang, 'v.faPrice', { ...V, p: F.perMg(cheapest.pricePerMg, cheapest.currency), product: cheapest.shopProductName, mg: F.mg(cheapest.vialMg) }),
+    a: [t(lang, 'v.faPrice', { ...V, date: fmtDate(lang, cheapest.priceReadAt ?? v.reviewedAt), p: F.perMg(cheapest.pricePerMg, cheapest.currency), product: cheapest.shopProductName, mg: F.mg(cheapest.vialMg) }),
       v.pricesExcludeVat ? t(lang, 'v.pricesExVat') : ''].filter(Boolean).join(' '),
   }] : []),
 ];
@@ -159,7 +159,7 @@ const related = [
   ...Array.from(new Set(reports.map((r) => labKeyOf(r.lab)?.slug).filter(Boolean))).map((s) => ({ href: L(`/labs/${s}/`), label: t(lang, 'v.relLab', { lab: labKeyOf(reports.find((r) => labKeyOf(r.lab)?.slug === s)!.lab)!.name }), sub: t(lang, 'v.relLabSub') })),
   { href: L(v.region === 'EU' ? '/vendors/europe/' : '/vendors/usa/'), label: t(lang, v.region === 'EU' ? 'v.relEu' : 'v.relUs') },
   // English-only page: linked from English vendor pages of shops that list GHK-Cu.
-  ...(lang === 'en' && v.products.some((p) => p.compound === 'ghk-cu') ? [{ href: '/ghk-cu-powder/', label: 'GHK-Cu powder vs vials: price per mg', sub: `${nm} vs other shops, list and sale price` }] : []),
+  ...(lang === 'en' && v.products.some((p) => p.compound === 'ghk-cu') ? [{ href: '/ghk-cu-powder/', label: 'GHK-Cu powder vs vials: price per mg', sub: 'Compare list and sale prices across shops' }] : []),
 ];
 ---
 
@@ -304,7 +304,7 @@ const related = [
                       <td class="num">{r.measuredMg != null && r.labelMg != null ? `${F.raw(r.measuredMg)} / ${F.raw(r.labelMg)}` : t(lang, 'v.notStated')}{fp != null && <span class="sub">{t(lang, 'v.ofLabel', { p: F.pct(fp) })}</span>}</td>
                       <td class="num">{r.purityPercent != null ? F.raw(r.purityPercent) : r.purityLowerBoundPercent != null && r.purityComparator ? `${r.purityComparator}${F.raw(r.purityLowerBoundPercent)}` : F.na}</td>
                       <td class="min-w-[10rem]">{r.lab}<span class="sub">{r.testDate || t(lang, 'v.dateNotPublished')}</span></td>
-                      <td>{r.verifiable ? t(lang, 'c.vb.portal') : t(lang, 'v.shopHosted')}</td>
+                      <td>{r.verifiable ? t(lang, 'c.vb.portal') : t(lang, 'v.shopHosted')}{r.reportReadAt && <time class="sub" datetime={r.reportReadAt}>{t(lang, 'xc.checked', { date: fmtDate(lang, r.reportReadAt) })}</time>}</td>
                       <td class="min-w-[16rem] max-w-[22rem]">{r.reportId && <code class="font-mono text-sm text-slate-900">{r.reportId}</code>}<span class="sub mono-url">{r.url}</span></td>
                     </tr>
                   );
@@ -349,7 +349,7 @@ const related = [
                         <span class="sub">{p.shopProductName}{p.inStock === false ? ` (${t(lang, 'c.pt.outOfStock')})` : ''}</span>
                       </td>
                       <td class="num" data-v={p.vialMg ?? ''}>{p.vialMg != null ? F.raw(p.vialMg) : F.na}</td>
-                      <td class="num" data-v={price ?? ''}>{F.money(price, p.currency)}{onSale && <span class="sub"><s>{F.money(p.price, p.currency)}</s></span>}</td>
+                      <td class="num" data-v={price ?? ''}>{F.money(price, p.currency)}{onSale && <span class="sub"><s>{F.money(p.price, p.currency)}</s></span>}{p.priceReadAt && <time class="sub" datetime={p.priceReadAt}>{t(lang, 'xc.checked', { date: fmtDate(lang, p.priceReadAt) })}</time>}</td>
                       <td class="num font-semibold" data-v={p.pricePerMg ?? ''}>{F.perMg(p.pricePerMg, p.currency)}</td>
                       <td>{rep ? (rep.verifiable ? t(lang, 'c.pt.yesPortal') : t(lang, 'c.pt.yesShop')) : t(lang, 'c.pt.noReport')}</td>
                       {partner && <td>{ph && <a href={ph} rel={REL_SPONSORED} target="_blank" class="text-link whitespace-nowrap">{t(lang, 'v.viewProduct')}</a>}</td>}

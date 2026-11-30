@@ -1,5 +1,5 @@
 /** Home-page data video (rendered by docs/agent/video/render.py from audit.json). Numbers in the transcript are computed here from the same data. */
-import { VENDORS_BY_SCORE, TOTALS, CHECKED_ISO, SITE_URL } from './site';
+import { VENDORS_BY_SCORE, TOTALS, REPORT_COVERAGE_END, SITE_URL } from './site';
 import { verifyByLab } from './charts';
 
 export const VIDEO = {
@@ -10,7 +10,7 @@ export const VIDEO = {
   height: 720,
   durationSec: 29.5,
   durationIso: 'PT30S',
-  uploadDate: '2026-11-21',
+  uploadDate: '2026-11-30',
 };
 
 export function videoFacts() {
@@ -26,7 +26,7 @@ export function videoFacts() {
     noRep: TOTALS.shops - withRep.length,
     products: TOTALS.products,
     labs: verifyByLab((p) => p),
-    checked: CHECKED_ISO,
+    checked: REPORT_COVERAGE_END,
   };
 }
 

@@ -5,7 +5,7 @@ import { reviewCoverage } from './site';
 export interface DatasetRow {
   shop: string; shopSlug: string; region: string; compound: string; product: string; vialMg: number | null;
   price: number | null; salePrice: number | null; currency: string; pricePerMg: number | null;
-  labReportOpenedForCompound: boolean; portalVerified: boolean; shopScore: number; reviewedAt: string; pricesExcludeVat: boolean;
+  labReportOpenedForCompound: boolean; portalVerified: boolean; shopScore: number; reviewedAt: string; pricesExcludeVat: boolean; priceReadAt: string; stockReadAt: string | null;
 }
 
 export const DATASET: DatasetRow[] = VENDORS.flatMap((v) =>
@@ -16,16 +16,16 @@ export const DATASET: DatasetRow[] = VENDORS.flatMap((v) =>
       price: p.price, salePrice: p.salePrice, currency: p.currency, pricePerMg: p.pricePerMg,
       labReportOpenedForCompound: reps.length > 0, portalVerified: reps.some((c) => c.verifiable),
       shopScore: v.overallScore, reviewedAt: v.reviewedAt,
-      pricesExcludeVat: v.pricesExcludeVat === true,
+      pricesExcludeVat: v.pricesExcludeVat === true, priceReadAt: p.priceReadAt ?? v.reviewedAt, stockReadAt: p.stockReadAt ?? null,
     };
   }),
 );
 
-export const DATASET_REVIEW_COVERAGE = reviewCoverage(DATASET);
+export const DATASET_REVIEW_COVERAGE = reviewCoverage(DATASET.map((r) => ({ reviewedAt: r.priceReadAt })));
 
 export const DATASET_COLUMNS: (keyof DatasetRow)[] = [
   'shop', 'shopSlug', 'region', 'compound', 'product', 'vialMg', 'price', 'salePrice', 'currency', 'pricePerMg',
-  'labReportOpenedForCompound', 'portalVerified', 'shopScore', 'reviewedAt', 'pricesExcludeVat',
+  'labReportOpenedForCompound', 'portalVerified', 'shopScore', 'reviewedAt', 'pricesExcludeVat', 'priceReadAt', 'stockReadAt',
 ];
 
 export function toCsv(): string {

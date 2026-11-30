@@ -687,7 +687,7 @@
     "fqShip": "Où {shop} livre-t-elle ?",
     "faShip": "Livraison : {ships}. Expédition : {dispatch}.",
     "fqPrice": "{shop} est-elle chère ?",
-    "faPrice": "Le {date}, nous avons relevé {n} prix affichés. Le prix au mg le plus bas était de {p} pour {product} ({mg}). Ce sont des prix catalogue, sans code.",
+    "faPrice": "Le prix au mg le plus bas relevé était de {p} pour {product} ({mg}), consulté le {date}. Aucun code n’a été appliqué.",
     "reviewName": "{shop} : avis et test {year}",
     "relPair": "Données d'audit face à face",
     "relPriceA": "Comparatif des prix de {c}",
@@ -1360,7 +1360,9 @@
       "portalVerified": "Au moins un de ces rapports a été trouvé sur le portail du laboratoire",
       "shopScore": "Note d'audit 0-5",
       "reviewedAt": "Date de vérification de la boutique",
-      "pricesExcludeVat": "Indique si le prix affiché est hors TVA"
+      "pricesExcludeVat": "Indique si le prix affiché est hors TVA",
+      "priceReadAt": "Date de relevé du prix",
+      "stockReadAt": "Date du contrôle de disponibilité, si enregistrée séparément"
     },
     "notesH": "Remarques",
     "notes": [

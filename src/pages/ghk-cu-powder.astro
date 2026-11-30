@@ -79,7 +79,7 @@ const byCur = (cur: string) => rows.filter((r) => r.p.currency === cur);
 const sizes = Array.from(new Set(rows.map((r) => r.mg))).sort((a, b) => a - b);
 const MAIN = [50, 100].filter((s) => sizes.includes(s));
 const shopsN = new Set(rows.map((r) => r.v.slug)).size;
-const readDates = rows.map((r) => r.v.reviewedAt).sort();
+const readDates = rows.map((r) => r.p.priceReadAt ?? r.v.reviewedAt).sort();
 const dateRange = readDates.length ? fmtDateRange(lang, readDates[0], readDates[readDates.length - 1]) : F.na;
 const checkedAt = readDates[readDates.length - 1];
 
@@ -258,7 +258,7 @@ const colorKey = { accent: 'Shop with an opened GHK-Cu lab report', other: 'No G
                     <td class="num" data-v={String(r.listPerMg)}>{F.perMg(r.listPerMg, cur)}</td>
                     <td class="min-w-[11rem]"><VerifyBadge level={repLevel(r)} text={repLabel(r)} /></td>
                     <td class="num" data-v={String(r.v.overallScore)}>{F.score(r.v.overallScore)}</td>
-                    <td class="whitespace-nowrap text-sm text-slate-700">{fmtDate(lang, r.v.reviewedAt)}</td>
+                    <td class="whitespace-nowrap text-sm text-slate-700">{fmtDate(lang, r.p.priceReadAt ?? r.v.reviewedAt)}</td>
                   </tr>
                 ))}
               </tbody>

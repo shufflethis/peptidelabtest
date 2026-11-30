@@ -685,7 +685,7 @@
     "fqShip": "Wohin liefert {shop}?",
     "faShip": "Lieferung nach: {ships}. Versand: {dispatch}.",
     "fqPrice": "Wie teuer ist {shop}?",
-    "faPrice": "Wir haben am {date} {n} gelistete Preise erfasst. Der günstigste Preis pro mg lag bei {p} für {product} ({mg}). Es sind Listenpreise ohne Code.",
+    "faPrice": "Der niedrigste erfasste Preis pro mg lag bei {p} für {product} ({mg}), abgelesen am {date}. Kein Code eingerechnet.",
     "reviewName": "{shop} Test & Erfahrungen {year}",
     "relPair": "Audit-Daten im direkten Vergleich",
     "relPriceA": "{c} Preisvergleich",
@@ -1358,7 +1358,9 @@
       "portalVerified": "Mindestens ein solcher Bericht fand sich im Laborportal",
       "shopScore": "Audit-Score 0-5",
       "reviewedAt": "Datum der Prüfung des Shops",
-      "pricesExcludeVat": "Ob der angegebene Preis ohne Mehrwertsteuer ist"
+      "pricesExcludeVat": "Ob der angegebene Preis ohne Mehrwertsteuer ist",
+      "priceReadAt": "Datum der Preisprüfung",
+      "stockReadAt": "Datum der Bestandsprüfung, sofern separat erfasst"
     },
     "notesH": "Hinweise",
     "notes": [

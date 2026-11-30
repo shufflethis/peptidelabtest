@@ -1,12 +1,13 @@
 /**
  * M6 price index: median listed price per mg per compound, EUR and USD kept separate (no conversion).
  * Source = every product in audit.json with a price per mg (sale price if listed, else list price, / vial mg),
- * read on the shop's audit date. Other currencies (PLN) are excluded. One edition per month: the current
+ * read on the product price date (or original shop audit date). Other currencies (PLN) are excluded. One edition per month: the current
  * edition is computed from audit.json; earlier editions are frozen in src/data/priceIndexHistory.json
  * (append the previous month's rows there before refreshing audit.json for a new month).
  */
 import { PRICE_COMPOUNDS, offersFor, compoundShort, median, CHECKED_ISO } from './site';
 import HISTORY from '../data/priceIndexHistory.json';
+import { VENDORS } from '../data/vendors';
 
 export const INDEX_CURRENCIES = ['EUR', 'USD'] as const;
 export type IndexCur = (typeof INDEX_CURRENCIES)[number];
@@ -14,7 +15,7 @@ export type IndexCur = (typeof INDEX_CURRENCIES)[number];
 export interface IndexCell { median: number; min: number; max: number; offers: number; shops: number; readFrom: string; readTo: string }
 export interface IndexRow { month: string; compound: string; name: string; cells: Partial<Record<IndexCur, IndexCell>> }
 
-export const INDEX_MONTH = CHECKED_ISO.slice(0, 7);
+export const INDEX_MONTH = [CHECKED_ISO, ...VENDORS.flatMap(v => v.products.flatMap(p => p.priceReadAt ? [p.priceReadAt] : []))].sort().slice(-1)[0].slice(0, 7);
 
 const r3 = (n: number) => Math.round(n * 1000) / 1000;
 
@@ -25,7 +26,7 @@ export const INDEX_ROWS: IndexRow[] = PRICE_COMPOUNDS.map((c) => {
     const xs = offers.filter((o) => o.currency === cur);
     if (!xs.length) continue;
     const v = xs.map((o) => o.perMg as number);
-    const dates = xs.map((o) => o.vendor.reviewedAt).sort();
+    const dates = xs.map((o) => o.product.priceReadAt ?? o.vendor.reviewedAt).sort();
     cells[cur] = {
       median: r3(median(v) as number), min: Math.min(...v), max: Math.max(...v), offers: xs.length,
       shops: new Set(xs.map((o) => o.vendor.slug)).size, readFrom: dates[0], readTo: dates[dates.length - 1],
