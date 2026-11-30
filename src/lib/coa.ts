@@ -3,7 +3,7 @@ import { VENDORS } from '../data/vendors';
 import { fillPct, labKeyOf, reviewCoverage, AUDIT_COVERAGE } from './site';
 
 export const ALL_REPORTS = VENDORS.flatMap((v) => v.coaExamples.map((report) => ({ vendor: v, report, pct: fillPct(report) })));
-export const COA_REVIEW_COVERAGE = reviewCoverage(ALL_REPORTS.map(({ vendor }) => vendor)) ?? AUDIT_COVERAGE;
+export const COA_REVIEW_COVERAGE = reviewCoverage(ALL_REPORTS.map(({ vendor, report }) => ({ reviewedAt: report.reportReadAt ?? vendor.reviewedAt }))) ?? AUDIT_COVERAGE;
 const withPct = ALL_REPORTS.filter((r) => r.pct != null) as (typeof ALL_REPORTS[number] & { pct: number })[];
 const pur = ALL_REPORTS.map((r) => r.report.purityPercent).filter((x): x is number => x != null);
 

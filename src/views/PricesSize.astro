@@ -21,7 +21,7 @@ const L = (p: string) => lp(lang, p);
 const short = compoundShort(compound);
 const offers = offersFor(compound, size);
 const priced = offers.filter((o) => o.price != null);
-const coverage = reviewCoverage(priced.map((o) => o.vendor));
+const coverage = reviewCoverage(priced.map((o) => ({ reviewedAt: o.product.priceReadAt ?? o.vendor.reviewedAt })));
 const date = coverage ? fmtDateRange(lang, coverage.earliest, coverage.latest) : F.na;
 const shops = shopsCarrying(compound, size);
 const eu = shops.filter((s) => s.region === 'EU');

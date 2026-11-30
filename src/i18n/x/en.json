@@ -40,7 +40,7 @@
     "crumb": "Most trusted vendors",
     "h1": "Most trusted peptide vendors {year}",
     "eyebrow": "Trust ranking",
-    "intro": "{top} ranks first among the audited shops with a store link (score {topScore} of 5), followed by {second} ({secondScore}) and {third} ({thirdScore}). On {date} we opened {reports} lab reports from {withReports} shops; {portal} of them could be confirmed on the lab's own portal.",
+    "intro": "{top} ranks first among the audited shops with a store link (score {topScore} of 5), followed by {second} ({secondScore}) and {third} ({thirdScore}). Through {date} we opened {reports} lab reports from {withReports} shops; {portal} of them could be confirmed on the lab's own portal.",
     "statShops": "Shops audited",
     "statReports": "Reports opened",
     "statPortal": "Confirmed on lab portal",
@@ -843,12 +843,12 @@
     "videoCaption": "Silent data video, about 30 seconds. On-screen text in English; the full transcript in your language is below.",
     "transcriptH": "Video transcript",
     "vLab": "{lab} {p} of {o}",
-    "v1": "Desk audit, data checked {date}: how many peptide lab reports are really verified? All figures come from our own audit of {shops} shops.",
+    "v1": "Desk audit, report data through {date}: how many peptide lab reports are really verified? All figures come from our own audit of {shops} shops.",
     "v2": "{shops} shops audited, {opened} lab reports opened, {portal} of them confirmed on the testing lab's own portal ({pct}). The other {copy} exist only as a copy on the shop's site.",
     "v3": "Reports by testing lab, confirmed on the lab portal out of opened: {labList}.",
     "v4": "{zero} of {withRep} shops that publish reports had not one report confirmed on the lab's portal. {noRep} more shops published no report we could open.",
     "v5": "How we check a report: open the report on the shop site, find the same key on the lab's portal, then compare mg and purity line by line.",
-    "v6": "peptidelabtest.org: {shops} shops, {opened} lab reports and {products} prices per mg compared. Research use only. Data checked {date}."
+    "v6": "peptidelabtest.org: {shops} shops, {opened} lab reports and {products} prices per mg compared. Research use only. Report data through {date}."
   },
   "pidx": {
     "title": [

@@ -19,6 +19,7 @@ export function reviewCoverage(records: readonly { reviewedAt: string }[]) {
   return dates.length ? { earliest: dates[0], latest: dates[dates.length - 1] } : null;
 }
 export const AUDIT_COVERAGE = reviewCoverage(VENDORS) ?? { earliest: CHECKED_ISO, latest: CHECKED_ISO };
+export const REPORT_COVERAGE_END = [AUDIT_COVERAGE.latest, ...VENDORS.flatMap(v => v.coaExamples.flatMap(r => r.reportReadAt ? [r.reportReadAt] : []))].sort().slice(-1)[0];
 /**
  * Social profiles. Empty string = not shown anywhere (footer icons, Organization sameAs).
  * Telegram per language; empty language channels fall back to telegramEn.

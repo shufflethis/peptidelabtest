@@ -4,7 +4,7 @@ export interface CoaExample {
   compound: string; shopProductName: string; labelMg: number | null; measuredMg: number | null;
   purityPercent: number | null; lab: string; reportId: string | null; testDate: string | null;
   purityLowerBoundPercent?: number; purityComparator?: '>' | '≥';
-  url: string; verifiable: boolean;
+  url: string; verifiable: boolean; reportReadAt?: string;
 }
 export interface CoaStats {
   opened: number; portalVerified: number; purityMin: number | null; purityMax: number | null;
@@ -13,6 +13,7 @@ export interface CoaStats {
 export interface VendorProduct {
   compound: string; shopProductName: string; vialMg: number | null; price: number | null;
   currency: string; salePrice: number | null; url: string; inStock: boolean | null; pricePerMg: number | null;
+  priceReadAt?: string; stockReadAt?: string;
 }
 
 export type RegionCode = 'EU' | 'US' | 'GLOBAL';

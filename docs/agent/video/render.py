@@ -8,6 +8,7 @@ All numbers are read from src/data/audit.json (read-only). Lab grouping = LAB_KE
 Fonts: Inter (OFL), docs/agent/video/fonts. Text min 54 px at 1920 width (= 30 px at 1080 width).
 """
 import json, os, re, subprocess, sys
+from datetime import date
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -46,7 +47,8 @@ def load():
     return {
         'shops': len(a), 'opened': opened, 'portal': portal, 'products': sum(len(x['products']) for x in a),
         'withRep': len(with_rep), 'zeroPortal': sum(1 for x in with_rep if x['coaStats']['portalVerified'] == 0),
-        'noRep': len(a) - len(with_rep), 'labs': labs, 'date': '20 Nov 2026',
+        'noRep': len(a) - len(with_rep), 'labs': labs,
+        'date': date.fromisoformat(max([x['readAt'] for x in a] + [c['reportReadAt'] for c in reps if c.get('reportReadAt')])).strftime('%d %b %Y'),
     }
 
 
@@ -210,7 +212,7 @@ class Video:
         c.rect(120, 300, 120 + (dw + 100) * g, 480, TEAL, out, r=20)
         c.text(170, 440, dom, fd, BG, clamp((t - 0.45) / 0.3) * out, under=TEAL)
         c.text(120, 640, f'{v["shops"]} shops · {v["opened"]} lab reports · {v["products"]} prices per mg', font('bold', 64), INK, e(0.7))
-        c.text(120, 740, f'Research use only · data checked {v["date"]}', font('reg', 56), MUTED, e(0.9))
+        c.text(120, 740, f'Research use only · report data through {v["date"]}', font('reg', 56), MUTED, e(0.9))
 
 
 def main():

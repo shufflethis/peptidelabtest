@@ -1052,7 +1052,9 @@
       "portalVerified": "At least one such report was found on the lab portal",
       "shopScore": "Audit score 0-5",
       "reviewedAt": "Date the shop was checked",
-      "pricesExcludeVat": "Whether the listed price excludes VAT"
+      "pricesExcludeVat": "Whether the listed price excludes VAT",
+      "priceReadAt": "Date the price was checked",
+      "stockReadAt": "Date stock status was checked, if recorded separately"
     },
     "notesH": "Notes",
     "notes": [
@@ -1170,7 +1172,7 @@
     "fqShip": "Where does {shop} ship?",
     "faShip": "Ships to: {ships}. Dispatch: {dispatch}.",
     "fqPrice": "How expensive is {shop}?",
-    "faPrice": "We recorded {n} listed prices on {date}. The lowest price per mg was {p} for {product} ({mg}). Prices are list prices without any code.",
+    "faPrice": "The lowest recorded price per mg was {p} for {product} ({mg}), read on {date}. No code was applied.",
     "reviewName": "{shop} review {year}",
     "relPair": "Side-by-side audit data",
     "relPriceA": "{c} price comparison",
