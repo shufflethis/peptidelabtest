@@ -7,6 +7,7 @@ import Disclosure from '../components/Disclosure.astro';
 import { TOTALS, YEAR, faqSchema, LABS_IN_DATA, compoundShort, VENDORS_BY_SCORE } from '../lib/site';
 import { checkerData, COA_REVIEW_COVERAGE } from '../lib/coa';
 import { getLabGuide } from '../data/labGuides';
+import { SITE_BRAND } from '../data/affiliates';
 import { t, tt, td, lp, fmtDate, fmtDateRange, type Lang } from '../i18n';
 import { locLabGuide } from '../i18n/data';
 import { fmt } from '../i18n/format';
@@ -20,16 +21,28 @@ const data = checkerData().map((r) => ({
   cn: compoundShort(r.c), lf: F.mg(r.l), mf: F.mg(r.m),
   pf: r.p != null ? F.rawPct(r.p) : r.pb != null && r.op ? `${r.op}${F.rawPct(r.pb)}` : F.na,
   df: r.d ? fmtDate(lang, r.d) : F.na,
-  rv: L(`/vendors/${r.s}/`), lu: r.lk ? L(`/labs/${r.lk}/`) : null,
+  rv: L(`/vendors/${r.s}/`),
+  rvLab: `${L(`/vendors/${r.s}/`)}#lab-reports`,
+  lu: r.lk ? L(`/labs/${r.lk}/`) : null,
 }));
-const shops = VENDORS_BY_SCORE.filter((v) => v.coaStats.opened > 0).map((v) => ({ slug: v.slug, name: v.name })).sort((a, b) => a.name.localeCompare(b.name));
+const shops = VENDORS_BY_SCORE.filter((v) => v.coaStats.opened > 0)
+  .map((v) => ({ slug: v.slug, name: v.name, href: `${L(`/vendors/${v.slug}/`)}#lab-reports` }))
+  .sort((a, b) => a.name.localeCompare(b.name));
 const V = { reports: TOTALS.reportsOpened, shops: TOTALS.shops, portal: TOTALS.portalVerified, date, year: YEAR };
 const labs = LABS_IN_DATA.map((l) => ({ l, g: locLabGuide(lang, getLabGuide(l.slug)) }));
 const S = {
   short: t(lang, 'chk.short'), okPortal: t(lang, 'chk.okPortal'), okShop: t(lang, 'chk.okShop'), none: t(lang, 'chk.none'), noneP: t(lang, 'chk.noneP', V),
   found: t(lang, 'chk.found'), labs: t(lang, 'chk.labsH'), cols: ['colCompound', 'colLabel', 'colMeasured', 'colPurity', 'colLab', 'colDate', 'colId'].map((k) => t(lang, `chk.${k}`)), url: t(lang, 'chk.colUrl'),
-  review: t(lang, 'xc.readReview', { shop: '{shop}' }),
+  openDossier: t(lang, 'chk.openDossier', { shop: '{shop}' }),
+  allReports: t(lang, 'chk.allReports'),
+  allReportsHref: L('/batch-tracker/'),
+  hitAlert: t(lang, 'chk.hitAlert'),
+  alertEmail: SITE_BRAND.contactEmail,
+  alertOptReports: t(lang, 'chk.alertOptReports'),
+  alertOptTeam: t(lang, 'chk.alertOptTeam'),
+  anyShop: t(lang, 'chk.anyShop'),
 };
+const defaultAlertMailto = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent(`COA update alert (${lang.toUpperCase()}): ${t(lang, 'chk.anyShop')}`)}&body=${encodeURIComponent(`Scope: ${t(lang, 'chk.alertOptReports')}\nShop: ${t(lang, 'chk.anyShop')}\nLanguage: ${lang.toUpperCase()}\n\nPlease notify me when new or corrected COA reports are added.`)}`;
 const faqs = [1, 2, 3].map((i) => ({ q: t(lang, `chk.fq${i}`), a: t(lang, `chk.fa${i}`, V) }));
 const crumbs = [{ name: t(lang, 'common.home'), url: L('/') }, { name: t(lang, 'chk.crumb'), url: L('/coa-checker/') }];
 const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: t(lang, 'chk.h1'), applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, url: `https://www.peptidelabtest.org${L('/coa-checker/')}` };
@@ -59,6 +72,57 @@ const related = [
       </form>
       <p class="mt-2 text-sm text-slate-600">{t(lang, 'chk.idHint')}</p>
       <div id="coa-out" class="mt-5" aria-live="polite"></div>
+    </section>
+
+    <section id="coa-alerts" class="card p-5 sm:p-6 max-w-4xl border-teal-200 bg-teal-50/40" aria-labelledby="coa-alerts-h">
+      <h2 id="coa-alerts-h" class="h2 !text-xl">{t(lang, 'chk.alertH')}</h2>
+      <p class="mt-2 max-w-[70ch] text-slate-700">{t(lang, 'chk.alertP')}</p>
+      <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <label class="grid min-w-0 gap-1.5">
+          <span class="font-semibold text-slate-900">{t(lang, 'chk.alertScopeLabel')}</span>
+          <select id="coa-alert-scope" class="min-h-[44px] w-full min-w-0 max-w-full rounded-xl border border-slate-300 bg-white px-3 text-slate-900">
+            <option value="reports">{t(lang, 'chk.alertOptReports')}</option>
+            <option value="team-export">{t(lang, 'chk.alertOptTeam')}</option>
+          </select>
+        </label>
+        <label class="grid min-w-0 gap-1.5">
+          <span class="font-semibold text-slate-900">{t(lang, 'chk.alertShopLabel')}</span>
+          <select id="coa-alert-shop" class="min-h-[44px] w-full min-w-0 max-w-full rounded-xl border border-slate-300 bg-white px-3 text-slate-900">
+            <option value="">{t(lang, 'chk.anyShop')}</option>
+            {shops.map((s) => <option value={s.slug}>{s.name}</option>)}
+          </select>
+        </label>
+      </div>
+      <div class="mt-4 flex flex-wrap items-center gap-3">
+        <a
+          id="coa-alert-cta"
+          href={defaultAlertMailto}
+          data-track-cta="coa-alert-request"
+          data-slot="coa-alerts"
+          data-brand="any"
+          data-scope="reports"
+          class="btn-primary min-h-[44px]"
+        >
+          {t(lang, 'chk.alertCta')}
+        </a>
+        <a
+          href="/coa-updates.xml"
+          data-track-cta="coa-rss-feed"
+          data-slot="coa-alerts"
+          class="inline-flex items-center min-h-[44px] rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-900 hover:border-teal-600 hover:text-teal-800 transition-colors"
+        >
+          {t(lang, 'chk.alertRss')}
+        </a>
+        <a
+          href={L('/data/')}
+          data-track-cta="coa-dataset-export"
+          data-slot="coa-alerts"
+          class="text-link inline-flex items-center min-h-[44px] px-1 text-sm font-semibold"
+        >
+          {t(lang, 'chk.alertData')}
+        </a>
+      </div>
+      <p class="mt-3 text-xs text-slate-600">{t(lang, 'chk.alertPrivacy')}</p>
     </section>
 
     <section id="match-meaning" class="max-w-4xl" aria-labelledby="match-heading">
@@ -95,24 +159,71 @@ const related = [
     <RelatedLinks links={related} />
     <Disclosure compact />
   </div>
-  <script type="application/json" id="coa-data" set:html={JSON.stringify({ d: data, s: S }).replace(/</g, '\\u003c')} />
+  <script type="application/json" id="coa-data" set:html={JSON.stringify({ d: data, s: S, shops, lang }).replace(/</g, '\\u003c')} />
   <script is:inline>
   (function () {
     var el = document.getElementById('coa-data'); if (!el) return;
-    var J = JSON.parse(el.textContent), D = J.d, S = J.s;
+    var J = JSON.parse(el.textContent), D = J.d, S = J.s, SHOPS = J.shops || [], LANG = (J.lang || 'en').toUpperCase();
+    var shopMap = {};
+    SHOPS.forEach(function (sh) { shopMap[sh.slug] = sh; });
     var out = document.getElementById('coa-out');
     var norm = function (x) { return String(x || '').toUpperCase().replace(/[^A-Z0-9]/g, ''); };
     var esc = function (x) { return String(x == null ? '' : x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var buildMailto = function (scopeKey, shopName, reportId) {
+      var scopeText = scopeKey === 'team-export' ? S.alertOptTeam : S.alertOptReports;
+      var target = shopName || S.anyShop;
+      var subj = 'COA update alert (' + LANG + '): ' + target + (reportId ? ' [' + reportId + ']' : '');
+      var body = 'Scope: ' + scopeText + '\nShop: ' + target + (reportId ? '\nReport ID: ' + reportId : '') + '\nLanguage: ' + LANG + '\n\nPlease notify me when new or corrected COA reports are added.';
+      return 'mailto:' + S.alertEmail + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+    };
+    var alertScope = document.getElementById('coa-alert-scope');
+    var alertShop = document.getElementById('coa-alert-shop');
+    var alertCta = document.getElementById('coa-alert-cta');
+    var syncAlertLink = function () {
+      if (!alertScope || !alertShop || !alertCta) return;
+      var sc = alertScope.value || 'reports';
+      var shSlug = alertShop.value || '';
+      var shName = shSlug && shopMap[shSlug] ? shopMap[shSlug].name : S.anyShop;
+      alertCta.setAttribute('href', buildMailto(sc, shName, ''));
+      alertCta.setAttribute('data-scope', sc);
+      alertCta.setAttribute('data-brand', shSlug || 'any');
+    };
+    if (alertScope && alertShop) {
+      alertScope.addEventListener('change', syncAlertLink);
+      alertShop.addEventListener('change', syncAlertLink);
+      syncAlertLink();
+    }
     document.getElementById('coa-form').addEventListener('submit', function (e) {
       e.preventDefault();
       var shop = document.getElementById('coa-shop').value, q = norm(document.getElementById('coa-id').value);
       if (q.length < 4) { out.innerHTML = '<p class="text-slate-800">' + esc(S.short) + '</p>'; return; }
       var hits = D.filter(function (r) { return (!shop || r.s === shop) && (norm(r.id).indexOf(q) >= 0 || norm(r.u).indexOf(q) >= 0); });
-      if (!hits.length) { out.innerHTML = '<div class="rounded-xl border border-slate-300 bg-slate-50 p-4"><p class="font-semibold text-slate-900">' + esc(S.none) + '</p><p class="mt-1 text-slate-700">' + esc(S.noneP) + '</p><a class="text-link mt-2 inline-block" href="#labs">' + esc(S.labs) + '</a></div>'; return; }
+      if (!hits.length) {
+        var shInfo = shop && shopMap[shop];
+        var shopDossierHtml = shInfo
+          ? '<a class="btn-primary min-h-[44px] !py-2 !px-3.5 text-sm" data-track-cta="coa-miss-dossier" data-brand="' + esc(shInfo.slug) + '" data-slot="coa-miss" href="' + esc(shInfo.href) + '">' + esc(S.openDossier.replace('{shop}', shInfo.name)) + '</a>'
+          : '';
+        out.innerHTML = '<div class="rounded-xl border border-slate-300 bg-slate-50 p-4"><p class="font-semibold text-slate-900">' + esc(S.none) + '</p><p class="mt-1 text-slate-700">' + esc(S.noneP) + '</p><div class="mt-3 flex flex-wrap items-center gap-3">' + shopDossierHtml + '<a class="text-link inline-flex items-center min-h-[44px]" href="#labs">' + esc(S.labs) + '</a><a class="text-link inline-flex items-center min-h-[44px]" href="#coa-alerts">' + esc(S.hitAlert) + '</a></div></div>';
+        return;
+      }
       var rows = hits.map(function (r) {
-        return '<li class="py-3 border-t border-slate-200"><p class="font-semibold text-slate-900"><a class="hover:underline" href="' + esc(r.rv) + '">' + esc(r.n) + '</a> · ' + esc(r.cn) + ' ' + esc(r.lf) + ' · ' + esc(r.v ? S.okPortal : S.okShop) + '</p>' +
+        var badgeCls = r.v ? 'bg-emerald-100 text-emerald-900 border-emerald-200' : 'bg-amber-100 text-amber-900 border-amber-200';
+        var dossierLabel = S.openDossier.replace('{shop}', r.n);
+        var hitMailto = buildMailto('reports', r.n, r.id || '');
+        return '<li class="py-4 border-t border-slate-200 space-y-2">' +
+          '<div class="flex flex-wrap items-center justify-between gap-2">' +
+            '<p class="font-semibold text-slate-900"><a class="hover:underline" href="' + esc(r.rv) + '">' + esc(r.n) + '</a> · ' + esc(r.cn) + ' ' + esc(r.lf) + '</p>' +
+            '<span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold ' + badgeCls + '">' + esc(r.v ? S.okPortal : S.okShop) + '</span>' +
+          '</div>' +
           '<p class="text-[0.95rem] text-slate-700">' + esc(S.cols[2]) + ': ' + esc(r.mf) + ' · ' + esc(S.cols[3]) + ': ' + esc(r.pf) + ' · ' + esc(S.cols[4]) + ': ' + (r.lu ? '<a class="text-link" href="' + esc(r.lu) + '">' + esc(r.lab) + '</a>' : esc(r.lab)) + ' · ' + esc(S.cols[5]) + ': ' + esc(r.df) + '</p>' +
-          '<p class="text-sm text-slate-700">' + esc(S.cols[6]) + ': <code>' + esc(r.id) + '</code></p><p class="text-sm text-slate-600">' + esc(S.url) + ':</p><p class="mono-url">' + esc(r.u) + '</p></li>';
+          '<p class="text-sm text-slate-700">' + esc(S.cols[6]) + ': <code>' + esc(r.id) + '</code></p>' +
+          '<p class="text-sm text-slate-600">' + esc(S.url) + ':</p><p class="mono-url">' + esc(r.u) + '</p>' +
+          '<div class="pt-2 flex flex-wrap items-center gap-3">' +
+            '<a class="btn-primary min-h-[44px] !py-2 !px-3.5 text-sm" data-track-cta="coa-hit-dossier" data-brand="' + esc(r.s) + '" data-slot="coa-hit" href="' + esc(r.rvLab) + '">' + esc(dossierLabel) + ' →</a>' +
+            '<a class="inline-flex items-center min-h-[44px] rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm font-semibold text-slate-800 hover:border-teal-600 hover:text-teal-800 transition-colors" data-track-cta="coa-hit-alert" data-brand="' + esc(r.s) + '" data-slot="coa-hit" href="' + esc(hitMailto) + '">' + esc(S.hitAlert) + '</a>' +
+            '<a class="text-link inline-flex items-center min-h-[44px] text-sm" href="' + esc(S.allReportsHref) + '">' + esc(S.allReports) + '</a>' +
+          '</div>' +
+        '</li>';
       }).join('');
       out.innerHTML = '<div class="rounded-xl border border-slate-300 bg-slate-50 p-4"><p class="font-semibold text-slate-900">' + esc(S.found) + ': ' + hits.length + '</p><ul class="mt-2">' + rows + '</ul></div>';
     });

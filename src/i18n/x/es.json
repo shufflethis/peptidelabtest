@@ -404,7 +404,20 @@
     "fq2": "¿Qué significa «solo copia de la tienda»?",
     "fa2": "Abrimos el informe en la web de la tienda, pero no pudimos confirmar el mismo informe en el portal del laboratorio. De {reports} informes abiertos, {portal} se confirmaron.",
     "fq3": "¿Se envían mis datos a algún sitio?",
-    "fa3": "No. La comprobación se hace en su navegador con un archivo de datos incluido en esta página."
+    "fa3": "No. La comprobación se hace en su navegador con un archivo de datos incluido en esta página.",
+    "openDossier": "Abrir expediente de {shop}",
+    "allReports": "Todos los informes abiertos",
+    "hitAlert": "Avisarme si cambia",
+    "alertH": "Alertas voluntarias para informes COA nuevos o corregidos",
+    "alertP": "¿Quiere saber cuándo abrimos nuevos informes de laboratorio, confirmamos un lote en el portal del laboratorio o registramos una corrección? Elija abajo una tienda o el conjunto completo para solicitar avisos por correo, o suscríbase por RSS sin cuenta ni muro de pago.",
+    "alertScopeLabel": "Tipo de aviso",
+    "alertOptReports": "Informes COA nuevos o corregidos",
+    "alertOptTeam": "Servicio de cambios y exportación CSV/JSON para equipos",
+    "alertShopLabel": "Tienda (opcional)",
+    "alertCta": "Solicitar aviso por correo",
+    "alertRss": "Feed RSS de cambios",
+    "alertData": "Exportación CSV / JSON",
+    "alertPrivacy": "Solo voluntario: no se envía nada desde esta página salvo que usted mismo envíe el correo prellenado. Sin cookies."
   },
   "jx": {
     "legitH": "¿Es fiable Janoshik?",

@@ -404,7 +404,20 @@
     "fq2": "Cosa significa «solo copia del negozio»?",
     "fa2": "Abbiamo aperto il report sul sito del negozio, ma non abbiamo potuto confermare lo stesso report sul portale del laboratorio. Dei {reports} report aperti, {portal} sono stati confermati.",
     "fq3": "I miei dati vengono inviati da qualche parte?",
-    "fa3": "No. Il controllo avviene nel tuo browser con un file di dati incluso in questa pagina."
+    "fa3": "No. Il controllo avviene nel tuo browser con un file di dati incluso in questa pagina.",
+    "openDossier": "Apri il dossier di verifica di {shop}",
+    "allReports": "Tutti i report aperti",
+    "hitAlert": "Avvisami in caso di modifiche",
+    "alertH": "Avvisi volontari per report COA nuovi o corretti",
+    "alertP": "Vuoi sapere quando apriamo nuovi report di laboratorio, confermiamo un lotto sul portale del laboratorio o registriamo una correzione? Scegli un negozio o l'intero dataset qui sotto per richiedere un avviso via e-mail, oppure segui il feed RSS senza account né paywall.",
+    "alertScopeLabel": "Tipo di aggiornamento",
+    "alertOptReports": "Report COA nuovi o corretti",
+    "alertOptTeam": "Servizio modifiche ed export CSV/JSON per team",
+    "alertShopLabel": "Negozio (facoltativo)",
+    "alertCta": "Richiedi avviso via e-mail",
+    "alertRss": "Feed RSS delle modifiche",
+    "alertData": "Esportazione dati CSV / JSON",
+    "alertPrivacy": "Solo su base volontaria: nulla viene inviato da questa pagina finché non spedisci tu stesso l'e-mail precompilata. Senza cookie."
   },
   "jx": {
     "legitH": "Janoshik è affidabile?",

@@ -398,7 +398,20 @@
     "fq2": "What does \"shop copy only\" mean?",
     "fa2": "We opened the report on the shop's site but could not confirm the same report on the lab's portal. Of {reports} reports we opened, {portal} were confirmed.",
     "fq3": "Is my data sent anywhere?",
-    "fa3": "No. The check runs in your browser against a data file built into this page."
+    "fa3": "No. The check runs in your browser against a data file built into this page.",
+    "openDossier": "Open {shop} audit dossier",
+    "allReports": "All opened lab reports",
+    "hitAlert": "Get notified if this changes",
+    "alertH": "Voluntary alerts for new or corrected COA reports",
+    "alertP": "Want to know when we open new lab reports, confirm a batch on a lab portal, or log a correction? Pick a shop or full dataset below for a voluntary email alert request, or subscribe via RSS — no account, no paywall.",
+    "alertScopeLabel": "Update type",
+    "alertOptReports": "New or corrected COA reports",
+    "alertOptTeam": "Team change alerts & CSV/JSON export updates",
+    "alertShopLabel": "Shop (optional)",
+    "alertCta": "Request email alert",
+    "alertRss": "RSS change feed",
+    "alertData": "CSV / JSON data export",
+    "alertPrivacy": "Optional only: nothing is sent from this page unless you send the pre-filled email yourself. Cookieless site."
   },
   "jx": {
     "legitH": "Is Janoshik legit?",

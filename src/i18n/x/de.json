@@ -404,7 +404,20 @@
     "fq2": "Was bedeutet „nur Shop-Kopie“?",
     "fa2": "Wir haben den Bericht auf der Shop-Seite geöffnet, konnten denselben Bericht aber nicht im Laborportal bestätigen. Von {reports} geöffneten Berichten wurden {portal} bestätigt.",
     "fq3": "Werden meine Eingaben irgendwohin gesendet?",
-    "fa3": "Nein. Der Abgleich läuft in Ihrem Browser mit einer Datendatei, die in diese Seite eingebaut ist."
+    "fa3": "Nein. Der Abgleich läuft in Ihrem Browser mit einer Datendatei, die in diese Seite eingebaut ist.",
+    "openDossier": "Prüfakte für {shop} öffnen",
+    "allReports": "Alle geöffneten Berichte",
+    "hitAlert": "Bei Änderungen benachrichtigen",
+    "alertH": "Freiwillige Benachrichtigung für neue oder korrigierte Prüfberichte",
+    "alertP": "Möchten Sie informiert werden, wenn wir neue Laborberichte öffnen, Berichte im Laborportal bestätigen oder Korrekturen erfassen? Wählen Sie unten einen Shop oder den gesamten Datensatz für eine freiwillige E-Mail-Anfrage – oder folgen Sie dem RSS-Feed ganz ohne Konto oder Paywall.",
+    "alertScopeLabel": "Benachrichtigungsart",
+    "alertOptReports": "Neue oder korrigierte Prüfberichte",
+    "alertOptTeam": "Änderungsdienst & CSV/JSON-Export für Teams",
+    "alertShopLabel": "Shop (optional)",
+    "alertCta": "E-Mail-Benachrichtigung anfragen",
+    "alertRss": "RSS-Änderungsfeed",
+    "alertData": "CSV-/JSON-Datenexport",
+    "alertPrivacy": "Rein freiwillig: Von dieser Seite wird nichts gesendet, bis Sie die vorausgefüllte E-Mail selbst abschicken. Ohne Cookies."
   },
   "jx": {
     "legitH": "Ist Janoshik seriös?",

@@ -404,7 +404,20 @@
     "fq2": "Que signifie « copie de la boutique seulement » ?",
     "fa2": "Nous avons ouvert le rapport sur le site de la boutique, sans pouvoir confirmer le même rapport sur le portail du laboratoire. Sur {reports} rapports ouverts, {portal} ont été confirmés.",
     "fq3": "Mes données sont-elles envoyées quelque part ?",
-    "fa3": "Non. La vérification se fait dans votre navigateur avec un fichier de données intégré à cette page."
+    "fa3": "Non. La vérification se fait dans votre navigateur avec un fichier de données intégré à cette page.",
+    "openDossier": "Ouvrir le dossier d'audit de {shop}",
+    "allReports": "Tous les rapports ouverts",
+    "hitAlert": "M'alerter en cas de changement",
+    "alertH": "Alertes volontaires pour les rapports COA nouveaux ou corrigés",
+    "alertP": "Vous souhaitez être informé lorsque nous ouvrons de nouveaux rapports de laboratoire, confirmons un lot sur un portail ou enregistrons une correction ? Choisissez une boutique ou l'ensemble des données ci-dessous pour une demande d'alerte par e-mail, ou suivez le flux RSS sans compte ni paywall.",
+    "alertScopeLabel": "Type d'alerte",
+    "alertOptReports": "Rapports COA nouveaux ou corrigés",
+    "alertOptTeam": "Suivi des changements et export CSV/JSON pour équipes",
+    "alertShopLabel": "Boutique (facultatif)",
+    "alertCta": "Demander une alerte par e-mail",
+    "alertRss": "Flux RSS des changements",
+    "alertData": "Export de données CSV / JSON",
+    "alertPrivacy": "Strictement volontaire : rien n'est transmis depuis cette page tant que vous n'envoyez pas vous-même l'e-mail prérempli. Sans cookies."
   },
   "jx": {
     "legitH": "Janoshik est-il fiable ?",

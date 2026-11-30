@@ -122,12 +122,21 @@ const showSwitch = translated && LIVE_LANGS.length > 1;
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
+    <link rel="alternate" type="application/rss+xml" title="COA Report Updates" href="/coa-updates.xml" />
     {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s).replace(/</g, '\\u003c')} />)}
     <!-- Privacy-friendly analytics by Plausible -->
     <script is:inline async src="https://analytics.polymarkt.de/js/pa-gLRgumVP7qfI1CLz6JJes.js"></script>
     <script is:inline>
       window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
-      plausible.init()
+      plausible.init();
+      document.addEventListener('click',function(e){
+        var t=e.target&&e.target.closest?e.target.closest('a[data-track-cta],a[rel~="sponsored"]'):null;
+        if(!t||typeof window.plausible!=='function')return;
+        var cta=t.getAttribute('data-track-cta')||'partner-link';
+        var props={path:location.pathname,cta:cta};
+        ['brand','slot','scope'].forEach(function(k){var v=t.getAttribute('data-'+k);if(v)props[k]=v;});
+        window.plausible(cta.indexOf('coa-')===0?'COA Action':'Affiliate Click',{props:props});
+      });
     </script>
   </head>
   <body class="min-h-screen flex flex-col bg-white font-sans text-slate-700 antialiased" data-copied={t(lang, 'layout.copied')}>
