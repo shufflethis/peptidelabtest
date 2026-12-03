@@ -1,1 +1,493 @@
-[]
+[
+  {
+    "month": "2026-11",
+    "compound": "retatrutide",
+    "name": "Retatrutide",
+    "cells": {
+      "EUR": {
+        "median": 6.98,
+        "min": 3.5,
+        "max": 34.167,
+        "offers": 25,
+        "shops": 11,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 5.475,
+        "min": 2.5,
+        "max": 26.614,
+        "offers": 40,
+        "shops": 11,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "tirzepatide",
+    "name": "Tirzepatide",
+    "cells": {
+      "EUR": {
+        "median": 4.495,
+        "min": 2.2,
+        "max": 25.0,
+        "offers": 11,
+        "shops": 3,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 3.809,
+        "min": 1.4,
+        "max": 9.0,
+        "offers": 26,
+        "shops": 10,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "semaglutide",
+    "name": "Semaglutide",
+    "cells": {
+      "EUR": {
+        "median": 5.644,
+        "min": 3.989,
+        "max": 24.0,
+        "offers": 6,
+        "shops": 3,
+        "readFrom": "2026-11-30",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 6.2,
+        "min": 2.5,
+        "max": 9.6,
+        "offers": 8,
+        "shops": 7,
+        "readFrom": "2026-11-21",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "bpc-157",
+    "name": "BPC-157",
+    "cells": {
+      "EUR": {
+        "median": 4.197,
+        "min": 1.745,
+        "max": 14.8,
+        "offers": 23,
+        "shops": 15,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 5.699,
+        "min": 3.456,
+        "max": 10.4,
+        "offers": 24,
+        "shops": 16,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "tb-500",
+    "name": "TB-500",
+    "cells": {
+      "EUR": {
+        "median": 6.11,
+        "min": 2.995,
+        "max": 14.8,
+        "offers": 16,
+        "shops": 13,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 6.649,
+        "min": 3.84,
+        "max": 15.6,
+        "offers": 20,
+        "shops": 14,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "ghk-cu",
+    "name": "GHK-Cu",
+    "cells": {
+      "EUR": {
+        "median": 0.658,
+        "min": 0.041,
+        "max": 1.3,
+        "offers": 19,
+        "shops": 12,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 0.7,
+        "min": 0.28,
+        "max": 1.32,
+        "offers": 27,
+        "shops": 16,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "cjc-1295",
+    "name": "CJC-1295",
+    "cells": {
+      "EUR": {
+        "median": 8.99,
+        "min": 4.49,
+        "max": 14.995,
+        "offers": 7,
+        "shops": 6,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 7.894,
+        "min": 4.8,
+        "max": 11.0,
+        "offers": 17,
+        "shops": 12,
+        "readFrom": "2026-11-21",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "ipamorelin",
+    "name": "Ipamorelin",
+    "cells": {
+      "EUR": {
+        "median": 5.749,
+        "min": 2.49,
+        "max": 7.8,
+        "offers": 10,
+        "shops": 8,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 5.797,
+        "min": 3.072,
+        "max": 10.535,
+        "offers": 19,
+        "shops": 16,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "tesamorelin",
+    "name": "Tesamorelin",
+    "cells": {
+      "EUR": {
+        "median": 6.925,
+        "min": 4.549,
+        "max": 23.6,
+        "offers": 12,
+        "shops": 10,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 7.15,
+        "min": 3.648,
+        "max": 10.998,
+        "offers": 28,
+        "shops": 17,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "epithalon",
+    "name": "Epithalon",
+    "cells": {
+      "EUR": {
+        "median": 3.219,
+        "min": 1.8,
+        "max": 6.9,
+        "offers": 11,
+        "shops": 9,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 3.76,
+        "min": 1.5,
+        "max": 5.499,
+        "offers": 15,
+        "shops": 12,
+        "readFrom": "2026-11-21",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "mots-c",
+    "name": "MOTS-c",
+    "cells": {
+      "EUR": {
+        "median": 3.72,
+        "min": 2.498,
+        "max": 10.9,
+        "offers": 14,
+        "shops": 9,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 4.3,
+        "min": 2.4,
+        "max": 11.6,
+        "offers": 21,
+        "shops": 15,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "ss-31",
+    "name": "SS-31",
+    "cells": {
+      "EUR": {
+        "median": 4.95,
+        "min": 2.38,
+        "max": 10.8,
+        "offers": 10,
+        "shops": 8,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 3.999,
+        "min": 2.074,
+        "max": 8.897,
+        "offers": 15,
+        "shops": 10,
+        "readFrom": "2026-11-21",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "nad-plus",
+    "name": "NAD+",
+    "cells": {
+      "EUR": {
+        "median": 0.137,
+        "min": 0.1,
+        "max": 0.449,
+        "offers": 10,
+        "shops": 7,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 0.106,
+        "min": 0.084,
+        "max": 0.47,
+        "offers": 23,
+        "shops": 15,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "semax",
+    "name": "Semax",
+    "cells": {
+      "EUR": {
+        "median": 3.945,
+        "min": 2.799,
+        "max": 7.998,
+        "offers": 8,
+        "shops": 8,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 4.399,
+        "min": 2.12,
+        "max": 7.998,
+        "offers": 13,
+        "shops": 11,
+        "readFrom": "2026-11-21",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "selank",
+    "name": "Selank",
+    "cells": {
+      "EUR": {
+        "median": 3.99,
+        "min": 2.099,
+        "max": 7.998,
+        "offers": 9,
+        "shops": 9,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 4.999,
+        "min": 2.304,
+        "max": 6.718,
+        "offers": 14,
+        "shops": 12,
+        "readFrom": "2026-11-21",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "slu-pp-332",
+    "name": "SLU-PP-332",
+    "cells": {
+      "EUR": {
+        "median": 50.0,
+        "min": 50.0,
+        "max": 50.0,
+        "offers": 1,
+        "shops": 1,
+        "readFrom": "2026-11-30",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "kpv",
+    "name": "KPV",
+    "cells": {
+      "EUR": {
+        "median": 4.497,
+        "min": 3.289,
+        "max": 7.5,
+        "offers": 8,
+        "shops": 8,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 4.9,
+        "min": 3.264,
+        "max": 9.75,
+        "offers": 19,
+        "shops": 16,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "thymosin-alpha-1",
+    "name": "Thymosin Alpha-1",
+    "cells": {
+      "EUR": {
+        "median": 7.4,
+        "min": 5.599,
+        "max": 8.998,
+        "offers": 5,
+        "shops": 5,
+        "readFrom": "2026-11-23",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 7.299,
+        "min": 4.416,
+        "max": 16.2,
+        "offers": 12,
+        "shops": 11,
+        "readFrom": "2026-11-20",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "pt-141",
+    "name": "PT-141",
+    "cells": {
+      "EUR": {
+        "median": 5.4,
+        "min": 2.939,
+        "max": 7.3,
+        "offers": 5,
+        "shops": 5,
+        "readFrom": "2026-11-23",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 4.4,
+        "min": 2.496,
+        "max": 5.5,
+        "offers": 15,
+        "shops": 15,
+        "readFrom": "2026-11-21",
+        "readTo": "2026-11-30"
+      }
+    }
+  },
+  {
+    "month": "2026-11",
+    "compound": "aod-9604",
+    "name": "AOD-9604",
+    "cells": {
+      "EUR": {
+        "median": 13.1,
+        "min": 10.8,
+        "max": 15.4,
+        "offers": 2,
+        "shops": 2,
+        "readFrom": "2026-11-30",
+        "readTo": "2026-11-30"
+      },
+      "USD": {
+        "median": 8.999,
+        "min": 2.688,
+        "max": 19.0,
+        "offers": 11,
+        "shops": 9,
+        "readFrom": "2026-11-21",
+        "readTo": "2026-11-30"
+      }
+    }
+  }
+]
