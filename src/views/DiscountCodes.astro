@@ -43,7 +43,7 @@ const faqs = tfaq(lang, 'dc.faqs', V);
                 {c.kind === 'link-only' && <span class="text-slate-700">{t(lang, 'dc.linkOnly')}</span>}
               </div>
               <div class="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2">
-                {href && <a href={href} rel={REL_SPONSORED} target="_blank" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(p.name) })} <Icon name="external-link" class="w-4 h-4" /></a>}
+                {href && <a href={href} rel={REL_SPONSORED} target="_blank" data-brand={p.slug} data-slot="discount-codes" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(p.name) })} <Icon name="external-link" class="w-4 h-4" /></a>}
                 <a href={L(`/vendors/${p.slug}/#lab-reports`)} class="text-link">{t(lang, 'c.seeReports')}</a>
               </div>
             </li>

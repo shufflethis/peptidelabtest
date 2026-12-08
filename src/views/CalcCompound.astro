@@ -3,6 +3,7 @@ import { compoundExtras, hubs, uniqRel } from '../lib/links';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import ConcentrationCalculator from '../components/ConcentrationCalculator.astro';
+import WhereToBuy from '../components/WhereToBuy.astro';
 import PriceBars from '../components/PriceBars.astro';
 import FAQ from '../components/FAQ.astro';
 import RelatedLinks from '../components/RelatedLinks.astro';
@@ -95,6 +96,8 @@ const related = [
         </div>
       </div>
     </section>
+
+    <WhereToBuy compound={compound} title={t(lang, 'pc.wtbH', { c })} />
 
     <section class="space-y-5">
       <div class="max-w-[70ch]">

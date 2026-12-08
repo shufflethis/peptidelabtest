@@ -126,14 +126,25 @@ const related = [
     )}
 
     {spec && (
-      <section class="card p-5 sm:p-6">
-        <h2 class="h3 flex items-center gap-2"><Icon name="beaker" class="w-5 h-5 text-teal-800" />{t(lang, 'pc.about', { name: compoundName(compound) })}</h2>
-        <dl class="facts mt-3 max-w-3xl">
-          <div><dt>{t(lang, 'cmp.class')}</dt><dd>{spec.formulaOrClass}</dd></div>
-          <div><dt>{t(lang, 'cmp.cas')}</dt><dd>{spec.casNumber}</dd></div>
-          <div><dt>{t(lang, 'cmp.mw')}</dt><dd>{spec.molecularWeightDa}</dd></div>
-        </dl>
-        <a href={L(`/compounds/${compound}/`)} class="mt-4 inline-flex items-center gap-1 min-h-[44px] text-link">{t(lang, 'pc.factsPage')} <Icon name="arrow-right" class="w-4 h-4" /></a>
+      <section class="card p-5 sm:p-6 space-y-5">
+        <div class="grid gap-6 lg:grid-cols-2 lg:items-start">
+          <div class="prose-read">
+            <h2 class="!mt-0 flex items-center gap-2"><Icon name="beaker" class="w-5 h-5 text-teal-800" />{t(lang, 'pc.about', { name: compoundName(compound) })}</h2>
+            <p>{spec.summary}</p>
+            <h3>{t(lang, 'cmp.checkH')}</h3>
+            <p>{spec.analyticalNotes}</p>
+            {spec.codeNameAliases.length > 0 && (
+              <p><strong class="text-slate-900">{t(lang, 'cmp.names')}</strong> {spec.codeNameAliases.join(', ')}.</p>
+            )}
+          </div>
+          <dl class="facts max-w-3xl">
+            <div><dt>{t(lang, 'cmp.class')}</dt><dd>{spec.formulaOrClass}</dd></div>
+            <div><dt>{t(lang, 'cmp.cas')}</dt><dd>{spec.casNumber}</dd></div>
+            <div><dt>{t(lang, 'cmp.mw')}</dt><dd>{spec.molecularWeightDa}</dd></div>
+            <div><dt>{t(lang, 'c.hplcPurity')}</dt><dd>{spec.purityBenchmark}</dd></div>
+          </dl>
+        </div>
+        <a href={L(`/compounds/${compound}/`)} class="inline-flex items-center gap-1 min-h-[44px] text-link">{t(lang, 'pc.factsPage')} <Icon name="arrow-right" class="w-4 h-4" /></a>
       </section>
     )}
 

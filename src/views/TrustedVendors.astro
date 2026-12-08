@@ -64,6 +64,11 @@ const related = [
     </dl>
   </PageHero>
   <div class="wrap mt-12 space-y-14">
+    <div>
+      <p class="mb-4 text-slate-700 max-w-[70ch]">{t(lang, 'tv.rankP')}</p>
+      <Ranking partners={PARTNERS} others={[]} partnerTitle={t(lang, 'tv.rankH')} />
+    </div>
+
     <section class="space-y-5">
       <div class="max-w-[70ch]">
         <h2 class="h2">{t(lang, 'tv.critH')}</h2>
@@ -76,11 +81,6 @@ const related = [
       </div>
       <p class="text-slate-700 max-w-[75ch]">{weights} <a href={L('/methodology/')} class="text-link">{t(lang, 'tv.method')}</a></p>
     </section>
-
-    <div>
-      <p class="mb-4 text-slate-700 max-w-[70ch]">{t(lang, 'tv.rankP')}</p>
-      <Ranking partners={PARTNERS} others={[]} partnerTitle={t(lang, 'tv.rankH')} />
-    </div>
 
     <section class="space-y-4" id="all-shops">
       <div class="max-w-[70ch]">

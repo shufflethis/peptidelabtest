@@ -133,7 +133,7 @@ const showSwitch = translated && LIVE_LANGS.length > 1;
         var t=e.target&&e.target.closest?e.target.closest('a[data-track-cta],a[rel~="sponsored"]'):null;
         if(!t||typeof window.plausible!=='function')return;
         var cta=t.getAttribute('data-track-cta')||'partner-link';
-        var props={path:location.pathname,cta:cta};
+        var props={path:location.pathname,cta:cta,lang:document.documentElement.lang||'en'};
         ['brand','slot','scope'].forEach(function(k){var v=t.getAttribute('data-'+k);if(v)props[k]=v;});
         window.plausible(cta.indexOf('coa-')===0?'COA Action':'Affiliate Click',{props:props});
       });
@@ -223,6 +223,13 @@ const showSwitch = translated && LIVE_LANGS.length > 1;
         const code = el.getAttribute('data-copy') || el.getAttribute('data-copy-code');
         if (!code) return;
         navigator.clipboard?.writeText(code);
+        const w = window as unknown as { plausible?: (ev: string, opts?: { props?: Record<string, string> }) => void };
+        if (typeof w.plausible === 'function') {
+          const props: Record<string, string> = { path: location.pathname, code, lang: document.documentElement.lang || 'en' };
+          const brand = el.getAttribute('data-brand');
+          if (brand) props.brand = brand;
+          w.plausible('Code Copy', { props });
+        }
         if (toast) {
           toast.textContent = `${copied}: "${code}"`;
           toast.classList.remove('hidden');

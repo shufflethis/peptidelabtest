@@ -132,7 +132,7 @@ const related = [
                     <td class="num">{x ? F.perMg(x.perMg, x.currency) : F.na}{x && <span class="sub">{t(lang, 'cp.vial', { mg: F.mg(x.product.vialMg) })}</span>}</td>
                     <td class="num">{y ? F.perMg(y.perMg, y.currency) : F.na}{y && <span class="sub">{t(lang, 'cp.vial', { mg: F.mg(y.product.vialMg) })}</span>}</td>
                     <td class="num font-semibold">{F.score(v.overallScore)}</td>
-                    <td>{href ? <a href={href} rel={REL_SPONSORED} target="_blank" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(v.name) })} <Icon name="external-link" class="w-4 h-4" /></a> : <a href={L(`/vendors/${v.slug}/`)} class="text-link">{t(lang, 'c.readReview')}</a>}</td>
+                    <td>{href ? <a href={href} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="compound-compare" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(v.name) })} <Icon name="external-link" class="w-4 h-4" /></a> : <a href={L(`/vendors/${v.slug}/`)} class="text-link">{t(lang, 'c.readReview')}</a>}</td>
                   </tr>
                 );
               })}

@@ -52,7 +52,7 @@ const pr = (v: VendorProfile) => (v.coaStats.purityMin == null ? t(lang, 'common
             </div>
             <div class="flex flex-col gap-3 md:items-end md:min-w-[13rem]">
               <CodeBadge slug={v.slug} />
-              {href && <a href={href} rel={REL_SPONSORED} target="_blank" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(v.name) })} <Icon name="external-link" class="w-4 h-4" /></a>}
+              {href && <a href={href} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="ranking" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(v.name) })} <Icon name="external-link" class="w-4 h-4" /></a>}
               <a href={lp(lang, `/vendors/${v.slug}/#lab-reports`)} class="text-link">{t(lang, 'c.seeReports')}</a>
             </div>
           </div>

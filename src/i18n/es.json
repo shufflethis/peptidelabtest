@@ -633,14 +633,14 @@
   },
   "v": {
     "title": [
-      "{nm}: opiniones y análisis, informes y precios",
-      "{nm}: opiniones, informes y precios",
-      "{nm}: opiniones y análisis"
+      "{nm} Opiniones ({year}): {score}/5 y {opened} COAs",
+      "{nm} Análisis {year}: {score}/5 y precios",
+      "{nm}: {score}/5, opiniones ({year})"
     ],
     "titleNoPrices": [
-      "{nm}: opiniones y análisis, informes de laboratorio",
-      "{nm}: opiniones e informes",
-      "{nm}: opiniones y análisis"
+      "{nm} Opiniones ({year}): {score}/5 y {opened} COAs",
+      "{nm} Análisis {year}: {score}/5 e informes",
+      "{nm}: {score}/5, análisis ({year})"
     ],
     "h1": "{shop}: opiniones y análisis {year}. Informes de laboratorio, precios y fiabilidad",
     "description": [
@@ -774,8 +774,9 @@
   },
   "vcp": {
     "title": [
-      "{nA} vs {nB}: informes, precios y puntuación",
-      "{nA} vs {nB}: informes y precios",
+      "{nA} ({sA}) vs {nB} ({sB}): COAs y precios {year}",
+      "{nA} vs {nB}: {sA} vs {sB}, comparativa {year}",
+      "{nA} vs {nB}: comparativa {year}",
       "{nA} vs {nB}: comparativa"
     ],
     "description": [

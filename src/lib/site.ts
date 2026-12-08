@@ -405,11 +405,41 @@ export function pairSlug(a: string, b: string) {
   return `${a}-vs-${b}`;
 }
 
+/** High-demand non-partner brands paired with the top approved partner in the same region (excludes vendors on placement hold). */
+const DEMAND_SHOP_PAIRS: [string, string][] = [
+  ['elyvera', 'certa-peptides'],
+  ['pen-peptide', 'certa-peptides'],
+  ['nordic-peptides', 'certa-peptides'],
+  ['peptid24', 'avellon-peptides'],
+  ['particle-peptides', 'certa-peptides'],
+  ['24peptides', 'certa-peptides'],
+  ['novacell-peptides', 'certa-peptides'],
+  ['drakon-peptides', 'avellon-peptides'],
+  ['nextself-labs', 'arctic-lab-supply'],
+  ['limitless-life-nootropics', 'arctic-lab-supply'],
+  ['core-peptides', 'arctic-lab-supply'],
+  ['source-research', 'genesis-peptides'],
+];
+
 export const SHOP_PAIRS: [string, string][] = (() => {
   const out: [string, string][] = [];
+  const seen = new Set<string>();
+  const add = (a: string, b: string) => {
+    if (a === b) return;
+    const va = vendorBySlug(a);
+    const vb = vendorBySlug(b);
+    if (!va || !vb || va.region !== vb.region) return;
+    const k = [a, b].sort().join('|');
+    if (seen.has(k)) return;
+    seen.add(k);
+    out.push([a, b]);
+  };
   for (const region of ['EU', 'US']) {
     const ps = partnersIn(region);
-    for (let i = 0; i < ps.length; i++) for (let j = i + 1; j < ps.length; j++) out.push([ps[i].slug, ps[j].slug]);
+    for (let i = 0; i < ps.length; i++) for (let j = i + 1; j < ps.length; j++) add(ps[i].slug, ps[j].slug);
+  }
+  for (const [a, b] of DEMAND_SHOP_PAIRS) {
+    if (isPartner(b)) add(a, b);
   }
   return out;
 })();

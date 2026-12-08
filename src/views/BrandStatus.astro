@@ -46,7 +46,7 @@ const crumbs = [{ name: t(lang, 'common.home'), url: L('/') }, { name: t(lang, '
           <h3 id="partner-offer-title" class="font-semibold text-slate-900">{partnerDomain.domain}</h3>
           <div class="flex flex-wrap items-center gap-3">
             {partnerLink.promoCode && <CodeBadge slug={b.slug} onOwnPage />}
-            <a href={partnerLink.href} rel="sponsored nofollow noopener noreferrer" class="btn-primary">{t(lang, 'c.visit', { shop: partnerDomain.domain })}</a>
+            <a href={partnerLink.href} rel="sponsored nofollow noopener noreferrer" data-brand={b.slug} data-slot="brand-status" class="btn-primary">{t(lang, 'c.visit', { shop: partnerDomain.domain })}</a>
           </div>
           <p class="text-sm text-slate-600">{t(lang, 'br.partnerDisclosure')}</p>
         </section>

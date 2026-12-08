@@ -92,7 +92,7 @@ const related = [
                 <td class="num font-semibold">{o.perMg != null ? F.perMg(o.perMg, o.currency) : F.na}</td>
                 <td class="min-w-[9rem]">
                   {o.partner && o.href ? (
-                    <div class="flex flex-col gap-1.5 items-start"><a href={o.href} rel={REL_SPONSORED} target="_blank" class="btn-primary !min-h-[40px] !px-3 !text-sm">{t(lang, 'c.visit', { shop: shopShort(o.vendor.name) })} <Icon name="external-link" class="w-3.5 h-3.5" /></a><CodeBadge slug={o.vendor.slug} /></div>
+                    <div class="flex flex-col gap-1.5 items-start"><a href={o.href} rel={REL_SPONSORED} target="_blank" data-brand={o.vendor.slug} data-slot="blend-table" class="btn-primary !min-h-[40px] !px-3 !text-sm">{t(lang, 'c.visit', { shop: shopShort(o.vendor.name) })} <Icon name="external-link" class="w-3.5 h-3.5" /></a><CodeBadge slug={o.vendor.slug} /></div>
                   ) : (
                     <a href={L(`/vendors/${o.vendor.slug}/`)} class="text-link">{t(lang, 'bl.review')}</a>
                   )}

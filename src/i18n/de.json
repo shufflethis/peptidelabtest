@@ -632,14 +632,14 @@
   },
   "v": {
     "title": [
-      "{nm} Test & Erfahrungen: Laborberichte & Preise",
-      "{nm} Erfahrungen: Laborberichte & Preise",
-      "{nm} Test & Erfahrungen"
+      "{nm} Erfahrungen ({year}): {score}/5, {opened} COAs",
+      "{nm} Test {year}: {score}/5 & Laborberichte",
+      "{nm} Test: {score}/5 ({year})"
     ],
     "titleNoPrices": [
-      "{nm} Test & Erfahrungen: Laborberichte & Shop-Fakten",
-      "{nm} Erfahrungen: Laborberichte",
-      "{nm} Test & Erfahrungen"
+      "{nm} Erfahrungen ({year}): {score}/5 & {opened} COAs",
+      "{nm} Test {year}: {score}/5 & Laborberichte",
+      "{nm} Test: {score}/5 ({year})"
     ],
     "h1": "{shop} Test & Erfahrungen {year}: Laborberichte, Preise und Seriosität geprüft",
     "description": [
@@ -773,9 +773,9 @@
   },
   "vcp": {
     "title": [
-      "{nA} vs {nB}: Laborberichte, Preise & Scores",
-      "{nA} vs {nB}: Laborberichte & Preise",
-      "{nA} vs {nB} im Vergleich"
+      "{nA} ({sA}) vs {nB} ({sB}): COAs & Preise {year}",
+      "{nA} vs {nB} ({year}): {sA} vs {sB} Test",
+      "{nA} vs {nB}: Laborberichte & Preise"
     ],
     "description": [
       "{nA} ({sA}/5) gegen {nB} ({sB}/5): Laborberichte, Portalprüfung und Preis pro mg für {n} gemeinsame Produkte. Beide Shops vergleichen.",

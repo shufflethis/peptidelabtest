@@ -10,7 +10,7 @@ export default defineConfig({
       filter: (page) => !page.includes('/404') && !page.includes('licensed-peptides'),
       changefreq: 'weekly',
       priority: 0.8,
-      lastmod: new Date('2026-11-20'),
+      lastmod: new Date(),
       i18n: {
         defaultLocale: 'en',
         locales: { en: 'en', de: 'de', es: 'es', fr: 'fr', it: 'it' },

@@ -1119,14 +1119,14 @@
   },
   "v": {
     "title": [
-      "{nm} Review: Legit? Lab Tests & Prices",
-      "{nm} Review: Lab Tests & Prices",
-      "{nm} Review"
+      "{nm} Review ({year}): {score}/5, {opened} COAs & Prices",
+      "{nm} Review {year}: {score}/5 & Lab Tests",
+      "{nm} Review: {score}/5 ({year})"
     ],
     "titleNoPrices": [
-      "{nm} Review: Legit? Lab Tests & Shop Facts",
-      "{nm} Review: Legit? Lab Tests",
-      "{nm} Review"
+      "{nm} Review ({year}): {score}/5 & {opened} Lab COAs",
+      "{nm} Review {year}: {score}/5 & Lab Tests",
+      "{nm} Review: {score}/5 ({year})"
     ],
     "h1": "{shop} review {year}: lab reports, prices and legitimacy checked",
     "description": [
@@ -1260,8 +1260,8 @@
   },
   "vcp": {
     "title": [
-      "{nA} vs {nB}: Lab Reports, Prices & Scores",
-      "{nA} vs {nB}: Lab Tests & Prices Compared",
+      "{nA} ({sA}) vs {nB} ({sB}): COAs & Prices {year}",
+      "{nA} vs {nB} ({year}): {sA} vs {sB} Audit",
       "{nA} vs {nB}: Lab Tests & Prices"
     ],
     "description": [

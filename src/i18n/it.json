@@ -634,14 +634,14 @@
   },
   "v": {
     "title": [
-      "{nm}: recensione e opinioni, referti e prezzi",
-      "{nm}: opinioni, referti e prezzi",
-      "{nm}: recensione e opinioni"
+      "{nm} Recensioni ({year}): {score}/5 e {opened} COA",
+      "{nm} Test {year}: {score}/5 e prezzi",
+      "{nm}: {score}/5, recensioni ({year})"
     ],
     "titleNoPrices": [
-      "{nm}: recensione e opinioni, referti di laboratorio",
-      "{nm}: opinioni e referti",
-      "{nm}: recensione e opinioni"
+      "{nm} Recensioni ({year}): {score}/5 e {opened} COA",
+      "{nm} Test {year}: {score}/5 e referti",
+      "{nm}: {score}/5, test ({year})"
     ],
     "h1": "{shop}: recensione e opinioni {year}. Referti di laboratorio, prezzi e affidabilità",
     "description": [
@@ -775,8 +775,9 @@
   },
   "vcp": {
     "title": [
-      "{nA} vs {nB}: referti, prezzi e punteggi",
-      "{nA} vs {nB}: referti e prezzi",
+      "{nA} ({sA}) vs {nB} ({sB}): COA e prezzi {year}",
+      "{nA} vs {nB}: {sA} vs {sB}, confronto {year}",
+      "{nA} vs {nB}: confronto {year}",
       "{nA} vs {nB}: confronto"
     ],
     "description": [

@@ -4,8 +4,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import FillChart from '../components/FillChart.astro';
 import PriceBars from '../components/PriceBars.astro';
+import WhereToBuy from '../components/WhereToBuy.astro';
 import FAQ from '../components/FAQ.astro';
 import RelatedLinks from '../components/RelatedLinks.astro';
+import Disclosure from '../components/Disclosure.astro';
 import Icon from '../components/Icon.astro';
 import { COMPOUNDS } from '../data/compounds';
 import {
@@ -90,6 +92,8 @@ const related = [
       })}
     </section>
 
+    {hasPrices && <WhereToBuy compound={c.slug} title={t(lang, 'pc.wtbH', { c: short })} />}
+
     <section class="space-y-4">
       <h2 class="h2">{t(lang, 'cmp.coverageH')}</h2>
       <p class="text-slate-700 max-w-[70ch]">{reps.length ? t(lang, 'cmp.coverageP', V) : t(lang, 'pc.fa3none', V)}</p>
@@ -98,6 +102,7 @@ const related = [
 
     <FAQ items={faqs} />
     <RelatedLinks links={uniqRel([...related, ...compoundExtras(lang, c.slug), ...hubs(lang, ['compare'])])} />
+    {hasPrices && <Disclosure compact />}
     <p class="text-sm text-slate-600 max-w-[75ch]">{t(lang, 'cmp.ruo')}</p>
   </div>
 </BaseLayout>

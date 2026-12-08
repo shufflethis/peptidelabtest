@@ -30,8 +30,8 @@
   },
   "tv": {
     "title": [
-      "Seriöse Peptide-Shops {year}: Laborgeprüft im Test",
-      "Seriöse Peptide-Shops {year} im Test"
+      "Seriöse Peptide-Shops {year}: {shops} im Labortest",
+      "Seriöse Peptide-Shops {year}"
     ],
     "description": [
       "Seriöse Peptide-Shops {year}: {partners} Shops mit Shop-Link, gereiht nach Laborportal-Prüfung, Firmenangaben und gemessenen mg. Alle {shops} Tests ansehen.",

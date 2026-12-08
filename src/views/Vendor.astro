@@ -44,7 +44,9 @@ const reports = v.coaExamples;
 const fillRows = reports.map((r) => ({ label: `${compoundShort(r.compound)}${r.labelMg ? ` ${F.mg(r.labelMg)}` : ''}`, sub: r.lab, labelMg: r.labelMg, measuredMg: r.measuredMg, verified: r.verifiable }));
 const products = [...v.products].sort((a, b) => compoundShort(a.compound).localeCompare(compoundShort(b.compound)) || (a.vialMg ?? 0) - (b.vialMg ?? 0));
 const currencies = Array.from(new Set(products.map((p) => p.currency)));
-const alternatives = partner ? [] : alternativesFor(raw, 3);
+const alternatives = partner || reviewOffer ? [] : alternativesFor(raw, 3);
+const topAlt = alternatives[0];
+const topAltHref = topAlt ? shopHref(topAlt.slug) : null;
 const pairs = shopPairsFor(v.slug);
 const NP = t(lang, 'common.notPublished');
 const hasEntity = raw.legalEntity !== 'not published';
@@ -192,19 +194,32 @@ const related = [
             <section id="peptidprofi-partner" aria-labelledby="peptidprofi-partner-title" class="space-y-3 rounded-xl border border-teal-200 bg-teal-50/60 p-4">
               <h2 id="peptidprofi-partner-title" class="font-semibold text-slate-900">PeptidProfi-Leserangebot</h2>
               <p class="text-sm text-slate-700">{reviewOffer.discountPercent} % Rabatt mit <code class="font-mono font-bold text-teal-900">{reviewOffer.promoCode}</code>. Es gelten die Bedingungen des Anbieters.</p>
-              <button type="button" data-copy={reviewOffer.promoCode} class="btn-ghost w-full" aria-label={`Code ${reviewOffer.promoCode} kopieren`}><Icon name="copy" class="w-4 h-4" />Code kopieren</button>
+              <button type="button" data-copy={reviewOffer.promoCode} data-brand={v.slug} class="btn-ghost w-full" aria-label={`Code ${reviewOffer.promoCode} kopieren`}><Icon name="copy" class="w-4 h-4" />Code kopieren</button>
               <p class="text-sm text-slate-700">Werbung / Affiliate-Link: Bei einem Kauf über diesen Link können wir eine Provision erhalten. Nur für Forschungszwecke.</p>
-              <a href={reviewOffer.affiliateUrl} rel={REL_SPONSORED} target="_blank" class="btn-primary w-full">Zu PeptidProfi <Icon name="external-link" class="w-4 h-4" /></a>
+              <a href={reviewOffer.affiliateUrl} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="vendor-hero-offer" class="btn-primary w-full">Zu PeptidProfi <Icon name="external-link" class="w-4 h-4" /></a>
             </section>
           ) : href ? (
             <>
-              <a href={href} rel={REL_SPONSORED} target="_blank" class="btn-primary w-full">{t(lang, 'c.visit', { shop: nm })} <Icon name="external-link" class="w-4 h-4" /></a>
+              <a href={href} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="vendor-hero" class="btn-primary w-full">{t(lang, 'c.visit', { shop: nm })} <Icon name="external-link" class="w-4 h-4" /></a>
               <a href="#lab-reports" class="btn-ghost w-full">{t(lang, 'c.seeReports')}</a>
               <p class="text-sm text-slate-600">{t(lang, 'v.partnerNote')}</p>
             </>
           ) : (
             <>
               <p class="text-[0.94rem] text-slate-700">{t(lang, 'v.noLinkNote')}</p>
+              {topAlt && topAltHref && (
+                <div class="rounded-xl border border-teal-200 bg-teal-50/60 p-4 space-y-3">
+                  <div class="text-xs font-semibold uppercase tracking-wide text-teal-900">{t(lang, 'c.compareBoxTitle')}</div>
+                  <div class="flex items-center justify-between gap-2">
+                    <a href={L(`/vendors/${topAlt.slug}/`)} class="font-bold text-slate-900 hover:text-teal-800 hover:underline">{topAlt.name}</a>
+                    <span class="text-sm font-bold text-teal-900 tabular-nums">{F.score(topAlt.overallScore)} / 5</span>
+                  </div>
+                  <div class="text-xs text-slate-600">{topAlt.region} · {t(lang, 'c.portalOf', { p: topAlt.coaStats.portalVerified, o: topAlt.coaStats.opened })}</div>
+                  <CodeBadge slug={topAlt.slug} size="xs" />
+                  <a href={topAltHref} rel={REL_SPONSORED} target="_blank" data-brand={topAlt.slug} data-slot="vendor-hero-alt" class="btn-primary w-full">{t(lang, 'c.visit', { shop: shopShort(topAlt.name) })} <Icon name="external-link" class="w-4 h-4" /></a>
+                  <p class="text-xs text-slate-600">{t(lang, 'v.partnerNote')}</p>
+                </div>
+              )}
               <a href="#alternatives" class="btn-ghost w-full">{t(lang, 'v.seeAlternatives')}</a>
             </>
           )}
@@ -240,6 +255,12 @@ const related = [
         <div class="mt-5"><SubscoreBars vendor={raw} reasons /></div>
       </div>
     </section>
+
+    {alternatives.length > 0 && (
+      <div id="alternatives">
+        <CompareBox shops={alternatives} note={t(lang, 'v.altNote', { region: v.region, shop: v.name })} />
+      </div>
+    )}
 
     <section id="legit" class="space-y-4">
       <h2 class="h2">{t(lang, 'v.fqLegit', V)}</h2>
@@ -352,7 +373,7 @@ const related = [
                       <td class="num" data-v={price ?? ''}>{F.money(price, p.currency)}{onSale && <span class="sub"><s>{F.money(p.price, p.currency)}</s></span>}{p.priceReadAt && <time class="sub" datetime={p.priceReadAt}>{t(lang, 'xc.checked', { date: fmtDate(lang, p.priceReadAt) })}</time>}</td>
                       <td class="num font-semibold" data-v={p.pricePerMg ?? ''}>{F.perMg(p.pricePerMg, p.currency)}</td>
                       <td>{rep ? (rep.verifiable ? t(lang, 'c.pt.yesPortal') : t(lang, 'c.pt.yesShop')) : t(lang, 'c.pt.noReport')}</td>
-                      {partner && <td>{ph && <a href={ph} rel={REL_SPONSORED} target="_blank" class="text-link whitespace-nowrap">{t(lang, 'v.viewProduct')}</a>}</td>}
+                      {partner && <td>{ph && <a href={ph} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="vendor-product-table" class="text-link whitespace-nowrap">{t(lang, 'v.viewProduct')}</a>}</td>}
                     </tr>
                   );
                 })}
@@ -371,7 +392,7 @@ const related = [
         <div class="card p-5 sm:p-6 max-w-3xl space-y-4">
           <p class="text-slate-700">{t(lang, 'v.codeP', { shop: v.name, site: SITE_NAME })}</p>
           <CodeBadge slug={v.slug} onOwnPage size="md" />
-          {href && <div><a href={href} rel={REL_SPONSORED} target="_blank" class="btn-primary">{t(lang, 'c.visit', { shop: nm })} <Icon name="external-link" class="w-4 h-4" /></a></div>}
+          {href && <div><a href={href} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="vendor-coupon" class="btn-primary">{t(lang, 'c.visit', { shop: nm })} <Icon name="external-link" class="w-4 h-4" /></a></div>}
         </div>
       )}
       {code.kind === 'link-only' && (
@@ -383,12 +404,6 @@ const related = [
         <p class="text-slate-700 max-w-[70ch]">{t(lang, 'v.codeNoneP', { shop: v.name })} <a href={L('/discount-codes/')} class="text-link">{t(lang, 'v.codeCompare')}</a></p>
       )}
     </section>
-
-    {alternatives.length > 0 && (
-      <div id="alternatives">
-        <CompareBox shops={alternatives} note={t(lang, 'v.altNote', { region: v.region, shop: v.name })} />
-      </div>
-    )}
 
     <FAQ items={faqs} />
 
@@ -403,15 +418,23 @@ const related = [
     <RelatedLinks links={related} />
     <Disclosure />
   </div>
-  {href && (
+  {href ? (
     <div class="sticky-cta lg:hidden" role="region" aria-label={t(lang, 'v.stickyAria', { nm })}>
       <div class="min-w-0 flex-1 leading-tight">
         <div class="font-bold text-slate-900 truncate">{nm}</div>
         {code.kind === 'code' ? (
-          <button type="button" data-copy={code.code} class="min-h-[32px] text-left text-sm text-slate-700 whitespace-nowrap" aria-label={t(lang, 'c.copyCode', { code: code.code })}>{t(lang, 'c.code')} <code class="font-mono font-bold text-teal-900 underline underline-offset-2">{code.code}</code>{code.percent ? ` · ${F.pct(code.percent, 0)}` : ''}</button>
+          <button type="button" data-copy={code.code} data-brand={v.slug} class="min-h-[32px] text-left text-sm text-slate-700 whitespace-nowrap" aria-label={t(lang, 'c.copyCode', { code: code.code })}>{t(lang, 'c.code')} <code class="font-mono font-bold text-teal-900 underline underline-offset-2">{code.code}</code>{code.percent ? ` · ${F.pct(code.percent, 0)}` : ''}</button>
         ) : <div class="text-sm text-slate-600">{t(lang, 'v.auditScore')} {score} / 5</div>}
       </div>
-      <a href={href} rel={REL_SPONSORED} target="_blank" class="btn-primary shrink-0">{t(lang, 'v.visitShop')} <Icon name="external-link" class="w-4 h-4" /></a>
+      <a href={href} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="vendor-sticky" class="btn-primary shrink-0">{t(lang, 'v.visitShop')} <Icon name="external-link" class="w-4 h-4" /></a>
+    </div>
+  ) : alternatives.length > 0 && (
+    <div class="sticky-cta lg:hidden" role="region" aria-label={t(lang, 'v.seeAlternatives')}>
+      <div class="min-w-0 flex-1 leading-tight">
+        <div class="font-bold text-slate-900 truncate">{nm}</div>
+        <div class="text-sm text-slate-600">{t(lang, 'v.auditScore')} {score} / 5</div>
+      </div>
+      <a href="#alternatives" class="btn-primary shrink-0">{t(lang, 'v.seeAlternatives')}</a>
     </div>
   )}
 </BaseLayout>

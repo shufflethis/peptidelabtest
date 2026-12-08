@@ -49,7 +49,7 @@ const table = (rows: typeof D.based) => rows;
                     <td class="num">{F.score(v.overallScore)}</td>
                     <td class="num">{t(lang, 'sc.repVal', { n: v.coaStats.opened, p: v.coaStats.portalVerified })}</td>
                     <td class="min-w-[9rem]">{shipsToText(lang, v.slug)}</td>
-                    <td>{isPartner(v.slug) && shopHref(v.slug) ? <a href={shopHref(v.slug)!} rel={REL_SPONSORED} target="_blank" class="text-link whitespace-nowrap">{t(lang, 'c.visit', { shop: shopShort(v.name) })} <Icon name="external-link" class="w-3.5 h-3.5 inline" /></a> : <a href={L(`/vendors/${v.slug}/`)} class="text-link whitespace-nowrap">{t(lang, 'bl.review')}</a>}</td>
+                    <td>{isPartner(v.slug) && shopHref(v.slug) ? <a href={shopHref(v.slug)!} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="shops-by-country" class="text-link whitespace-nowrap">{t(lang, 'c.visit', { shop: shopShort(v.name) })} <Icon name="external-link" class="w-3.5 h-3.5 inline" /></a> : <a href={L(`/vendors/${v.slug}/`)} class="text-link whitespace-nowrap">{t(lang, 'bl.review')}</a>}</td>
                   </tr>
                 ))}
               </tbody>

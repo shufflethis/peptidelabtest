@@ -58,7 +58,7 @@ const regions = ['EU', 'US'].map((r) => ({
                 </div>
                 <div class="flex flex-wrap items-center gap-3">
                   {!hideCodes && <CodeBadge slug={p.slug} />}
-                  {o.href && <a href={o.href} rel={REL_SPONSORED} target="_blank" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(p.name) })} <Icon name="external-link" class="w-4 h-4" /></a>}
+                  {o.href && <a href={o.href} rel={REL_SPONSORED} target="_blank" data-brand={p.slug} data-slot="where-to-buy" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(p.name) })} <Icon name="external-link" class="w-4 h-4" /></a>}
                 </div>
               </li>
             );

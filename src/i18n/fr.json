@@ -634,14 +634,14 @@
   },
   "v": {
     "title": [
-      "{nm} : avis et test, rapports de labo et prix",
-      "{nm} : avis, rapports de labo et prix",
-      "{nm} : avis et test"
+      "{nm} Avis ({year}) : {score}/5 et {opened} COAs",
+      "{nm} Test {year} : {score}/5 et prix",
+      "{nm} : {score}/5 ({year})"
     ],
     "titleNoPrices": [
-      "{nm} : avis et test, rapports de labo",
-      "{nm} : avis, rapports de labo",
-      "{nm} : avis et test"
+      "{nm} Avis ({year}) : {score}/5 et {opened} COAs",
+      "{nm} Test {year} : {score}/5 et labo",
+      "{nm} : {score}/5 ({year})"
     ],
     "h1": "{shop} : avis et test {year}. Rapports de laboratoire, prix et fiabilité",
     "description": [
@@ -775,9 +775,9 @@
   },
   "vcp": {
     "title": [
-      "{nA} vs {nB} : rapports de labo, prix et notes",
-      "{nA} vs {nB} : rapports de labo et prix",
-      "{nA} vs {nB} : comparatif"
+      "{nA} ({sA}) vs {nB} ({sB}) : COAs et prix {year}",
+      "{nA} vs {nB} ({year}) : {sA} vs {sB}",
+      "{nA} vs {nB} : rapports et prix"
     ],
     "description": [
       "{nA} ({sA}/5) face à {nB} ({sB}/5) : rapports de laboratoire, vérification sur le portail et prix au mg de {n} produits communs. Comparez les deux.",

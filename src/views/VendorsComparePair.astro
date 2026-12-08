@@ -119,7 +119,7 @@ const related = [
             <SubscoreBars vendor={v} compact />
             <CodeBadge slug={v.slug} />
             <div class="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2">
-              {href && <a href={href} rel={REL_SPONSORED} target="_blank" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(v.name) })} <Icon name="external-link" class="w-4 h-4" /></a>}
+              {href && <a href={href} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="vendors-compare" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(v.name) })} <Icon name="external-link" class="w-4 h-4" /></a>}
               <a href={L(`/vendors/${v.slug}/#lab-reports`)} class="text-link">{t(lang, 'c.seeReports')}</a>
             </div>
           </div>

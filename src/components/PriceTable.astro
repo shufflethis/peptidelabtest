@@ -78,7 +78,7 @@ const S = (k: string, v?: any) => t(lang, `c.pt.${k}`, v);
               {o.href ? (
                 <div class="flex flex-col items-start gap-2">
                   <CodeBadge slug={o.vendor.slug} size="xs" />
-                  <a href={o.href} rel={REL_SPONSORED} target="_blank" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(o.vendor.name) })} <Icon name="external-link" class="w-4 h-4" /></a>
+                  <a href={o.href} rel={REL_SPONSORED} target="_blank" data-brand={o.vendor.slug} data-slot="price-table" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(o.vendor.name) })} <Icon name="external-link" class="w-4 h-4" /></a>
                 </div>
               ) : (
                 <a href={lp(lang, `/vendors/${o.vendor.slug}/`)} class="text-link whitespace-nowrap">{t(lang, 'c.readReview')}</a>
