@@ -3,6 +3,7 @@
     { "source": "/peptide-price-index", "destination": "/price-index/", "permanent": true },
     { "source": "/peptide-price-index/", "destination": "/price-index/", "permanent": true },
     { "source": "/:lang(de|es|fr|it)/peptide-price-index", "destination": "/:lang/price-index/", "permanent": true },
-    { "source": "/:lang(de|es|fr|it)/peptide-price-index/", "destination": "/:lang/price-index/", "permanent": true }
+    { "source": "/:lang(de|es|fr|it)/peptide-price-index/", "destination": "/:lang/price-index/", "permanent": true },
+    { "source": "/sitemap.xml", "destination": "/sitemap-index.xml", "permanent": true }
   ]
 }
