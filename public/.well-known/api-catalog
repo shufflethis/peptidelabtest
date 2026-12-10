@@ -1,0 +1,46 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://www.peptidelabtest.org/api/search",
+      "service-desc": [
+        {
+          "href": "https://www.peptidelabtest.org/openapi.json",
+          "type": "application/vnd.oai.openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.peptidelabtest.org/methodology/",
+          "type": "text/html"
+        }
+      ],
+      "service-meta": [
+        {
+          "href": "https://www.peptidelabtest.org/auth.md",
+          "type": "text/markdown"
+        }
+      ]
+    },
+    {
+      "anchor": "https://www.peptidelabtest.org/api/mcp",
+      "service-desc": [
+        {
+          "href": "https://www.peptidelabtest.org/.well-known/mcp.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.peptidelabtest.org/llms.txt",
+          "type": "text/plain"
+        }
+      ],
+      "service-meta": [
+        {
+          "href": "https://www.peptidelabtest.org/auth.md",
+          "type": "text/markdown"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "PeptideLabIndex (peptidelabtest.org)",
+  "description": "Independent desk audit of EU and US research-use-only (RUO) peptide vendors: lab-portal COA verification, fill-accuracy measurements, test-panel depth, legal transparency, and single-vial price-per-mg comparisons.",
+  "version": "1.0.0",
+  "url": "https://www.peptidelabtest.org/api/mcp",
+  "preferredTransport": "JSONRPC",
+  "provider": {
+    "organization": "FINAL MASTER LLC",
+    "url": "https://www.peptidelabtest.org/about/"
+  },
+  "documentationUrl": "https://www.peptidelabtest.org/methodology/",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/plain", "application/json"],
+  "skills": [
+    {
+      "id": "search_vendors",
+      "name": "Search audited research peptide vendors",
+      "description": "Filter EU and US research peptide suppliers by region, name, minimum audit score, or partner status.",
+      "tags": ["peptides", "vendors", "coa", "audit", "ruo"],
+      "examples": [
+        "List top-scoring EU research peptide vendors with verified lab reports.",
+        "Which US partner shops carry verified COAs?"
+      ]
+    },
+    {
+      "id": "compare_compound_prices",
+      "name": "Compare single-vial price per mg",
+      "description": "Compare recorded USD or EUR single-vial prices and price per mg for any of the 20 tracked research peptide compounds.",
+      "tags": ["pricing", "price-per-mg", "peptides", "comparison"],
+      "examples": [
+        "Compare EUR price per mg for BPC-157 across audited European shops.",
+        "Show USD single-vial listings for GHK-Cu 50mg."
+      ]
+    },
+    {
+      "id": "lookup_coa",
+      "name": "Look up opened & portal-verified COA reports",
+      "description": "Search opened and lab-portal-verified Certificate of Analysis records by report ID, lot code, lab name, compound, or shop.",
+      "tags": ["coa", "lab-verification", "janoshik", "freedom-diagnostics"],
+      "examples": [
+        "Look up Freedom Diagnostics report Bluu2612081152.",
+        "Show portal-verified COAs for GHK-Cu."
+      ]
+    },
+    {
+      "id": "get_vendor_audit",
+      "name": "Get full vendor audit dossier",
+      "description": "Retrieve complete subscores, COA statistics, testing labs, legal entity, strengths, weaknesses, and disclosed partner details for a vendor slug.",
+      "tags": ["audit", "due-diligence", "coa"],
+      "examples": [
+        "Return the full desk audit for molequa.",
+        "Return the full desk audit for bluum-peptides."
+      ]
+    }
+  ]
+}

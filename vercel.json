@@ -8,16 +8,49 @@
   ],
   "rewrites": [
     { "source": "/.well-known/mcp/server-card.json", "destination": "/.well-known/mcp.json" },
+    { "source": "/.well-known/agent.json", "destination": "/.well-known/agent-card.json" },
     { "source": "/.well-known/webmcp", "destination": "/.well-known/webmcp.json" },
-    { "source": "/.well-known/openapi.json", "destination": "/openapi.json" }
+    { "source": "/.well-known/openapi.json", "destination": "/openapi.json" },
+    { "source": "/.well-known/auth.md", "destination": "/auth.md" },
+    {
+      "source": "/",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/api/markdown?path=/"
+    },
+    {
+      "source": "/((?!api/|_astro/|og/|data/|badge/|video/|\\.well-known/|favicon\\.svg|robots\\.txt|sitemap.*\\.xml|llms.*\\.txt|openapi\\.json|auth\\.md|webmcp\\.js|coa-updates\\.xml).*)",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/api/markdown?path=/$1"
+    }
   ],
   "headers": [
     {
-      "source": "/.well-known/(.*)",
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/.well-known/api-catalog",
+      "headers": [
+        { "key": "Content-Type", "value": "application/linkset+json; charset=utf-8" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Cache-Control", "value": "public, max-age=300, s-maxage=3600" }
+      ]
+    },
+    {
+      "source": "/.well-known/(.*\\.json|webmcp)",
       "headers": [
         { "key": "Content-Type", "value": "application/json; charset=utf-8" },
         { "key": "Access-Control-Allow-Origin", "value": "*" },
         { "key": "Cache-Control", "value": "public, max-age=300, s-maxage=3600" }
+      ]
+    },
+    {
+      "source": "/auth.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
       ]
     },
     {

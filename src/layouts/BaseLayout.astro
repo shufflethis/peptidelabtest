@@ -132,8 +132,11 @@ const showSwitch = translated && LIVE_LANGS.length > 1;
     <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
     <link rel="alternate" type="application/rss+xml" title="COA Report Updates" href="/coa-updates.xml" />
     <link rel="describedby" type="application/openapi+json" title="OpenAPI 3.1 Specification" href="/openapi.json" />
+    <link rel="api-catalog" type="application/linkset+json" title="API Catalog" href="/.well-known/api-catalog" />
     <link rel="mcp" type="application/json" title="MCP Server Card" href="/.well-known/mcp.json" />
+    <link rel="agent-card" type="application/json" title="A2A Agent Card" href="/.well-known/agent-card.json" />
     <link rel="webmcp" type="application/json" title="WebMCP Manifest" href="/.well-known/webmcp.json" />
+    <link rel="alternate" type="text/markdown" title="Markdown" href={canonicalUrl} />
     {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s).replace(/</g, '\\u003c')} />)}
     <script is:inline>
       (function(){
