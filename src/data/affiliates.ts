@@ -129,8 +129,10 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'limitless-life-nootropics': {
     slug: 'limitless-life-nootropics',
     baseUrl: 'https://www.limitlesslifenootropics.com/',
-    // Approved 2026-11-25, 15% commission. Await the account-specific Everflow link and editorial placement confirmation.
-    affiliateUrl: '',
+    // Approved 2026-11-25 (15% commission). Personal Everflow link received 2026-12-01 and approved in writing
+    // for the English /vendors/limitless-life-nootropics/ review ONLY (rendered via reviewLinkOffer in Vendor.astro).
+    // Keep isApproved: false and hold LABINDEX until Courtney confirms code placement in writing.
+    affiliateUrl: 'https://www.limitlesslifenootropics.com/?_ef_transaction_id=&oid=1&affid=11048',
     isApproved: false,
     hasProgram: true,
     network: 'In-House',
@@ -347,13 +349,16 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'biolongevity-labs': {
     slug: 'biolongevity-labs',
     baseUrl: 'https://biolongevitylabs.com/',
-    // In-house program on HasOffers (affiliates.biolongevitylabs.com). Tracking link + coupon exist only in the
-    // owner's dashboard; set affiliateUrl/promoCode and isApproved: true once the owner provides them.
-    affiliateUrl: 'https://biolongevitylabs.com/',
-    isApproved: false,
+    // Approved 2026-11-21 (HasOffers); migrated to TellATribe portal and verified 2026-12-10:
+    // store link https://biolongevitylabs.com/r/gorden (307 -> /?ref=gorden), code GORDEN, 15%-40% tiers.
+    // Reader discount % not explicitly published in portal; omit discountPercent and keep code on vendor page only.
+    affiliateUrl: 'https://biolongevitylabs.com/r/gorden',
+    isApproved: true,
     hasProgram: true,
     network: 'In-House',
-    signupUrl: 'https://affiliates.biolongevitylabs.com',
+    signupUrl: 'https://bll.tellatribe.com/',
+    promoCode: 'GORDEN',
+    codeOnlyOnVendorPage: true,
   },
 };
 

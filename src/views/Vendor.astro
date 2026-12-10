@@ -37,6 +37,10 @@ const code = codeInfo(v.slug, true);
 // Written exception names the German review. Leave all shared affiliate placements disabled.
 const reviewConfig = lang === 'de' && slug === 'peptidprofi' ? AFFILIATE_CONFIG.peptidprofi : undefined;
 const reviewOffer = reviewConfig?.promoCode && reviewConfig.affiliateUrl && reviewConfig.discountPercent ? reviewConfig : undefined;
+// Written approval (2026-12-01) covers the Everflow link on the English Limitless review only; hold LABINDEX code until confirmed.
+const reviewLinkConfig = lang === 'en' && slug === 'limitless-life-nootropics' ? AFFILIATE_CONFIG['limitless-life-nootropics'] : undefined;
+const reviewLinkOffer = reviewLinkConfig?.affiliateUrl ? reviewLinkConfig : undefined;
+const hasReviewScopedOffer = Boolean(reviewOffer || reviewLinkOffer);
 const rank = publicVendorRank(v.slug);
 const st = v.coaStats;
 const labs = v.testingLabs.map((l) => l.replace(/\s*\(.*\)\s*$/, ''));
@@ -44,7 +48,7 @@ const reports = v.coaExamples;
 const fillRows = reports.map((r) => ({ label: `${compoundShort(r.compound)}${r.labelMg ? ` ${F.mg(r.labelMg)}` : ''}`, sub: r.lab, labelMg: r.labelMg, measuredMg: r.measuredMg, verified: r.verifiable }));
 const products = [...v.products].sort((a, b) => compoundShort(a.compound).localeCompare(compoundShort(b.compound)) || (a.vialMg ?? 0) - (b.vialMg ?? 0));
 const currencies = Array.from(new Set(products.map((p) => p.currency)));
-const alternatives = partner || reviewOffer ? [] : alternativesFor(raw, 3);
+const alternatives = partner || hasReviewScopedOffer ? [] : alternativesFor(raw, 3);
 const topAlt = alternatives[0];
 const topAltHref = topAlt ? shopHref(topAlt.slug) : null;
 const pairs = shopPairsFor(v.slug);
@@ -90,6 +94,8 @@ const legitShort = [
 const codeAnswer =
   reviewOffer
     ? 'Das Leserangebot und seine Bedingungen stehen oben im Abschnitt „PeptidProfi-Leserangebot“.'
+    : reviewLinkOffer
+      ? `We have a disclosed partner link for ${v.name} on this review page, without a published reader discount code at this time.`
     : code.kind === 'code'
     ? t(lang, 'v.codeYes', { shop: v.name, code: code.code, site: SITE_NAME, pct: code.percent ? ` (${t(lang, 'c.forPct', { n: code.percent })})` : '' })
     : code.kind === 'link-only'
@@ -174,7 +180,7 @@ const related = [
           <div class="flex flex-wrap items-center gap-2 text-sm text-slate-700">
             <span class="chip bg-white ring-1 ring-slate-300 text-slate-800"><Icon name="map-pin" class="w-4 h-4" />{v.region} · {v.originCountry}</span>
             <VerifyBadge level={vendorVerify(v)} text={st.opened ? t(lang, 'c.portalOf', { p: st.portalVerified, o: st.opened }) : undefined} />
-            {partner || reviewOffer ? <span class="chip bg-teal-50 text-teal-900 ring-1 ring-teal-300">{t(lang, 'v.partnerChip')}</span> : <span class="chip bg-slate-100 text-slate-700 ring-1 ring-slate-300">{t(lang, 'v.notPartnerChip')}</span>}
+            {partner || hasReviewScopedOffer ? <span class="chip bg-teal-50 text-teal-900 ring-1 ring-teal-300">{t(lang, 'v.partnerChip')}</span> : <span class="chip bg-slate-100 text-slate-700 ring-1 ring-slate-300">{t(lang, 'v.notPartnerChip')}</span>}
           </div>
           <h1 class="h1 mt-4">{h1}</h1>
           <p class="lead mt-4" data-answer>{intro}</p>
@@ -197,6 +203,13 @@ const related = [
               <button type="button" data-copy={reviewOffer.promoCode} data-brand={v.slug} class="btn-ghost w-full" aria-label={`Code ${reviewOffer.promoCode} kopieren`}><Icon name="copy" class="w-4 h-4" />Code kopieren</button>
               <p class="text-sm text-slate-700">Werbung / Affiliate-Link: Bei einem Kauf über diesen Link können wir eine Provision erhalten. Nur für Forschungszwecke.</p>
               <a href={reviewOffer.affiliateUrl} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="vendor-hero-offer" class="btn-primary w-full">Zu PeptidProfi <Icon name="external-link" class="w-4 h-4" /></a>
+            </section>
+          ) : reviewLinkOffer ? (
+            <section id="limitless-partner" aria-labelledby="limitless-partner-title" class="space-y-3 rounded-xl border border-teal-200 bg-teal-50/60 p-4">
+              <h2 id="limitless-partner-title" class="font-semibold text-slate-900">Partner link</h2>
+              <a href={reviewLinkOffer.affiliateUrl} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="vendor-hero-offer" class="btn-primary w-full">{t(lang, 'c.visit', { shop: nm })} <Icon name="external-link" class="w-4 h-4" /></a>
+              <a href="#lab-reports" class="btn-ghost w-full">{t(lang, 'c.seeReports')}</a>
+              <p class="text-sm text-slate-700">Affiliate disclosure: We may earn a commission if you purchase through this link. For research use only; editorial scores remain independent.</p>
             </section>
           ) : href ? (
             <>
@@ -400,6 +413,8 @@ const related = [
       )}
       {reviewOffer ? (
         <p class="text-slate-700 max-w-[70ch]">Den Leser-Code und den gekennzeichneten Partnerlink finden Sie im <a href="#peptidprofi-partner" class="text-link">PeptidProfi-Leserangebot</a>.</p>
+      ) : reviewLinkOffer ? (
+        <p class="text-slate-700 max-w-[70ch]">We have a disclosed partner link for {v.name} in the <a href="#limitless-partner" class="text-link">Partner link</a> box above (no published reader code yet).</p>
       ) : code.kind === 'none' && (
         <p class="text-slate-700 max-w-[70ch]">{t(lang, 'v.codeNoneP', { shop: v.name })} <a href={L('/discount-codes/')} class="text-link">{t(lang, 'v.codeCompare')}</a></p>
       )}
