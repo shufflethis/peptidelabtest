@@ -375,13 +375,18 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'molequa': {
     slug: 'molequa',
     baseUrl: 'https://molequa.com/',
-    // Verified 2026-12-10: self-serve affiliate program (15%-20%, SEPA EUR 50 min, 10% reader code). Not applied yet.
-    affiliateUrl: 'https://molequa.com/',
-    isApproved: false,
+    // Activated & verified in dashboard 2026-12-10: link https://molequa.com/?promo=LABINDEX (HTTP 200) +
+    // product deep links (?promo=LABINDEX verified HTTP 200), code LABINDEX (-15% off products, excl. shipping),
+    // 15% Start / 18% Pro (25+) / 20% Elite (75+), SEPA payout from EUR 50. No coupon-site ban in terms/dashboard.
+    affiliateUrl: 'https://molequa.com/?promo=LABINDEX',
+    isApproved: true,
     hasProgram: true,
     network: 'In-House',
     signupUrl: 'https://molequa.com/en/affiliate/',
-    codeOnlyOnVendorPage: true,
+    promoCode: 'LABINDEX',
+    discountPercent: 15,
+    discountNote: '15% OFF products (shipping excluded)',
+    codeOnlyOnVendorPage: false,
   },
 };
 

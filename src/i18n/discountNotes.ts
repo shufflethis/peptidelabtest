@@ -21,6 +21,12 @@ const NOTES: Record<string, Partial<Record<Lang, string>>> = {
   '20% OFF non-sale items': { de: '20 % Rabatt auf Artikel ohne Angebotspreis', es: '20 % de descuento en artículos sin oferta', fr: '20 % de remise sur les articles hors promotion', it: '20% di sconto sugli articoli non in offerta' },
   '20% OFF research catalog': { de: '20 % Rabatt auf den Forschungskatalog', es: '20 % de descuento en el catálogo de investigación', fr: '20 % de remise sur le catalogue de recherche', it: '20% di sconto sul catalogo di ricerca' },
   '25% OFF catalog': { de: '25 % Rabatt auf den Katalog', es: '25 % de descuento en el catálogo', fr: '25 % de remise sur le catalogue', it: '25% di sconto sul catalogo' },
+  '15% OFF products (shipping excluded)': {
+    de: '15 % Rabatt auf Produkte (ohne Versand)',
+    es: '15 % de descuento en productos (sin envío)',
+    fr: '15 % de remise sur les produits (hors livraison)',
+    it: '15% di sconto sui prodotti (spedizione esclusa)',
+  },
 };
 
 export function discountNote(lang: Lang, note: string | undefined): string | undefined {
