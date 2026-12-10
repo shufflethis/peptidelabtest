@@ -360,6 +360,29 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     promoCode: 'GORDEN',
     codeOnlyOnVendorPage: true,
   },
+  'bluum-peptides': {
+    slug: 'bluum-peptides',
+    baseUrl: 'https://bluumpeptides.com/',
+    // Verified 2026-12-10: custom Medusa partner portal (20% first / 10% reorders 12m, ACH $0 min,
+    // explicitly allows editorial review/comparison sites; bans coupon/deal sites). Not applied yet.
+    affiliateUrl: 'https://bluumpeptides.com/',
+    isApproved: false,
+    hasProgram: true,
+    network: 'In-House',
+    signupUrl: 'https://partners.bluumpeptides.com/signup',
+    codeOnlyOnVendorPage: true,
+  },
+  'molequa': {
+    slug: 'molequa',
+    baseUrl: 'https://molequa.com/',
+    // Verified 2026-12-10: self-serve affiliate program (15%-20%, SEPA EUR 50 min, 10% reader code). Not applied yet.
+    affiliateUrl: 'https://molequa.com/',
+    isApproved: false,
+    hasProgram: true,
+    network: 'In-House',
+    signupUrl: 'https://molequa.com/en/affiliate/',
+    codeOnlyOnVendorPage: true,
+  },
 };
 
 export function resolveVendorLink(slug: string): {

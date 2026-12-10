@@ -8247,6 +8247,231 @@
   "rank": 17
  },
  {
+  "slug": "bluum-peptides",
+  "name": "Bluum Peptides",
+  "shopUrl": "https://bluumpeptides.com/",
+  "region": "US",
+  "originCountry": "US",
+  "shipsTo": "US-only",
+  "shipsToConfirmed": [
+   "US"
+  ],
+  "legalEntity": "Bluum LLC (Wyoming limited liability company, founded 2024; Bluum Peptides is a trade name of Bluum LLC), business and mailing address 30 N Gould St Ste N, Sheridan, WY 82801, US; returns address 1211 W 6th St Ste 600 #196, Austin, TX 78703, US; governed by Wyoming law",
+  "testingLabs": [
+   "Freedom Diagnostics Testing",
+   "Horizon Analytical",
+   "BioRegen"
+  ],
+  "coaAccess": "Public COA lookup library searchable by compound or lot number (173 published reports, 72 current lots on 2026-12-10). All 8 sampled reports across Freedom Diagnostics Testing, BioRegen and Horizon Analytical were opened and read as PDFs on the laboratory domains. Catalog pages, product listings and single-vial prices require signing into an account.",
+  "coaExamples": [
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 10mg",
+    "labelMg": 10,
+    "measuredMg": 10.79,
+    "purityPercent": 99.63,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Bluu2612081152 (lot BPC10-165L)",
+    "testDate": "2026-12-09",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Bluu2612081152.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-c 10mg",
+    "labelMg": 10,
+    "measuredMg": 10.62,
+    "purityPercent": 99.54,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Bluu2612081157 (lot MOT10-165L)",
+    "testDate": "2026-12-09",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Bluu2612081157.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 500mg",
+    "labelMg": 500,
+    "measuredMg": 517.78,
+    "purityPercent": 99.43,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Bluu2612081162 (lot NAD500-165L)",
+    "testDate": "2026-12-09",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Bluu2612081162.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "tesamorelin",
+    "shopProductName": "Tesamorelin 20mg",
+    "labelMg": 20,
+    "measuredMg": 21.29,
+    "purityPercent": 99.93,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Bluu2609289066 (lot TES202609-148I)",
+    "testDate": "2026-09-28",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Bluu2609289066.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "pt-141",
+    "shopProductName": "PT-141 10mg",
+    "labelMg": 10,
+    "measuredMg": 9.37,
+    "purityPercent": 99.94,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Bluu2610260446 (lot PT102610-160A)",
+    "testDate": "2026-10-27",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Bluu2610260446.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "ss-31",
+    "shopProductName": "SS-31 10mg",
+    "labelMg": 10,
+    "measuredMg": 12.77,
+    "purityPercent": 99.88,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Bluu2609099029 (lot 2s102609-137k)",
+    "testDate": "2026-09-09",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Bluu2609099029.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "epithalon",
+    "shopProductName": "Epithalon 10mg",
+    "labelMg": 10,
+    "measuredMg": 11.95,
+    "purityPercent": 99.4,
+    "lab": "BioRegen",
+    "reportId": "#13253 / key BLUUMPEP0 (lot blank on lab COA; shop lists EPI102603-61K)",
+    "testDate": "2026-06-01",
+    "dateType": "analyzed",
+    "url": "https://bioregen.com/wp-content/uploads/2026/06/13253_Bluum_Peptides_Epithalon_Epitalon_10mg.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "semax",
+    "shopProductName": "Semax 10mg",
+    "labelMg": 10,
+    "measuredMg": 9.82,
+    "purityPercent": 99.34,
+    "lab": "Horizon Analytical",
+    "reportId": "#1013020 (lot SMX102606-107A; archived lot)",
+    "testDate": "2026-06-26",
+    "dateType": "analyzed",
+    "url": "https://app.horizonanalytical.com/api/public/certificates/TaHUSiXYO3Ces4cdybVxE",
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   }
+  ],
+  "panels": {
+   "hplc": true,
+   "lcms": true,
+   "mass": true,
+   "endotoxin": true,
+   "sterility": null,
+   "heavyMetals": true,
+   "microbialPCR": true
+  },
+  "paymentMethods": [
+   "Visa and American Express credit or debit cards (Mastercard and Discover not accepted)",
+   "Apple Pay and Google Pay (where supported)",
+   "ACH bank transfer (listed on official info page; checkout requires account)",
+   "Bitcoin (listed on official info page; checkout requires account)"
+  ],
+  "freeShippingThreshold": "Free 2-Day Air on one-time US orders of $200 or more after discounts ($50 or more on subscriptions); below $200, 2-Day Air is $11.99 and Overnight Air is $34.99.",
+  "dispatchInfo": "In-stock orders placed before 13:00 CT on business days ship the same day; later, weekend or holiday orders ship the next business day. Ships to US addresses only, with standard transit estimates of 2 to 5 business days, 2-Day Air and Overnight Air; specific carriers are not named. First orders require a 21+ delivery signature, damaged shipments must be reported within 48 hours and unopened items may be returned within 30 days. The dispatch facility address is not published.",
+  "products": [],
+  "subscores": {
+   "labVerification": 7,
+   "fillAccuracy": 5,
+   "panelDepth": 7,
+   "entityTransparency": 6,
+   "dispatchReliability": 7,
+   "valuePerMg": -1
+  },
+  "subscore_reasons": {
+   "labVerification": "All 8 sampled reports across Freedom Diagnostics Testing (6), BioRegen (1) and Horizon Analytical (1) were read as PDFs on the laboratory domains and name Bluum, Bluum Peptides or Bluum LLC; all 6 Freedom Diagnostics PDFs match the shop copies byte-for-byte. However, product pages require an account so lots cannot be matched to live listings, the BioRegen PDF leaves the lot field blank while the shop lookup lists EPI102603-61K, and no retail vial was tested.",
+   "fillAccuracy": "The 8 opened reports measured 93.7% to 127.7% of the label amount. Six of 8 sit between 93.7% and 107.9%, while PT-141 10mg is below label at 93.7%, Epithalon 10mg is 119.5% and SS-31 10mg reaches 127.7%.",
+   "panelDepth": "The 6 opened Freedom Diagnostics reports cover HPLC-UV purity, LC-MS identity, net content, LAL endotoxin, a microbial PCR screen and ICP-MS heavy metals; the Horizon Analytical Semax lot includes UPLC-MS plus a separate endotoxin report, while BioRegen Epithalon covers UHPLC-MS only. Across all 72 current lots, 66 list endotoxin, 21 list PCR and 14 list heavy metals. The shop labels the PCR screen as sterility, which is not a USP sterility test.",
+   "entityTransparency": "The terms, privacy policy and info pages consistently name Bluum LLC, a Wyoming LLC founded in 2024 under Wyoming law, with a Sheridan mailing address and an Austin returns address, and disclaim affiliation with Bluum Lab LLC; the dispatch address is not published and Bluum LLC was not checked in the Wyoming business register for this audit.",
+   "dispatchReliability": "A 13:00 CT weekday same-day cutoff, 2-Day Air and Overnight Air rates, free-shipping thresholds, US-only delivery, 21+ first-order signature, a 48-hour damage window and a 30-day unopened return policy are published; specific carriers are not named and no delivery was tested.",
+   "valuePerMg": "Catalog collections, search and all product pages redirect unauthenticated visitors to the login page, so no single-vial prices could be recorded and price per mg could not be assessed."
+  },
+  "strengths": [
+   "All 8 sampled reports across Freedom Diagnostics Testing, BioRegen and Horizon Analytical could be opened as PDFs on the laboratory domains with Bluum named as client or brand, and all 6 Freedom Diagnostics PDFs matched the shop copies byte-for-byte.",
+   "The public COA library (173 reports, 72 current lots) publishes results below 98% purity alongside full-panel reports (endotoxin, microbial PCR and ICP-MS heavy metals) on multiple current lots."
+  ],
+  "weaknesses": [
+   "Catalog collections and product pages redirect unauthenticated visitors to sign in, so no live single-vial prices could be recorded and no COA could be matched to a live product listing.",
+   "Bluum labels Freedom Diagnostics' microbial DNA PCR screen as sterility, cites select ISO/IEC 17025 testing with Vanguard Laboratory even though 0 of 173 library reports are from Vanguard, and lists 10mg net content and lot EPI102603-61K for Epithalon #13253 while BioRegen's original PDF measures 11.95 mg and leaves the lot blank."
+  ],
+  "verdict": "Bluum Peptides keeps its catalog and single-vial prices behind an account login wall, so no prices were recorded. Its public COA lookup holds 173 reports (72 current lots), and all 8 sampled reports across Freedom Diagnostics Testing, BioRegen and Horizon Analytical were read as PDFs on the laboratory domains; measured content ranged from 93.7% to 127.7% of label, and testing pages cite Vanguard Laboratory despite 0 Vanguard reports in the library.",
+  "summary": "US research-peptide shop at bluumpeptides.com operated by Bluum LLC (Wyoming, founded 2024), shipping to US addresses only, with a public 173-report COA lookup library. Catalog pages and product URLs redirect unauthenticated visitors to sign in, while legal pages disclose a Sheridan mailing address and an Austin returns address.",
+  "notes": "On 2026-12-10, GET requests to /collections, /collections/all, /search and all 17 tracked-compound product URLs returned HTTP 302 redirecting to /login, even in a browser session after accepting the 21+ age gate (bluum_age_verified=true); Terms of Service were updated 2026-12-09 and state that guest checkout is not permitted and account creation may be required before accessing product pages. No account was created and no form was submitted (read-only audit), so products is empty and valuePerMg is -1; ai-info mentions 53 products starting from $15 to $129 and llms.txt mentions MOTS-c from $39, neither of which provides verifiable single-vial SKU pricing. The sitemap and COA library include 16 of the 20 tracked compounds (no listings or COAs for retatrutide, tirzepatide, semaglutide or slu-pp-332). All 6 sampled Freedom Diagnostics Testing PDFs fetched directly from coas.freedomdiagnosticstesting.com matched the shop's Medusa S3 PDFs byte-for-byte by SHA-256. BioRegen certificate #13253 was resolved via the QR URL on the shop image (bioregen.com/report/?coa_number=13253&secret_key=BLUUMPEP0 -> bioregen.com/c/MSD98RNF7BY8/) and read as the original PDF on bioregen.com; unlike the shop lookup entry (lot EPI102603-61K, netContent 10mg), the BioRegen PDF leaves Batch/Lot # blank and reports 11.95 mg. Horizon Analytical Semax report #1013020 (archived lot SMX102606-107A) and its paired endotoxin report #1013021 (<0.05 EU/mL) were read directly as PDFs from app.horizonanalytical.com; current Horizon Analytical shop PDFs (e.g., CJC-1295 No DAC lot DPS-4758223 #1027190 and Ipamorelin lot IPA102607-122A #1017787) carry only a generic QR link to horizonanalytical.com/verify-coa (search form not submitted). Payment disclosures vary slightly across pages: the homepage FAQ names Visa, American Express, Apple Pay and Google Pay (excluding Mastercard and Discover), ai-info lists cards/Apple Pay plus discounted ACH and Bitcoin, and Terms sec. 11 also notes non-card options such as Zelle, Venmo or bank transfer where offered. The 3 current lots under 98% purity in the library are AHK-Cu 100mg (96.63%), 6c Peptide 10mg (95.17%) and Sermorelin 10mg (97.81%).",
+  "sources": [
+   "https://bluumpeptides.com/",
+   "https://bluumpeptides.com/sitemap.xml",
+   "https://bluumpeptides.com/llms.txt",
+   "https://bluumpeptides.com/agents.md",
+   "https://bluumpeptides.com/ai-info",
+   "https://bluumpeptides.com/pages/about-us",
+   "https://bluumpeptides.com/pages/contact",
+   "https://bluumpeptides.com/pages/faq",
+   "https://bluumpeptides.com/pages/how-we-test",
+   "https://bluumpeptides.com/pages/payment-billing-policy",
+   "https://bluumpeptides.com/pages/coa-lookup",
+   "https://bluumpeptides.com/policies/terms-of-service",
+   "https://bluumpeptides.com/policies/privacy-policy",
+   "https://bluumpeptides.com/policies/shipping-policy",
+   "https://bluumpeptides.com/policies/refund-policy",
+   "https://coas.freedomdiagnosticstesting.com/Bluu2612081152.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Bluu2612081157.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Bluu2612081162.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Bluu2609289066.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Bluu2610260446.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Bluu2609099029.pdf",
+   "https://bioregen.com/c/MSD98RNF7BY8/",
+   "https://bioregen.com/wp-content/uploads/2026/06/13253_Bluum_Peptides_Epithalon_Epitalon_10mg.pdf",
+   "https://app.horizonanalytical.com/api/public/certificates/TaHUSiXYO3Ces4cdybVxE",
+   "https://app.horizonanalytical.com/api/public/certificates/uZkaHrapctKKl45dKFjzA"
+  ],
+  "readAt": "2026-12-10",
+  "overallScore": 3.2,
+  "coaStats": {
+   "opened": 8,
+   "portalVerified": 8,
+   "purityMin": 99.34,
+   "purityMax": 99.94,
+   "purityMedian": 99.59,
+   "fillMinPct": 93.7,
+   "fillMaxPct": 127.7
+  },
+  "panelLabels": [
+   "HPLC purity",
+   "LC-MS identity",
+   "Measured mg",
+   "Endotoxin",
+   "Heavy metals"
+  ],
+  "blendProducts": [],
+  "blendReports": [],
+  "rank": 18
+ },
+ {
   "slug": "real-peptides",
   "name": "Real Peptides",
   "shopUrl": "https://realpeptides.co",
@@ -8902,7 +9127,7 @@
     "readAt": "2026-11-21"
    }
   ],
-  "rank": 18
+  "rank": 19
  },
  {
   "slug": "avellon-peptides",
@@ -9394,7 +9619,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 19
+  "rank": 20
  },
  {
   "slug": "ascension-peptides",
@@ -9981,7 +10206,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 20
+  "rank": 21
  },
  {
   "slug": "core-peptides",
@@ -10663,7 +10888,7 @@
     "note": "shop states >99% purity by HPLC"
    }
   ],
-  "rank": 21
+  "rank": 22
  },
  {
   "slug": "biolongevity-labs",
@@ -11030,7 +11255,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 22
+  "rank": 23
  },
  {
   "slug": "mizan-supply",
@@ -11198,7 +11423,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 23
+  "rank": 24
  },
  {
   "slug": "primal-peptides",
@@ -11456,7 +11681,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 24
+  "rank": 25
  },
  {
   "slug": "bioboostx",
@@ -11743,7 +11968,651 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 25
+  "rank": 26
+ },
+ {
+  "slug": "molequa",
+  "name": "Molequa",
+  "shopUrl": "https://molequa.com/",
+  "region": "EU",
+  "originCountry": "SK",
+  "pricesExcludeVat": false,
+  "shipsTo": "21 European countries for peptides (Slovakia, Austria, Belgium, Bulgaria, Denmark, Estonia, France, Germany, Greece, Hungary, Italy, Latvia, Liechtenstein, Lithuania, Monaco, Netherlands, Poland, Portugal, Romania, Slovenia, Spain); Croatia, Czechia, Ireland and Luxembourg are accessories-only, and individual products carry further country exclusions",
+  "shipsToConfirmed": [
+   "SK",
+   "AT",
+   "BE",
+   "BG",
+   "DK",
+   "EE",
+   "FR",
+   "DE",
+   "GR",
+   "HU",
+   "IT",
+   "LV",
+   "LI",
+   "LT",
+   "MC",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "SI",
+   "ES"
+  ],
+  "legalEntity": "IB products s.r.o., Tomanova 19, 831 07 Bratislava - mestská časť Vajnory, Slovakia; IČO 55 336 809, DIČ 2121954483, VAT ID SK2121954483 (City Court Bratislava III, section Sro, insert 168248/B). Published on the Slovak terms and privacy pages (city only) and verified in the Slovak Commercial Register and EU VIES; omitted from the English, German and Italian terms pages.",
+  "companyDetails": {
+   "operator": "IB products s.r.o.",
+   "legalForm": "s.r.o.",
+   "registrationNumber": "55 336 809",
+   "registerCourt": "Commercial Register of the City Court Bratislava III, section Sro, insert 168248/B",
+   "taxId": "2121954483",
+   "vatId": "SK2121954483",
+   "vatIdVerified": true,
+   "registeredOffice": "Tomanova 19, 831 07 Bratislava - mestská časť Vajnory, Slovakia",
+   "registeredOfficeIndependentlyChecked": true,
+   "shopPublishedAddress": "Bratislava, Slovakia (Slovak legal pages only; street address not published on shop pages; English, German and Italian terms omit the legal entity)",
+   "dispatchOrigin": "Slovakia (warehouse address withheld on returns page)"
+  },
+  "testingLabs": [
+   "Analyton Labs"
+  ],
+  "coaAccess": "Public certificate register at molequa.com/en/coa/ with shop-hosted PDFs, JSON feeds and direct verification links to analyton.com. All 12 tracked single-compound Analyton reports were opened as PDFs and JSON records on analyton.com; none of the 12 shop-hosted PDFs matched the lab SHA-256 hashes. In-stock SS-31 has no published COA, and sold-out Thymosin Alpha-1 links only to a shop-authored summary PDF citing Janoshik task #164628 without a lab URL.",
+  "coaExamples": [
+   {
+    "compound": "retatrutide",
+    "shopProductName": "Retatrutide 10 mg",
+    "batch": "MQ-RETATRUTIDE-202609",
+    "client": "Molequa",
+    "labelMg": 10,
+    "measuredMg": 9.94,
+    "purityPercent": 99.23,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00019 (lot MQ-RETATRUTIDE-202609)",
+    "testDate": "2026-10-28",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00019-W5664NN8R4/AN-2026-00019.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00019-W5664NN8R4/",
+    "shopCopyUrl": "https://molequa.com/coa/retatrutide.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 10 mg",
+    "batch": "MQ-BPC-157-202609",
+    "client": "Molequa",
+    "labelMg": 10,
+    "measuredMg": 8.87,
+    "purityPercent": 99.6,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00020 (lot MQ-BPC-157-202609)",
+    "testDate": "2026-10-28",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00020-X2TZKPTASR/AN-2026-00020.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00020-X2TZKPTASR/",
+    "shopCopyUrl": "https://molequa.com/coa/bpc-157.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "tb-500",
+    "shopProductName": "TB-500 10 mg",
+    "batch": "MQ-TB-500-202609",
+    "client": "Molequa",
+    "labelMg": 10,
+    "measuredMg": 9.89,
+    "purityPercent": 99.78,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00029 (lot MQ-TB-500-202609)",
+    "testDate": "2026-10-28",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00029-2HDS62JY4Q/AN-2026-00029.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00029-2HDS62JY4Q/",
+    "shopCopyUrl": "https://molequa.com/coa/tb-500.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "tirzepatide",
+    "shopProductName": "Tirzepatide 5 mg",
+    "batch": "MQ-TIRZEPATIDE-202609",
+    "client": "Molequa",
+    "labelMg": 5,
+    "measuredMg": 4.92,
+    "purityPercent": 99.25,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00014 (lot MQ-TIRZEPATIDE-202609)",
+    "testDate": "2026-08-01",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00014-D4N4EZDVQM/AN-2026-00014.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00014-D4N4EZDVQM/",
+    "shopCopyUrl": "https://molequa.com/coa/tirzepatide.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "ghk-cu",
+    "shopProductName": "GHK-Cu 100 mg",
+    "batch": "ATGHK-100-2608-01",
+    "client": "Molequa",
+    "labelMg": 100,
+    "measuredMg": 97.99,
+    "purityPercent": 99.58,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00015 (lot ATGHK-100-2608-01)",
+    "testDate": "2026-08-28",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00015-K5CK39G3ZM/AN-2026-00015.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00015-K5CK39G3ZM/",
+    "shopCopyUrl": "https://molequa.com/coa/ghk-cu.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "epithalon",
+    "shopProductName": "Epithalon 10 mg",
+    "batch": "MQ-EPITHALON-202609",
+    "client": "Molequa",
+    "labelMg": 10,
+    "measuredMg": 9.21,
+    "purityPercent": 99.93,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00024 (lot MQ-EPITHALON-202609)",
+    "testDate": "2026-10-28",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00024-PCJ4MTCH67/AN-2026-00024.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00024-PCJ4MTCH67/",
+    "shopCopyUrl": "https://molequa.com/coa/epithalon.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-c 10 mg",
+    "batch": "MQ-MOTS-C-202609",
+    "client": "Molequa",
+    "labelMg": 10,
+    "measuredMg": 9.11,
+    "purityPercent": 99.14,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00023 (lot MQ-MOTS-C-202609)",
+    "testDate": "2026-10-28",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00023-X7HC84EA99/AN-2026-00023.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00023-X7HC84EA99/",
+    "shopCopyUrl": "https://molequa.com/coa/mots-c.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 100 mg",
+    "batch": "ATNAD-100-2608-01",
+    "client": "Molequa",
+    "labelMg": 100,
+    "measuredMg": 97.5,
+    "purityPercent": 99.12,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00017 (lot ATNAD-100-2608-01)",
+    "testDate": "2026-09-15",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00017-YP33B8789R/AN-2026-00017.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00017-YP33B8789R/",
+    "shopCopyUrl": "https://molequa.com/coa/nad-plus.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "semax",
+    "shopProductName": "Semax 10 mg",
+    "batch": "MQ-SEMAX-202609",
+    "client": "Molequa",
+    "labelMg": 10,
+    "measuredMg": 11.5,
+    "purityPercent": 99.77,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00027 (lot MQ-SEMAX-202609)",
+    "testDate": "2026-10-28",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00027-W36PAK7RJK/AN-2026-00027.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00027-W36PAK7RJK/",
+    "shopCopyUrl": "https://molequa.com/coa/semax.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "selank",
+    "shopProductName": "Selank 10 mg",
+    "batch": "MQ-SELANK-202609",
+    "client": "Molequa",
+    "labelMg": 10,
+    "measuredMg": 9.87,
+    "purityPercent": 99.07,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00025 (lot MQ-SELANK-202609)",
+    "testDate": "2026-10-28",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00025-2XEVH3GYWE/AN-2026-00025.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00025-2XEVH3GYWE/",
+    "shopCopyUrl": "https://molequa.com/coa/selank.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "pt-141",
+    "shopProductName": "PT-141 10 mg",
+    "batch": "MQ-PT-141-202609",
+    "client": "Molequa",
+    "labelMg": 10,
+    "measuredMg": 8.87,
+    "purityPercent": 99.3,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00028 (lot MQ-PT-141-202609)",
+    "testDate": "2026-10-28",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00028-4RJXWS74MQ/AN-2026-00028.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00028-4RJXWS74MQ/",
+    "shopCopyUrl": "https://molequa.com/coa/pt-141.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   },
+   {
+    "compound": "aod-9604",
+    "shopProductName": "AOD-9604 5 mg",
+    "batch": "MQ-AOD-9604-202609",
+    "client": "Molequa",
+    "labelMg": 5,
+    "measuredMg": 4.22,
+    "purityPercent": 98.8,
+    "lab": "Analyton Labs",
+    "reportId": "AN-2026-00026 (lot MQ-AOD-9604-202609)",
+    "testDate": "2026-10-28",
+    "dateType": "issued",
+    "url": "https://analyton.com/verify/AN-2026-00026-AX3D65C5WS/AN-2026-00026.pdf",
+    "verificationUrl": "https://analyton.com/verify/AN-2026-00026-AX3D65C5WS/",
+    "shopCopyUrl": "https://molequa.com/coa/aod-9604.pdf",
+    "identicalShopCopy": false,
+    "verifiable": true,
+    "reportReadAt": "2026-12-10"
+   }
+  ],
+  "panels": {
+   "hplc": true,
+   "lcms": true,
+   "mass": true,
+   "endotoxin": true,
+   "sterility": true,
+   "heavyMetals": true,
+   "microbialCounts": true,
+   "residualSolvents": true,
+   "residualTfa": true,
+   "chiralPurity": true,
+   "waterContent": true,
+   "ph": true
+  },
+  "paymentMethods": [
+   "Credit and debit cards (Visa, Mastercard via Comgate)",
+   "Apple Pay",
+   "Bank transfer (instant bank payment via Comgate and SEPA transfer)"
+  ],
+  "freeShippingThreshold": "Free shipping over €40.00 to Slovakia, Austria, Hungary and Czechia (accessories only to Czechia), and over €150.00 to the other listed European countries.",
+  "dispatchInfo": "Dispatches from a warehouse in Slovakia via Packeta, FedEx and GLS. Paid orders placed on a business day before 14:00 are stated to ship the same day, with transit estimates of 1 to 5 business days across listed EU destinations (3 to 7 for Liechtenstein); another homepage section cites 2 to 7 business days and the about page cites dispatch within 6 hours.",
+  "products": [
+   {
+    "compound": "retatrutide",
+    "shopProductName": "Retatrutide 10 mg",
+    "vialMg": 10,
+    "price": 134.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/retatrutide/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 13.49
+   },
+   {
+    "compound": "tirzepatide",
+    "shopProductName": "Tirzepatide 5 mg",
+    "vialMg": 5,
+    "price": 71.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/tirzepatide/",
+    "inStock": false,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 14.38
+   },
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 10 mg",
+    "vialMg": 10,
+    "price": 53.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/bpc-157/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 5.39
+   },
+   {
+    "compound": "tb-500",
+    "shopProductName": "TB-500 10 mg",
+    "vialMg": 10,
+    "price": 71.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/tb-500/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 7.19
+   },
+   {
+    "compound": "ghk-cu",
+    "shopProductName": "GHK-Cu 100 mg",
+    "vialMg": 100,
+    "price": 62.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/ghk-cu/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 0.629
+   },
+   {
+    "compound": "epithalon",
+    "shopProductName": "Epithalon 10 mg",
+    "vialMg": 10,
+    "price": 44.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/epithalon/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 4.49
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-c 10 mg",
+    "vialMg": 10,
+    "price": 53.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/mots-c/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 5.39
+   },
+   {
+    "compound": "ss-31",
+    "shopProductName": "SS-31 (Elamipretide) 10 mg",
+    "vialMg": 10,
+    "price": 62.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/ss-31/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 6.29
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 100 mg",
+    "vialMg": 100,
+    "price": 44.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/nad-plus/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 0.449
+   },
+   {
+    "compound": "semax",
+    "shopProductName": "Semax 10 mg",
+    "vialMg": 10,
+    "price": 44.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/semax/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 4.49
+   },
+   {
+    "compound": "selank",
+    "shopProductName": "Selank 10 mg",
+    "vialMg": 10,
+    "price": 44.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/selank/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 4.49
+   },
+   {
+    "compound": "kpv",
+    "shopProductName": "KPV 10 mg",
+    "vialMg": 10,
+    "price": 53.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/kpv/",
+    "inStock": false,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 5.39
+   },
+   {
+    "compound": "kpv",
+    "shopProductName": "KPV 20 mg",
+    "vialMg": 20,
+    "price": 71.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/kpv/",
+    "inStock": false,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 3.595
+   },
+   {
+    "compound": "thymosin-alpha-1",
+    "shopProductName": "Thymosin Alpha-1 5 mg",
+    "vialMg": 5,
+    "price": 44.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/thymosin-alpha-1/",
+    "inStock": false,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 8.98
+   },
+   {
+    "compound": "thymosin-alpha-1",
+    "shopProductName": "Thymosin Alpha-1 10 mg",
+    "vialMg": 10,
+    "price": 71.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/thymosin-alpha-1/",
+    "inStock": false,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 7.19
+   },
+   {
+    "compound": "pt-141",
+    "shopProductName": "PT-141 10 mg",
+    "vialMg": 10,
+    "price": 44.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/pt-141/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 4.49
+   },
+   {
+    "compound": "aod-9604",
+    "shopProductName": "AOD-9604 5 mg",
+    "vialMg": 5,
+    "price": 44.9,
+    "currency": "EUR",
+    "salePrice": null,
+    "url": "https://molequa.com/en/peptidy/aod-9604/",
+    "inStock": true,
+    "priceReadAt": "2026-12-10",
+    "stockReadAt": "2026-12-10",
+    "pricePerMg": 8.98
+   }
+  ],
+  "subscores": {
+   "labVerification": 5,
+   "fillAccuracy": 5,
+   "panelDepth": 8,
+   "entityTransparency": 6,
+   "dispatchReliability": 7,
+   "valuePerMg": 4
+  },
+  "subscore_reasons": {
+   "labVerification": "All 12 tracked single-compound Analyton reports were read as PDFs and JSON records on analyton.com with matching SHA-256 hashes, client Molequa and catalog lot codes. However, Analyton is an unaccredited Slovak trading name (MAYDAY BRATISLAVA s. r. o.) that subcontracts analyses to unnamed laboratories, all 30 public records on analyton.com belong to Molequa lots, PDFs carry 2026-10-29 amendment stamps (including AN-2026-00014 dated 2026-08-01 with batch MQ-TIRZEPATIDE-202609), all 12 shop PDFs differ from the lab SHA-256 hashes, in-stock SS-31 lacks a COA and no retail vial was tested.",
+   "fillAccuracy": "Across the 12 opened Analyton reports, calculated net peptide per vial ranged from 84.4% to 115.0% of label: 6 lots were 97.5% to 99.4%, but 3 lots were more than 10% below label (AOD-9604 at 84.4%, BPC-157 and PT-141 at 88.7%) and Semax was 15.0% above label (115.0%).",
+   "panelDepth": "The 12 opened reports document 19 to 22 determinations including RP-HPLC purity, net content and gravimetric fill weight, LAL endotoxins, USP <71> sterility, ICP-MS elemental impurities, Karl Fischer water, chiral purity and, on most lots, microbial counts, residual solvents and TFA; however, 8 of 12 lots omit a standalone LC-HRMS Identity row in the summary table and performing subcontracted laboratories are unnamed.",
+   "entityTransparency": "IB products s.r.o. (IČO 55 336 809, VAT SK2121954483) is named on the Slovak terms and privacy pages and verified as active in the Slovak Commercial Register and EU VIES, but the English, German and Italian terms and the contact page omit the legal entity, and the Slovak pages omit the street address.",
+   "dispatchReliability": "Dispatch origin in Slovakia, carriers (Packeta, FedEx, GLS), per-country shipping rates, free-shipping thresholds, tracking and a 14:00 business-day cutoff are published, with minor transit-time wording differences across pages; no delivery was tested.",
+   "valuePerMg": "In 11 of 14 compound and size comparisons with at least 3 audited EUR listings, Molequa's price per mg sat above the median (3 below median); listed prices include EU VAT and no single-unit sale prices apply."
+  },
+  "strengths": [
+   "All 12 tracked single-compound certificates in the public register were opened directly as PDFs and JSON records on analyton.com, matched the lab SHA-256 hashes and carried 19 to 22 determinations including net content, endotoxins, sterility and elemental impurities.",
+   "The operating company IB products s.r.o. (IČO 55 336 809, VAT SK2121954483) is confirmed active in the Slovak Commercial Register and EU VIES, with VAT-inclusive EUR pricing and a detailed European shipping schedule."
+  ],
+  "weaknesses": [
+   "Analyton Labs (MAYDAY BRATISLAVA s. r. o., Slovakia) claims no accreditation, outsources testing primarily to unnamed subcontractors and lists only Molequa batches across all 30 records on analyton.com/certificates/; PDFs also carry 2026-10-29 amendment stamps, AN-2026-00014 is dated 2026-08-01 (before Analyton's 2026-08-28 launch note) with a 202609 batch code, and none of Molequa's 12 shop PDFs match the lab SHA-256 hashes.",
+   "Three opened lots measured more than 10% below label (AOD-9604 at 84.4%, BPC-157 and PT-141 at 88.7%, plus AOD-9604 purity at 98.80% below the 99% homepage claim), in-stock SS-31 has no COA, and the English, German and Italian terms omit the legal entity name and registration numbers."
+  ],
+  "verdict": "Molequa operates from Slovakia via verified company IB products s.r.o. and publishes 12 tracked single-compound certificates readable on analyton.com with wide 19 to 22 determination panels. However, Analyton is an unaccredited Slovak testing intermediary using unnamed subcontractors whose entire 30-record public register consists of Molequa batches, with 2026-10-29 amendment stamps, shop-PDF hash mismatches, three lots more than 10% below label (84.4% to 115.0% overall), no COA for in-stock SS-31, and legal entity details omitted on non-Slovak pages.",
+  "summary": "Slovak EU research-peptide shop at molequa.com operated by IB products s.r.o. (verified in the Slovak Commercial Register and EU VIES, though omitted on English, German and Italian legal pages). Prices include EU VAT, orders ship from Slovakia to 21 European countries for peptides, and 12 tracked compounds carry Analyton Labs certificates.",
+  "notes": "All single-vial EUR prices (VAT included) and stock statuses were read directly from the 15 tracked compound product pages on 2026-12-10; regular and current single-unit prices were identical, so salePrice is null on all 17 listings (multi-unit discounts and the -25% reservation offer on sold-out items are excluded, and the site's Black Friday -40% promotion expired on 2026-12-05). The Ipamorelin + CJC-1295 blend, bacteriostatic water and compounds outside the 20 tracked slugs (5-Amino-1MQ, Adamax, AHK-Cu, Argireline, Cagrilintide, Dihexa, DSIP, Glutathione, HGH Fragment 176-191, Kisspeptin-10, LL-37, Matrixyl, Mazdutide, Melanotan 2, Noopept, Pinealon, Survodutide, Tesofensine) were excluded. All 12 tracked Analyton PDFs and record.json files were downloaded from analyton.com/verify/... and SHA-256 verified against the lab record on 2026-12-10; every corresponding shop copy at molequa.com/coa/<slug>.pdf failed the lab SHA-256 check and 11 of 12 shop PDFs contained one extra page. On analyton.com/certificates/, reports AN-2026-00001 through AN-2026-00012 (issued 2026-09-22) are marked superseded by AN-2026-00019 through AN-2026-00030 (issued 2026-10-28); for Retatrutide, AN-2026-00001 and AN-2026-00019 return identical analytical results and SHA-256 hashes. For Tirzepatide, AN-2026-00014 states Date of issue 2026-08-01 (27 days before Analyton's changelog records adopting the ANALYTON name and AN prefix on 2026-08-28), PDF CreationDate 2026-10-15, batch MQ-TIRZEPATIDE-202609 and cover notice BATCH ID AMENDED 2026-10-29. Sold-out Thymosin Alpha-1 links on /en/veda/dokumentacia/ to a 1-page Molequa-authored ReportLab PDF (MQ-THYMOSIN-ALPHA-1-202606) citing Janoshik Analytical task #164628 and key LNBBAEIHKRQP (2026-05-27, 5.83 mg and 5.74 mg, 99.748% and 99.815%) without a direct Janoshik link; it was not verified on Janoshik's domain and is excluded from coaExamples. Slovak Commercial Register (orsr.sk) extracts for IB products s.r.o. (IČO 55 336 809) and MAYDAY BRATISLAVA s. r. o. (IČO 55 784 232) show distinct sole shareholders/directors and distinct Bratislava addresses; no ownership link is inferred. No account, form submission, cart or order was used.",
+  "sources": [
+   "https://molequa.com/",
+   "https://molequa.com/en/",
+   "https://molequa.com/en/about/",
+   "https://molequa.com/en/peptidy/",
+   "https://molequa.com/en/coa/",
+   "https://molequa.com/coa/index.json",
+   "https://molequa.com/en/veda/dokumentacia/",
+   "https://molequa.com/en/doprava/",
+   "https://molequa.com/en/kontakt/",
+   "https://molequa.com/en/press/",
+   "https://molequa.com/en/disclaimer/",
+   "https://molequa.com/en/vratenie/",
+   "https://molequa.com/en/obchodne-podmienky/",
+   "https://molequa.com/en/ochrana-sukromia/",
+   "https://molequa.com/sk/obchodne-podmienky/",
+   "https://molequa.com/sk/ochrana-sukromia/",
+   "https://molequa.com/de/agb/",
+   "https://molequa.com/it/termini-e-condizioni/",
+   "https://molequa.com/en/peptidy/retatrutide/",
+   "https://molequa.com/en/peptidy/tirzepatide/",
+   "https://molequa.com/en/peptidy/bpc-157/",
+   "https://molequa.com/en/peptidy/tb-500/",
+   "https://molequa.com/en/peptidy/ghk-cu/",
+   "https://molequa.com/en/peptidy/epithalon/",
+   "https://molequa.com/en/peptidy/mots-c/",
+   "https://molequa.com/en/peptidy/ss-31/",
+   "https://molequa.com/en/peptidy/nad-plus/",
+   "https://molequa.com/en/peptidy/semax/",
+   "https://molequa.com/en/peptidy/selank/",
+   "https://molequa.com/en/peptidy/kpv/",
+   "https://molequa.com/en/peptidy/thymosin-alpha-1/",
+   "https://molequa.com/en/peptidy/pt-141/",
+   "https://molequa.com/en/peptidy/aod-9604/",
+   "https://molequa.com/coa/thymosin-alpha-1.pdf",
+   "https://www.orsr.sk/vypis.asp?ID=656963&SID=2&P=0",
+   "https://www.orsr.sk/vypis.asp?ID=673083&SID=2&P=0",
+   "https://ec.europa.eu/taxation_customs/vies/rest-api/ms/SK/vat/2121954483",
+   "https://ec.europa.eu/taxation_customs/vies/rest-api/ms/SK/vat/2122085790",
+   "https://analyton.com/",
+   "https://analyton.com/about/",
+   "https://analyton.com/legal/",
+   "https://analyton.com/terms/",
+   "https://analyton.com/network/",
+   "https://analyton.com/certificates/",
+   "https://analyton.com/changelog/",
+   "https://analyton.com/verify/AN-2026-00019-W5664NN8R4/",
+   "https://analyton.com/verify/AN-2026-00019-W5664NN8R4/AN-2026-00019.pdf",
+   "https://analyton.com/verify/AN-2026-00020-X2TZKPTASR/",
+   "https://analyton.com/verify/AN-2026-00020-X2TZKPTASR/AN-2026-00020.pdf",
+   "https://analyton.com/verify/AN-2026-00029-2HDS62JY4Q/",
+   "https://analyton.com/verify/AN-2026-00029-2HDS62JY4Q/AN-2026-00029.pdf",
+   "https://analyton.com/verify/AN-2026-00014-D4N4EZDVQM/",
+   "https://analyton.com/verify/AN-2026-00014-D4N4EZDVQM/AN-2026-00014.pdf",
+   "https://analyton.com/verify/AN-2026-00015-K5CK39G3ZM/",
+   "https://analyton.com/verify/AN-2026-00015-K5CK39G3ZM/AN-2026-00015.pdf",
+   "https://analyton.com/verify/AN-2026-00024-PCJ4MTCH67/",
+   "https://analyton.com/verify/AN-2026-00024-PCJ4MTCH67/AN-2026-00024.pdf",
+   "https://analyton.com/verify/AN-2026-00023-X7HC84EA99/",
+   "https://analyton.com/verify/AN-2026-00023-X7HC84EA99/AN-2026-00023.pdf",
+   "https://analyton.com/verify/AN-2026-00017-YP33B8789R/",
+   "https://analyton.com/verify/AN-2026-00017-YP33B8789R/AN-2026-00017.pdf",
+   "https://analyton.com/verify/AN-2026-00027-W36PAK7RJK/",
+   "https://analyton.com/verify/AN-2026-00027-W36PAK7RJK/AN-2026-00027.pdf",
+   "https://analyton.com/verify/AN-2026-00025-2XEVH3GYWE/",
+   "https://analyton.com/verify/AN-2026-00025-2XEVH3GYWE/AN-2026-00025.pdf",
+   "https://analyton.com/verify/AN-2026-00028-4RJXWS74MQ/",
+   "https://analyton.com/verify/AN-2026-00028-4RJXWS74MQ/AN-2026-00028.pdf",
+   "https://analyton.com/verify/AN-2026-00026-AX3D65C5WS/",
+   "https://analyton.com/verify/AN-2026-00026-AX3D65C5WS/AN-2026-00026.pdf"
+  ],
+  "readAt": "2026-12-10",
+  "overallScore": 3.0,
+  "coaStats": {
+   "opened": 12,
+   "portalVerified": 12,
+   "purityMin": 98.8,
+   "purityMax": 99.93,
+   "purityMedian": 99.28,
+   "fillMinPct": 84.4,
+   "fillMaxPct": 115.0
+  },
+  "panelLabels": [
+   "HPLC purity",
+   "LC-MS identity",
+   "Measured mg",
+   "Endotoxin",
+   "Sterility",
+   "Heavy metals"
+  ],
+  "blendProducts": [],
+  "blendReports": [],
+  "rank": 27
  },
  {
   "slug": "genesis-peptides",
@@ -12324,7 +13193,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 26
+  "rank": 28
  },
  {
   "slug": "drakon-peptides",
@@ -12533,7 +13402,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 27
+  "rank": 29
  },
  {
   "slug": "limitless-life-nootropics",
@@ -12827,7 +13696,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 28
+  "rank": 30
  },
  {
   "slug": "purified-peptide",
@@ -13420,7 +14289,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 29
+  "rank": 31
  },
  {
   "slug": "penguin-peptides",
@@ -13617,7 +14486,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 30
+  "rank": 32
  },
  {
   "slug": "pure-peptides",
@@ -14117,7 +14986,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 31
+  "rank": 33
  },
  {
   "slug": "fit-peptides",
@@ -14327,7 +15196,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 32
+  "rank": 34
  },
  {
   "slug": "peptides-eu",
@@ -14957,7 +15826,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 33
+  "rank": 35
  },
  {
   "slug": "cenexa-labs",
@@ -15551,7 +16420,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 34
+  "rank": 36
  },
  {
   "slug": "onyx-peptides",
@@ -15880,7 +16749,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 35
+  "rank": 37
  },
  {
   "slug": "biotech-peptides",
@@ -16308,7 +17177,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 36
+  "rank": 38
  },
  {
   "slug": "glacier-aminos",
@@ -16537,7 +17406,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 37
+  "rank": 39
  },
  {
   "slug": "pepup-performance",
@@ -16925,7 +17794,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 38
+  "rank": 40
  },
  {
   "slug": "modern-aminos",
@@ -17185,7 +18054,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 39
+  "rank": 41
  },
  {
   "slug": "biolab-shop",
@@ -17368,7 +18237,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 40
+  "rank": 42
  },
  {
   "slug": "pen-peptide",
@@ -17783,7 +18652,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 41
+  "rank": 43
  },
  {
   "slug": "peptide-pro",
@@ -17864,7 +18733,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 42
+  "rank": 44
  },
  {
   "slug": "nordic-peptides",
@@ -18209,6 +19078,6 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 43
+  "rank": 45
  }
 ]

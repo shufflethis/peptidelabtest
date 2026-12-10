@@ -1,0 +1,409 @@
+{
+ "slug": "bluum-peptides",
+ "name": "Bluum Peptides",
+ "shopUrl": "https://bluumpeptides.com/",
+ "region": "US",
+ "originCountry": "US",
+ "shipsTo": "US-only",
+ "shipsToConfirmed": [
+  "US"
+ ],
+ "legalEntity": "Bluum LLC (Wyoming limited liability company, founded 2024; Bluum Peptides is a trade name of Bluum LLC), business and mailing address 30 N Gould St Ste N, Sheridan, WY 82801, US; returns address 1211 W 6th St Ste 600 #196, Austin, TX 78703, US; governed by Wyoming law",
+ "testingLabs": [
+  "Freedom Diagnostics Testing",
+  "Horizon Analytical",
+  "BioRegen"
+ ],
+ "coaAccess": "Public COA lookup library searchable by compound or lot number (173 published reports, 72 current lots on 2026-12-10). All 8 sampled reports across Freedom Diagnostics Testing, BioRegen and Horizon Analytical were opened and read as PDFs on the laboratory domains. Catalog pages, product listings and single-vial prices require signing into an account.",
+ "coaExamples": [
+  {
+   "compound": "bpc-157",
+   "shopProductName": "BPC-157 10mg",
+   "labelMg": 10,
+   "measuredMg": 10.79,
+   "purityPercent": 99.63,
+   "lab": "Freedom Diagnostics Testing",
+   "reportId": "Bluu2612081152 (lot BPC10-165L)",
+   "testDate": "2026-12-09",
+   "dateType": "reported",
+   "url": "https://coas.freedomdiagnosticstesting.com/Bluu2612081152.pdf",
+   "verifiable": true,
+   "reportReadAt": "2026-12-10"
+  },
+  {
+   "compound": "mots-c",
+   "shopProductName": "MOTS-c 10mg",
+   "labelMg": 10,
+   "measuredMg": 10.62,
+   "purityPercent": 99.54,
+   "lab": "Freedom Diagnostics Testing",
+   "reportId": "Bluu2612081157 (lot MOT10-165L)",
+   "testDate": "2026-12-09",
+   "dateType": "reported",
+   "url": "https://coas.freedomdiagnosticstesting.com/Bluu2612081157.pdf",
+   "verifiable": true,
+   "reportReadAt": "2026-12-10"
+  },
+  {
+   "compound": "nad-plus",
+   "shopProductName": "NAD+ 500mg",
+   "labelMg": 500,
+   "measuredMg": 517.78,
+   "purityPercent": 99.43,
+   "lab": "Freedom Diagnostics Testing",
+   "reportId": "Bluu2612081162 (lot NAD500-165L)",
+   "testDate": "2026-12-09",
+   "dateType": "reported",
+   "url": "https://coas.freedomdiagnosticstesting.com/Bluu2612081162.pdf",
+   "verifiable": true,
+   "reportReadAt": "2026-12-10"
+  },
+  {
+   "compound": "tesamorelin",
+   "shopProductName": "Tesamorelin 20mg",
+   "labelMg": 20,
+   "measuredMg": 21.29,
+   "purityPercent": 99.93,
+   "lab": "Freedom Diagnostics Testing",
+   "reportId": "Bluu2609289066 (lot TES202609-148I)",
+   "testDate": "2026-09-28",
+   "dateType": "reported",
+   "url": "https://coas.freedomdiagnosticstesting.com/Bluu2609289066.pdf",
+   "verifiable": true,
+   "reportReadAt": "2026-12-10"
+  },
+  {
+   "compound": "pt-141",
+   "shopProductName": "PT-141 10mg",
+   "labelMg": 10,
+   "measuredMg": 9.37,
+   "purityPercent": 99.94,
+   "lab": "Freedom Diagnostics Testing",
+   "reportId": "Bluu2610260446 (lot PT102610-160A)",
+   "testDate": "2026-10-27",
+   "dateType": "reported",
+   "url": "https://coas.freedomdiagnosticstesting.com/Bluu2610260446.pdf",
+   "verifiable": true,
+   "reportReadAt": "2026-12-10"
+  },
+  {
+   "compound": "ss-31",
+   "shopProductName": "SS-31 10mg",
+   "labelMg": 10,
+   "measuredMg": 12.77,
+   "purityPercent": 99.88,
+   "lab": "Freedom Diagnostics Testing",
+   "reportId": "Bluu2609099029 (lot 2s102609-137k)",
+   "testDate": "2026-09-09",
+   "dateType": "reported",
+   "url": "https://coas.freedomdiagnosticstesting.com/Bluu2609099029.pdf",
+   "verifiable": true,
+   "reportReadAt": "2026-12-10"
+  },
+  {
+   "compound": "epithalon",
+   "shopProductName": "Epithalon 10mg",
+   "labelMg": 10,
+   "measuredMg": 11.95,
+   "purityPercent": 99.4,
+   "lab": "BioRegen",
+   "reportId": "#13253 / key BLUUMPEP0 (lot blank on lab COA; shop lists EPI102603-61K)",
+   "testDate": "2026-06-01",
+   "dateType": "analyzed",
+   "url": "https://bioregen.com/wp-content/uploads/2026/06/13253_Bluum_Peptides_Epithalon_Epitalon_10mg.pdf",
+   "verifiable": true,
+   "reportReadAt": "2026-12-10"
+  },
+  {
+   "compound": "semax",
+   "shopProductName": "Semax 10mg",
+   "labelMg": 10,
+   "measuredMg": 9.82,
+   "purityPercent": 99.34,
+   "lab": "Horizon Analytical",
+   "reportId": "#1013020 (lot SMX102606-107A; archived lot)",
+   "testDate": "2026-06-26",
+   "dateType": "analyzed",
+   "url": "https://app.horizonanalytical.com/api/public/certificates/TaHUSiXYO3Ces4cdybVxE",
+   "verifiable": true,
+   "reportReadAt": "2026-12-10"
+  }
+ ],
+ "panels": {
+  "hplc": true,
+  "lcms": true,
+  "mass": true,
+  "endotoxin": true,
+  "sterility": null,
+  "heavyMetals": true,
+  "microbialPCR": true
+ },
+ "paymentMethods": [
+  "Visa and American Express credit or debit cards (Mastercard and Discover not accepted)",
+  "Apple Pay and Google Pay (where supported)",
+  "ACH bank transfer (listed on official info page; checkout requires account)",
+  "Bitcoin (listed on official info page; checkout requires account)"
+ ],
+ "freeShippingThreshold": "Free 2-Day Air on one-time US orders of $200 or more after discounts ($50 or more on subscriptions); below $200, 2-Day Air is $11.99 and Overnight Air is $34.99.",
+ "dispatchInfo": "In-stock orders placed before 13:00 CT on business days ship the same day; later, weekend or holiday orders ship the next business day. Ships to US addresses only, with standard transit estimates of 2 to 5 business days, 2-Day Air and Overnight Air; specific carriers are not named. First orders require a 21+ delivery signature, damaged shipments must be reported within 48 hours and unopened items may be returned within 30 days. The dispatch facility address is not published.",
+ "products": [],
+ "subscores": {
+  "labVerification": 7,
+  "fillAccuracy": 5,
+  "panelDepth": 7,
+  "entityTransparency": 6,
+  "dispatchReliability": 7,
+  "valuePerMg": -1
+ },
+ "subscore_reasons": {
+  "labVerification": "All 8 sampled reports across Freedom Diagnostics Testing (6), BioRegen (1) and Horizon Analytical (1) were read as PDFs on the laboratory domains and name Bluum, Bluum Peptides or Bluum LLC; all 6 Freedom Diagnostics PDFs match the shop copies byte-for-byte. However, product pages require an account so lots cannot be matched to live listings, the BioRegen PDF leaves the lot field blank while the shop lookup lists EPI102603-61K, and no retail vial was tested.",
+  "fillAccuracy": "The 8 opened reports measured 93.7% to 127.7% of the label amount. Six of 8 sit between 93.7% and 107.9%, while PT-141 10mg is below label at 93.7%, Epithalon 10mg is 119.5% and SS-31 10mg reaches 127.7%.",
+  "panelDepth": "The 6 opened Freedom Diagnostics reports cover HPLC-UV purity, LC-MS identity, net content, LAL endotoxin, a microbial PCR screen and ICP-MS heavy metals; the Horizon Analytical Semax lot includes UPLC-MS plus a separate endotoxin report, while BioRegen Epithalon covers UHPLC-MS only. Across all 72 current lots, 66 list endotoxin, 21 list PCR and 14 list heavy metals. The shop labels the PCR screen as sterility, which is not a USP sterility test.",
+  "entityTransparency": "The terms, privacy policy and info pages consistently name Bluum LLC, a Wyoming LLC founded in 2024 under Wyoming law, with a Sheridan mailing address and an Austin returns address, and disclaim affiliation with Bluum Lab LLC; the dispatch address is not published and Bluum LLC was not checked in the Wyoming business register for this audit.",
+  "dispatchReliability": "A 13:00 CT weekday same-day cutoff, 2-Day Air and Overnight Air rates, free-shipping thresholds, US-only delivery, 21+ first-order signature, a 48-hour damage window and a 30-day unopened return policy are published; specific carriers are not named and no delivery was tested.",
+  "valuePerMg": "Catalog collections, search and all product pages redirect unauthenticated visitors to the login page, so no single-vial prices could be recorded and price per mg could not be assessed."
+ },
+ "strengths": [
+  "All 8 sampled reports across Freedom Diagnostics Testing, BioRegen and Horizon Analytical could be opened as PDFs on the laboratory domains with Bluum named as client or brand, and all 6 Freedom Diagnostics PDFs matched the shop copies byte-for-byte.",
+  "The public COA library (173 reports, 72 current lots) publishes results below 98% purity alongside full-panel reports (endotoxin, microbial PCR and ICP-MS heavy metals) on multiple current lots."
+ ],
+ "weaknesses": [
+  "Catalog collections and product pages redirect unauthenticated visitors to sign in, so no live single-vial prices could be recorded and no COA could be matched to a live product listing.",
+  "Bluum labels Freedom Diagnostics' microbial DNA PCR screen as sterility, cites select ISO/IEC 17025 testing with Vanguard Laboratory even though 0 of 173 library reports are from Vanguard, and lists 10mg net content and lot EPI102603-61K for Epithalon #13253 while BioRegen's original PDF measures 11.95 mg and leaves the lot blank."
+ ],
+ "verdict": "Bluum Peptides keeps its catalog and single-vial prices behind an account login wall, so no prices were recorded. Its public COA lookup holds 173 reports (72 current lots), and all 8 sampled reports across Freedom Diagnostics Testing, BioRegen and Horizon Analytical were read as PDFs on the laboratory domains; measured content ranged from 93.7% to 127.7% of label, and testing pages cite Vanguard Laboratory despite 0 Vanguard reports in the library.",
+ "summary": "US research-peptide shop at bluumpeptides.com operated by Bluum LLC (Wyoming, founded 2024), shipping to US addresses only, with a public 173-report COA lookup library. Catalog pages and product URLs redirect unauthenticated visitors to sign in, while legal pages disclose a Sheridan mailing address and an Austin returns address.",
+ "notes": "On 2026-12-10, GET requests to /collections, /collections/all, /search and all 17 tracked-compound product URLs returned HTTP 302 redirecting to /login, even in a browser session after accepting the 21+ age gate (bluum_age_verified=true); Terms of Service were updated 2026-12-09 and state that guest checkout is not permitted and account creation may be required before accessing product pages. No account was created and no form was submitted (read-only audit), so products is empty and valuePerMg is -1; ai-info mentions 53 products starting from $15 to $129 and llms.txt mentions MOTS-c from $39, neither of which provides verifiable single-vial SKU pricing. The sitemap and COA library include 16 of the 20 tracked compounds (no listings or COAs for retatrutide, tirzepatide, semaglutide or slu-pp-332). All 6 sampled Freedom Diagnostics Testing PDFs fetched directly from coas.freedomdiagnosticstesting.com matched the shop's Medusa S3 PDFs byte-for-byte by SHA-256. BioRegen certificate #13253 was resolved via the QR URL on the shop image (bioregen.com/report/?coa_number=13253&secret_key=BLUUMPEP0 -> bioregen.com/c/MSD98RNF7BY8/) and read as the original PDF on bioregen.com; unlike the shop lookup entry (lot EPI102603-61K, netContent 10mg), the BioRegen PDF leaves Batch/Lot # blank and reports 11.95 mg. Horizon Analytical Semax report #1013020 (archived lot SMX102606-107A) and its paired endotoxin report #1013021 (<0.05 EU/mL) were read directly as PDFs from app.horizonanalytical.com; current Horizon Analytical shop PDFs (e.g., CJC-1295 No DAC lot DPS-4758223 #1027190 and Ipamorelin lot IPA102607-122A #1017787) carry only a generic QR link to horizonanalytical.com/verify-coa (search form not submitted). Payment disclosures vary slightly across pages: the homepage FAQ names Visa, American Express, Apple Pay and Google Pay (excluding Mastercard and Discover), ai-info lists cards/Apple Pay plus discounted ACH and Bitcoin, and Terms sec. 11 also notes non-card options such as Zelle, Venmo or bank transfer where offered. The 3 current lots under 98% purity in the library are AHK-Cu 100mg (96.63%), 6c Peptide 10mg (95.17%) and Sermorelin 10mg (97.81%).",
+ "sources": [
+  "https://bluumpeptides.com/",
+  "https://bluumpeptides.com/sitemap.xml",
+  "https://bluumpeptides.com/llms.txt",
+  "https://bluumpeptides.com/agents.md",
+  "https://bluumpeptides.com/ai-info",
+  "https://bluumpeptides.com/pages/about-us",
+  "https://bluumpeptides.com/pages/contact",
+  "https://bluumpeptides.com/pages/faq",
+  "https://bluumpeptides.com/pages/how-we-test",
+  "https://bluumpeptides.com/pages/payment-billing-policy",
+  "https://bluumpeptides.com/pages/coa-lookup",
+  "https://bluumpeptides.com/policies/terms-of-service",
+  "https://bluumpeptides.com/policies/privacy-policy",
+  "https://bluumpeptides.com/policies/shipping-policy",
+  "https://bluumpeptides.com/policies/refund-policy",
+  "https://coas.freedomdiagnosticstesting.com/Bluu2612081152.pdf",
+  "https://coas.freedomdiagnosticstesting.com/Bluu2612081157.pdf",
+  "https://coas.freedomdiagnosticstesting.com/Bluu2612081162.pdf",
+  "https://coas.freedomdiagnosticstesting.com/Bluu2609289066.pdf",
+  "https://coas.freedomdiagnosticstesting.com/Bluu2610260446.pdf",
+  "https://coas.freedomdiagnosticstesting.com/Bluu2609099029.pdf",
+  "https://bioregen.com/c/MSD98RNF7BY8/",
+  "https://bioregen.com/wp-content/uploads/2026/06/13253_Bluum_Peptides_Epithalon_Epitalon_10mg.pdf",
+  "https://app.horizonanalytical.com/api/public/certificates/TaHUSiXYO3Ces4cdybVxE",
+  "https://app.horizonanalytical.com/api/public/certificates/uZkaHrapctKKl45dKFjzA"
+ ],
+ "readAt": "2026-12-10",
+ "auditEvidence": {
+  "legal": {
+   "terms": [
+    "Last updated: December 9, 2026",
+    "The Website is owned and operated by Bluum LLC (\"Bluum,\" \"we,\" \"us,\" or \"our\").",
+    "Guest checkout is not permitted. Customers must create and maintain an account before purchasing.",
+    "These Terms are governed by the laws of the State of Wyoming and applicable federal law, without regard to conflict-of-law principles.",
+    "Mailing address: 30 N Gould St Ste N, Sheridan, WY 82801"
+   ],
+   "footer": "© 2026 Bluum LLC. Bluum Peptides is a trade name of Bluum LLC.",
+   "refundPolicy": "Return Address: Bluum LLC, 1211 W 6th St Ste 600 #196, Austin, TX 78703",
+   "aiInfo": [
+    "Bluum LLC (Wyoming limited liability company)",
+    "Bluum Peptides (Bluum LLC, Wyoming, founded 2024) is not affiliated with Bluum Lab LLC, with bluum.no, or with any other business using the name Bluum or Blum."
+   ],
+   "registerChecked": false
+  },
+  "shipping": {
+   "policy": [
+    "In-stock orders placed before 1 p.m. CT on a business day ship the same day. Orders placed after the cutoff, or on a weekend or holiday, ship the next business day.",
+    "2-Day Air: $11.99, or free on one-time orders whose merchandise totals $200 or more after discounts.",
+    "Overnight Air: $34.99, where available. Free shipping does not apply to Overnight Air.",
+    "Subscriptions: 2-Day Air is free once the subscribed items reach $50, on the first order and on every renewal.",
+    "First orders require delivery signature by a person who is 21 years of age or older."
+   ],
+   "paymentBilling": [
+    "We do not offer guest checkout. Customers must complete checkout through an account and provide accurate purchaser, billing, and shipping information.",
+    "Bluum currently ships only to eligible U.S. addresses."
+   ],
+   "refunds": [
+    "you may return unopened products within 30 days of carrier delivery confirmation for a full refund of the product price.",
+    "Damaged, incorrect, missing, or shipment-related issues must be reported within 48 hours of carrier delivery confirmation."
+   ],
+   "payments": {
+    "homeFaq": "We accept Visa and American Express credit or debit cards. Apple Pay and Google Pay may also be available on supported devices and browsers.",
+    "homeCardExclusions": "Mastercard and Discover are currently not accepted.",
+    "aiInfo": "Payment methods at checkout: Credit and debit cards, including Apple Pay; Bank payment (ACH), discounted at checkout; Bitcoin, discounted at checkout.",
+    "terms": "Where offered, non-card payment methods such as Zelle, Venmo, bank transfer, or other approved alternatives may be subject to additional verification, processing time, limits, or instructions."
+   },
+   "originStatement": "Our peptides are lyophilized in the USA. Each lot is then tested by an independent lab before it’s packed and shipped.",
+   "testedDelivery": false
+  },
+  "catalogGate": {
+   "observedDate": "2026-12-10",
+   "collectionsAll": "HTTP 302 -> /login?redirect=%2Fcollections%2Fall (also redirected in browser after bluum_age_verified=true)",
+   "productPages": "HTTP 302 -> /login?redirect=%2Fproducts%2F<handle> across all 17 tracked product handles",
+   "search": "HTTP 302 -> /login?redirect=%2Fsearch",
+   "aiInfoRangeQuote": "Bluum Peptides lists 53 products. Starting prices range from $15 to $129 (U.S. dollars, per item, before any discount)."
+  },
+  "labClaims": {
+   "howWeTest": [
+    "The lots on sale today were tested by Freedom Diagnostics, Horizon Analytical or BioRegen. You can confirm any report on the lab’s own website.",
+    "3 lots on sale today test under 98%, and their reports are public like the rest.",
+    "Bluum Peptides itself is not an ISO-certified laboratory. Alongside our primary testing partners, we also run select testing with Vanguard Laboratory (Olympia, WA), which is ISO/IEC 17025:2017 accredited by A2LA (Certificate #6377.01) for its accredited testing scope.",
+    "A PCR screen for microbial DNA. A pass reads “no detectable microbial DNA”."
+   ],
+   "libraryCounts": {
+    "totalReports": 173,
+    "currentLots": 72,
+    "currentEndotoxin": 66,
+    "currentMicrobialPCR": 21,
+    "currentHeavyMetals": 14,
+    "vanguardReportsInLibrary": 0,
+    "currentUnder98Purity": [
+     "AHK-Cu 100mg (lot AHK1002605-80L, 96.63%)",
+     "6c Peptide (Unmodified P21) 10mg (lot P21102607-111K, 95.17%)",
+     "Sermorelin 10mg (lot SMO102608-124K, 97.81%)"
+    ]
+   }
+  },
+  "reports": [
+   {
+    "id": "Bluu2612081152",
+    "lab": "Freedom Diagnostics Testing",
+    "client": "Bluum",
+    "product": "BPC-157 10mg",
+    "lot": "BPC10-165L",
+    "received": "12/8/2026",
+    "reported": "12/9/2026",
+    "purity": "99.63% (Sample 1: 99.61% / Sample 2: 99.65%)",
+    "netContent": "10.79 mg (Sample 1: 10.71 mg / Sample 2: 10.87 mg)",
+    "identity": "BPC-157",
+    "panels": "endotoxin pass (<=0.05 EU/mL), microbial PCR pass (No Detectable Microbial DNA), ICP-MS heavy metals pass",
+    "shopPdfSha256Prefix": "816c2954bb70f0f1",
+    "labPdfSha256Prefix": "816c2954bb70f0f1",
+    "byteMatch": true
+   },
+   {
+    "id": "Bluu2612081157",
+    "lab": "Freedom Diagnostics Testing",
+    "client": "Bluum",
+    "product": "MOTS-c 10mg",
+    "lot": "MOT10-165L",
+    "received": "12/8/2026",
+    "reported": "12/9/2026",
+    "purity": "99.54% (Sample 1: 99.53% / Sample 2: 99.54%)",
+    "netContent": "10.62 mg (Sample 1: 10.47 mg / Sample 2: 10.77 mg)",
+    "identity": "MOTS-C",
+    "panels": "endotoxin pass (<=0.05 EU/mL), microbial PCR pass (No Detectable Microbial DNA), ICP-MS heavy metals pass",
+    "shopPdfSha256Prefix": "d6fa26fb170d3715",
+    "labPdfSha256Prefix": "d6fa26fb170d3715",
+    "byteMatch": true
+   },
+   {
+    "id": "Bluu2612081162",
+    "lab": "Freedom Diagnostics Testing",
+    "client": "Bluum",
+    "product": "NAD+ 500mg",
+    "lot": "NAD500-165L",
+    "received": "12/8/2026",
+    "reported": "12/9/2026",
+    "purity": "99.43% (Sample 1: 99.40% / Sample 2: 99.47%)",
+    "netContent": "517.78 mg (Sample 1: 520.23 mg / Sample 2: 515.32 mg)",
+    "identity": "NAD+",
+    "panels": "endotoxin pass (<=0.05 EU/mL), microbial PCR pass (No Detectable Microbial DNA), ICP-MS heavy metals pass",
+    "shopPdfSha256Prefix": "7af7296422376b31",
+    "labPdfSha256Prefix": "7af7296422376b31",
+    "byteMatch": true
+   },
+   {
+    "id": "Bluu2609289066",
+    "lab": "Freedom Diagnostics Testing",
+    "client": "Bluum Peptides",
+    "product": "Tesamorelin 20mg",
+    "lot": "TES202609-148I",
+    "received": "9/28/2026",
+    "reported": "9/28/2026",
+    "purity": "99.93% (Sample 1: 99.94% / Sample 2: 99.91%)",
+    "netContent": "21.29 mg (Sample 1: 21.13 mg / Sample 2: 21.44 mg)",
+    "identity": "Tesamorelin",
+    "panels": "endotoxin pass (<=0.05 EU/mL), microbial PCR pass (No Detectable Microbial DNA), ICP-MS heavy metals pass",
+    "shopPdfSha256Prefix": "190e680b95040099",
+    "labPdfSha256Prefix": "190e680b95040099",
+    "byteMatch": true
+   },
+   {
+    "id": "Bluu2610260446",
+    "lab": "Freedom Diagnostics Testing",
+    "client": "Bluum",
+    "product": "PT-141 10mg",
+    "lot": "PT102610-160A",
+    "received": "10/26/2026",
+    "reported": "10/27/2026",
+    "purity": "99.94% (Sample 1: 99.94% / Sample 2: 99.93%)",
+    "netContent": "9.37 mg (Sample 1: 9.43 mg / Sample 2: 9.31 mg)",
+    "identity": "PT-141",
+    "panels": "endotoxin pass (<=0.05 EU/mL), microbial PCR pass (No Detectable Microbial DNA), ICP-MS heavy metals pass",
+    "shopPdfSha256Prefix": "8da68b3e7d50466d",
+    "labPdfSha256Prefix": "8da68b3e7d50466d",
+    "byteMatch": true
+   },
+   {
+    "id": "Bluu2609099029",
+    "lab": "Freedom Diagnostics Testing",
+    "client": "Bluum LLC",
+    "product": "SS-31 10mg",
+    "lot": "2s102609-137k",
+    "shopLibraryLot": "2S102609-137K",
+    "received": "9/9/2026",
+    "reported": "9/9/2026",
+    "purity": "99.88% (Vial 1: 99.88% / Vial 2: 99.87%)",
+    "netContent": "12.77 mg (Vial 1: 12.86 mg / Vial 2: 12.68 mg)",
+    "identity": "SS-31",
+    "panels": "endotoxin pass (<=0.05 EU/mL), microbial PCR pass (No Detectable Microbial DNA), ICP-MS heavy metals pass",
+    "shopPdfSha256Prefix": "be2e33111fef4c03",
+    "labPdfSha256Prefix": "be2e33111fef4c03",
+    "byteMatch": true
+   },
+   {
+    "id": "13253",
+    "securityKey": "BLUUMPEP0",
+    "lab": "BioRegen",
+    "client": "Bluum Peptides (info@bluumpeptides.com)",
+    "product": "Epithalon (Epitalon) 10 mg",
+    "lot": null,
+    "shopLibraryLot": "EPI102603-61K",
+    "received": "04/29/26",
+    "analyzed": "06/01/26",
+    "purity": "99.4%",
+    "netContent": "11.95 mg",
+    "shopLibraryNetContent": "10mg",
+    "identity": "Epithalon",
+    "panels": "UHPLC-MS identity, purity and quantity only (no endotoxin, sterility/PCR or heavy metals)",
+    "qrDecodedUrl": "https://bioregen.com/report/?coa_number=13253&secret_key=BLUUMPEP0",
+    "labPortalUrl": "https://bioregen.com/c/MSD98RNF7BY8/",
+    "labPdfUrl": "https://bioregen.com/wp-content/uploads/2026/06/13253_Bluum_Peptides_Epithalon_Epitalon_10mg.pdf"
+   },
+   {
+    "id": "1013020",
+    "lab": "Horizon Analytical",
+    "brandDistributedBy": "Bluum Peptides (https://bluumpeptides.com/)",
+    "product": "Semax 10mg",
+    "lot": "SMX102606-107A",
+    "isCurrentInShopLibrary": false,
+    "analyzed": "06/26/2026",
+    "purity": "99.34%",
+    "netContent": "9.82mg",
+    "identity": "Semax",
+    "panels": "UPLC/MS identity, purity and quantity; paired endotoxin report #1013021 (06/27/2026, <0.05 EU/mL) also verified on app.horizonanalytical.com",
+    "labPdfUrl": "https://app.horizonanalytical.com/api/public/certificates/TaHUSiXYO3Ces4cdybVxE",
+    "pairedEndotoxinUrl": "https://app.horizonanalytical.com/api/public/certificates/uZkaHrapctKKl45dKFjzA"
+   }
+  ]
+ }
+}
