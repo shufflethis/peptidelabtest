@@ -58,6 +58,14 @@ const websiteSchema = {
   url: `${SITE_URL}/`,
   publisher: { '@id': `${SITE_URL}/#organization` },
   inLanguage: LIVE_LANGS.length > 1 ? LIVE_LANGS : 'en',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: {
+      '@type': 'EntryPoint',
+      urlTemplate: `${SITE_URL}${L('/coa-checker/')}?q={search_term_string}`,
+    },
+    'query-input': 'required name=search_term_string',
+  },
 };
 const webPageSchema = {
   '@context': 'https://schema.org',
@@ -123,7 +131,19 @@ const showSwitch = translated && LIVE_LANGS.length > 1;
     <meta name="twitter:description" content={description} />
     <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
     <link rel="alternate" type="application/rss+xml" title="COA Report Updates" href="/coa-updates.xml" />
+    <link rel="describedby" type="application/openapi+json" title="OpenAPI 3.1 Specification" href="/openapi.json" />
+    <link rel="mcp" type="application/json" title="MCP Server Card" href="/.well-known/mcp.json" />
+    <link rel="webmcp" type="application/json" title="WebMCP Manifest" href="/.well-known/webmcp.json" />
     {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s).replace(/</g, '\\u003c')} />)}
+    <script is:inline>
+      (function(){
+        var tool={name:'get_page_summary',description:'Return a structured summary of the current PeptideLabIndex page, canonical URL, language, headings, and key sections.',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:true,destructiveHint:false,idempotentHint:true},execute:async function(){var m=document.querySelector('main'),c=document.querySelector('link[rel="canonical"]'),h=Array.from(document.querySelectorAll('main h1,main h2')).slice(0,12).map(function(x){return(x.textContent||'').trim();});return{content:[{type:'text',text:JSON.stringify({title:document.title,lang:document.documentElement.lang||'en',canonical:c?c.getAttribute('href'):location.href,headings:h,excerpt:m?m.innerText.replace(/\s+/g,' ').trim().slice(0,1600):''})}]};}};
+        function reg(){try{if(document.modelContext&&typeof document.modelContext.registerTool==='function')document.modelContext.registerTool(tool);}catch(_){}try{if(navigator.modelContext&&navigator.modelContext!==document.modelContext&&typeof navigator.modelContext.registerTool==='function')navigator.modelContext.registerTool(tool);}catch(_){}}
+        if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',reg);else reg();
+      })();
+    </script>
+    <script is:inline defer src="/webmcp.js"></script>
+    <script is:inline defer data-domain="www.peptidelabtest.org" src="https://agenttracking.co/agent.js"></script>
     <!-- Privacy-friendly analytics by Plausible -->
     <script is:inline async src="https://analytics.polymarkt.de/js/pa-gLRgumVP7qfI1CLz6JJes.js"></script>
     <script is:inline>

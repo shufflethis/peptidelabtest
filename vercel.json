@@ -5,5 +5,33 @@
     { "source": "/:lang(de|es|fr|it)/peptide-price-index", "destination": "/:lang/price-index/", "permanent": true },
     { "source": "/:lang(de|es|fr|it)/peptide-price-index/", "destination": "/:lang/price-index/", "permanent": true },
     { "source": "/sitemap.xml", "destination": "/sitemap-index.xml", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/.well-known/mcp/server-card.json", "destination": "/.well-known/mcp.json" },
+    { "source": "/.well-known/webmcp", "destination": "/.well-known/webmcp.json" },
+    { "source": "/.well-known/openapi.json", "destination": "/openapi.json" }
+  ],
+  "headers": [
+    {
+      "source": "/.well-known/(.*)",
+      "headers": [
+        { "key": "Content-Type", "value": "application/json; charset=utf-8" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Cache-Control", "value": "public, max-age=300, s-maxage=3600" }
+      ]
+    },
+    {
+      "source": "/openapi.json",
+      "headers": [
+        { "key": "Content-Type", "value": "application/openapi+json; charset=utf-8" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    },
+    {
+      "source": "/data/(.*)\\.json",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
   ]
 }

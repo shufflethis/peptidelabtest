@@ -1,0 +1,164 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "PeptideLabIndex Public Read-Only Audit API",
+    "version": "1.0.0",
+    "description": "Read-only public JSON API for independent EU and US research-use-only (RUO) peptide vendor audits, lab-portal COA verifications, and recorded single-vial price-per-mg comparisons.",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "contact": {
+      "name": "PeptideLabIndex Editorial",
+      "url": "https://www.peptidelabtest.org/contact/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://www.peptidelabtest.org",
+      "description": "Production"
+    }
+  ],
+  "paths": {
+    "/api/search": {
+      "get": {
+        "operationId": "searchAuditData",
+        "summary": "Query audited vendors, single-vial prices, or opened COA reports",
+        "parameters": [
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "enum": ["vendors", "prices", "coas", "vendor"], "default": "vendors" },
+            "description": "Resource type to search"
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "schema": { "type": "string" },
+            "description": "Free-text filter for shop name, report ID, lot code, lab name or compound"
+          },
+          {
+            "name": "compound",
+            "in": "query",
+            "schema": { "type": "string" },
+            "description": "Compound slug (e.g. bpc-157, tb-500, ghk-cu, retatrutide, tirzepatide, mots-c, ss-31, nad-plus)"
+          },
+          {
+            "name": "region",
+            "in": "query",
+            "schema": { "type": "string", "enum": ["US", "EU"] }
+          },
+          {
+            "name": "currency",
+            "in": "query",
+            "schema": { "type": "string", "enum": ["USD", "EUR"] }
+          },
+          {
+            "name": "slug",
+            "in": "query",
+            "schema": { "type": "string" },
+            "description": "Vendor slug when type=vendor"
+          },
+          {
+            "name": "vendor_slug",
+            "in": "query",
+            "schema": { "type": "string" },
+            "description": "Optional vendor slug filter when type=coas"
+          },
+          {
+            "name": "vial_mg",
+            "in": "query",
+            "schema": { "type": "number" }
+          },
+          {
+            "name": "min_score",
+            "in": "query",
+            "schema": { "type": "number", "minimum": 0, "maximum": 5 }
+          },
+          {
+            "name": "partners_only",
+            "in": "query",
+            "schema": { "type": "boolean" }
+          },
+          {
+            "name": "verified_only",
+            "in": "query",
+            "schema": { "type": "boolean" }
+          },
+          {
+            "name": "in_stock_only",
+            "in": "query",
+            "schema": { "type": "boolean" }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": { "type": "integer", "minimum": 1, "maximum": 50, "default": 15 }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching audit results",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/mcp": {
+      "get": {
+        "operationId": "getMcpServerInfo",
+        "summary": "Discover MCP server capabilities and tool schemas",
+        "responses": {
+          "200": {
+            "description": "MCP server metadata and tool list",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      },
+      "post": {
+        "operationId": "invokeMcpJsonRpc",
+        "summary": "Invoke Model Context Protocol JSON-RPC 2.0 methods (initialize, ping, tools/list, tools/call)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["jsonrpc", "method"],
+                "properties": {
+                  "jsonrpc": { "type": "string", "const": "2.0" },
+                  "id": { "type": ["string", "integer", "null"] },
+                  "method": { "type": "string", "enum": ["initialize", "ping", "tools/list", "tools/call", "notifications/initialized"] },
+                  "params": { "type": "object" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 response",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
+    "/data/agent-index.json": {
+      "get": {
+        "operationId": "getFullAgentIndex",
+        "summary": "Download the full static read-only index of audited vendors, prices, and COA records",
+        "responses": {
+          "200": {
+            "description": "Complete static JSON dataset",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "peptidelabindex",
+  "title": "PeptideLabIndex — Research Peptide COA & Price Audit MCP Server",
+  "description": "Read-only Model Context Protocol server providing independent desk-audit scores, lab-portal-verified COA reports, and single-vial price-per-mg comparisons across audited EU and US research peptide vendors. Research use only.",
+  "version": "1.0.0",
+  "protocolVersion": "2025-03-26",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.peptidelabtest.org/api/mcp"
+  },
+  "endpoint": "https://www.peptidelabtest.org/api/mcp",
+  "url": "https://www.peptidelabtest.org/api/mcp",
+  "authentication": {
+    "type": "none"
+  },
+  "documentation": "https://www.peptidelabtest.org/llms.txt",
+  "openapi": "https://www.peptidelabtest.org/openapi.json",
+  "webmcp": "https://www.peptidelabtest.org/.well-known/webmcp.json",
+  "tools": [
+    {
+      "name": "search_vendors",
+      "description": "Search and filter audited research-use-only peptide vendors in the EU and US by region, name, minimum audit score, or partner status.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string", "description": "Optional shop name, slug, country or testing lab substring" },
+          "region": { "type": "string", "enum": ["US", "EU"], "description": "Filter by US or EU region" },
+          "min_score": { "type": "number", "minimum": 0, "maximum": 5, "description": "Minimum overall audit score (0 to 5)" },
+          "partners_only": { "type": "boolean", "description": "If true, return only disclosed partner shops" },
+          "limit": { "type": "integer", "minimum": 1, "maximum": 50, "default": 10 }
+        },
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "compare_compound_prices",
+      "description": "Compare recorded single-vial prices and price per mg for a research peptide compound across audited shops (USD and EUR kept separate).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "compound": { "type": "string", "description": "Compound slug such as bpc-157, tb-500, ghk-cu, retatrutide, tirzepatide, mots-c, ss-31, nad-plus" },
+          "currency": { "type": "string", "enum": ["USD", "EUR"] },
+          "vial_mg": { "type": "number", "description": "Optional vial strength in mg" },
+          "in_stock_only": { "type": "boolean", "default": false },
+          "limit": { "type": "integer", "minimum": 1, "maximum": 50, "default": 15 }
+        },
+        "required": ["compound"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "lookup_coa",
+      "description": "Search opened and lab-portal-verified Certificate of Analysis (COA) lab reports by report ID, lot code, compound, testing lab, or vendor slug.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string", "description": "Report ID, lot code, lab name, compound or shop name substring" },
+          "vendor_slug": { "type": "string" },
+          "compound": { "type": "string" },
+          "verified_only": { "type": "boolean", "default": false },
+          "limit": { "type": "integer", "minimum": 1, "maximum": 50, "default": 15 }
+        },
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "get_vendor_audit",
+      "description": "Return the full desk-audit breakdown, COA statistics, testing labs, strengths, weaknesses, and disclosed partner offer for a vendor slug.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "slug": { "type": "string", "description": "Vendor slug, e.g. arctic-lab-supply, certa-peptides, bluum-peptides, molequa" }
+        },
+        "required": ["slug"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    }
+  ]
+}

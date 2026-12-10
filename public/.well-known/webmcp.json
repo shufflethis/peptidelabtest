@@ -1,0 +1,70 @@
+{
+  "schema": "https://webmcp.org/schema/v1",
+  "site": "https://www.peptidelabtest.org",
+  "name": "PeptideLabIndex",
+  "description": "Independent desk audit of EU and US research peptide vendors, lab-portal COA verification, and single-vial price-per-mg comparisons. Research use only.",
+  "script": "https://www.peptidelabtest.org/webmcp.js",
+  "mcpEndpoint": "https://www.peptidelabtest.org/api/mcp",
+  "openapi": "https://www.peptidelabtest.org/openapi.json",
+  "tools": [
+    {
+      "name": "search_vendors",
+      "description": "Search and filter audited research-use-only peptide vendors in the EU and US by region, name, minimum score, or partner status.",
+      "readOnly": true,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string", "description": "Optional shop name, slug, country or testing lab substring" },
+          "region": { "type": "string", "enum": ["US", "EU"] },
+          "min_score": { "type": "number", "minimum": 0, "maximum": 5 },
+          "partners_only": { "type": "boolean" },
+          "limit": { "type": "integer", "minimum": 1, "maximum": 50, "default": 10 }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "compare_compound_prices",
+      "description": "Compare recorded single-vial prices and price per mg for a research peptide compound across audited shops.",
+      "readOnly": true,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "compound": { "type": "string", "description": "Compound slug, e.g. bpc-157, tb-500, ghk-cu, retatrutide" },
+          "currency": { "type": "string", "enum": ["USD", "EUR"] },
+          "vial_mg": { "type": "number" },
+          "in_stock_only": { "type": "boolean", "default": false },
+          "limit": { "type": "integer", "minimum": 1, "maximum": 50, "default": 15 }
+        },
+        "required": ["compound"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "lookup_coa",
+      "description": "Search opened and lab-portal-verified Certificate of Analysis (COA) reports by report ID, lot code, compound, testing lab, or vendor slug.",
+      "readOnly": true,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string", "description": "Report ID, lot code, lab name, compound or shop substring" },
+          "vendor_slug": { "type": "string" },
+          "compound": { "type": "string" },
+          "verified_only": { "type": "boolean", "default": false },
+          "limit": { "type": "integer", "minimum": 1, "maximum": 50, "default": 15 }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_page_summary",
+      "description": "Return a structured summary of the current PeptideLabIndex page, canonical URL, language, headings, and key links.",
+      "readOnly": true,
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  ]
+}

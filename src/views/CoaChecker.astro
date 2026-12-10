@@ -58,15 +58,15 @@ const related = [
   <PageHero lang={lang} crumbs={crumbs} title={t(lang, 'chk.h1')} eyebrow={t(lang, 'chk.eyebrow')} intro={t(lang, 'chk.intro', V)} checked={COA_REVIEW_COVERAGE.latest} />
   <div class="wrap mt-12 space-y-14">
     <section class="card p-5 sm:p-6 max-w-4xl">
-      <form id="coa-form" class="grid grid-cols-1 gap-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)_auto] sm:items-end" novalidate>
+      <form id="coa-form" role="search" action={L('/coa-checker/')} method="get" toolname="lookup_coa" tooldescription="Search opened and lab-portal-verified peptide COA reports by report ID, lot code, compound or shop" class="grid grid-cols-1 gap-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)_auto] sm:items-end" novalidate>
         <label class="grid min-w-0 gap-1.5"><span class="font-semibold text-slate-900">{t(lang, 'chk.shopLabel')}</span>
-          <select id="coa-shop" class="min-h-[44px] w-full min-w-0 max-w-full rounded-xl border border-slate-300 bg-white px-3 text-slate-900">
+          <select id="coa-shop" name="shop" class="min-h-[44px] w-full min-w-0 max-w-full rounded-xl border border-slate-300 bg-white px-3 text-slate-900">
             <option value="">{t(lang, 'chk.anyShop')}</option>
             {shops.map((s) => <option value={s.slug}>{s.name}</option>)}
           </select>
         </label>
         <label class="grid min-w-0 gap-1.5"><span class="font-semibold text-slate-900">{t(lang, 'chk.idLabel')}</span>
-          <input id="coa-id" type="text" autocomplete="off" spellcheck="false" class="min-h-[44px] w-full min-w-0 max-w-full rounded-xl border border-slate-300 bg-white px-3 text-slate-900" />
+          <input id="coa-id" name="q" type="search" autocomplete="off" spellcheck="false" class="min-h-[44px] w-full min-w-0 max-w-full rounded-xl border border-slate-300 bg-white px-3 text-slate-900" />
         </label>
         <button type="submit" class="btn-primary">{t(lang, 'chk.button')}</button>
       </form>
@@ -193,11 +193,18 @@ const related = [
       alertShop.addEventListener('change', syncAlertLink);
       syncAlertLink();
     }
-    document.getElementById('coa-form').addEventListener('submit', function (e) {
-      e.preventDefault();
+    var runLookup = function () {
       var shop = document.getElementById('coa-shop').value, q = norm(document.getElementById('coa-id').value);
-      if (q.length < 4) { out.innerHTML = '<p class="text-slate-800">' + esc(S.short) + '</p>'; return; }
-      var hits = D.filter(function (r) { return (!shop || r.s === shop) && (norm(r.id).indexOf(q) >= 0 || norm(r.u).indexOf(q) >= 0); });
+      if (q.length < 3) { out.innerHTML = '<p class="text-slate-800">' + esc(S.short) + '</p>'; return; }
+      var hits = D.filter(function (r) {
+        return (!shop || r.s === shop) && (
+          norm(r.id).indexOf(q) >= 0 ||
+          norm(r.u).indexOf(q) >= 0 ||
+          norm(r.cn).indexOf(q) >= 0 ||
+          norm(r.n).indexOf(q) >= 0 ||
+          norm(r.lab).indexOf(q) >= 0
+        );
+      });
       if (!hits.length) {
         var shInfo = shop && shopMap[shop];
         var shopDossierHtml = shInfo
@@ -226,7 +233,19 @@ const related = [
         '</li>';
       }).join('');
       out.innerHTML = '<div class="rounded-xl border border-slate-300 bg-slate-50 p-4"><p class="font-semibold text-slate-900">' + esc(S.found) + ': ' + hits.length + '</p><ul class="mt-2">' + rows + '</ul></div>';
+    };
+    document.getElementById('coa-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      runLookup();
     });
+    var sp = new URLSearchParams(location.search);
+    var initQ = sp.get('q') || sp.get('id') || '';
+    var initShop = sp.get('shop') || '';
+    if (initShop) document.getElementById('coa-shop').value = initShop;
+    if (initQ) {
+      document.getElementById('coa-id').value = initQ;
+      runLookup();
+    }
   })();
   </script>
 </BaseLayout>
