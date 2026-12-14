@@ -10,7 +10,7 @@ export const VIDEO = {
   height: 720,
   durationSec: 29.5,
   durationIso: 'PT30S',
-  uploadDate: '2026-12-03',
+  uploadDate: '2026-12-14',
 };
 
 export function videoFacts() {
