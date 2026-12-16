@@ -1,0 +1,117 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import FAQ from '../components/FAQ.astro';
+import RelatedLinks from '../components/RelatedLinks.astro';
+import { TOTALS, CHECKED_ISO, faqSchema, PARTNERS, SITE_NAME } from '../lib/site';
+import { SITE_BRAND } from '../data/affiliates';
+import { t, tn, lp, fmtDate, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = (p: string) => lp(lang, p);
+const isDe = lang === 'de';
+const date = fmtDate(lang, CHECKED_ISO);
+
+const ui = isDe
+  ? {
+      title: `Haeufige Fragen zu Laborberichten, Preisen & Audits | ${SITE_NAME}`,
+      description: `Antworten zur Pruefung von ${TOTALS.shops} Peptid-Shops, ${TOTALS.reportsOpened} geoeffneten COAs (${TOTALS.portalVerified} im Laborportal verifiziert), Preis pro mg und RUO-Regeln.`,
+      crumb: 'FAQ',
+      eyebrow: 'Methodik, COA-Pruefung & Transparenz',
+      h1: 'Haeufige Fragen zum PeptideLabIndex-Audit',
+      intro: `Sachliche Antworten darauf, wie wir ${TOTALS.shops} Forschungs-Shops pruefen, ${TOTALS.reportsOpened} Laborberichte auswerten und Preise pro mg vergleichen. Stand: ${date}. Alle Produkte sind reine Laborreagenzien (RUO).`,
+      faqs: [
+        {
+          q: 'Wie ueberprueft PeptideLabIndex einen Laborbericht (COA)?',
+          a: `Wir oeffnen veroeffentlichte Laborberichte (${TOTALS.reportsOpened} geoeffnet) und schlagen den Verification-Key direkt im Portal des ausstellenden Labors wie Janoshik Analytical, Vanguard Laboratory, ILS oder MZ Biolabs nach. Aktuell sind ${TOTALS.portalVerified} Berichte direkt im Laborportal bestaetigt.`,
+        },
+        {
+          q: 'Warum weichen gemessene mg manchmal vom Vial-Etikett ab?',
+          a: 'HPLC-Quantifizierungen messen die tatsaechliche Peptidmasse pro Vial in Milligramm. Liegt der gemessene Wert unter oder ueber dem Nennwert auf dem Etikett, dokumentieren wir diese Abweichung (Fill Variance) direkt als Prozentwert neben dem Bericht.',
+        },
+        {
+          q: 'Nach welcher Formel wird der 0-5-Audit-Score berechnet?',
+          a: 'Jeder Shop erhaelt dieselbe gewichtete Bewertung: 30% Laborportal-Verifizierung, 20% Fuellgenauigkeit gegenueber Etikett, 20% Testumfang (Identitaet, Reinheit, Endotoxine, Schwermetalle), 15% Betreiber-Transparenz, 10% Versandangaben und 5% Preis pro mg.',
+        },
+        {
+          q: 'Warum zeigen nicht alle gelisteten Shops einen ausgehenden Link?',
+          a: `Von ${TOTALS.shops} geprueften Shops erhalten aktuell ${TOTALS.partners} dokumentierte Affiliate-Partner einen markierten Partnerlink (rel="sponsored"). Alle uebrigen Shops behalten ihre Review-Seite mit vollen Labordaten, aber ohne ausgehenden Button.`,
+        },
+        {
+          q: 'Warum trennt PeptideLabIndex EUR- und USD-Preise pro mg strikt?',
+          a: 'Waehrungskurse, Mehrwertsteuer, Zoll und lokale Versandstrukturen verzerren umgerechnete Listen. Deshalb zeigen wir EU-Preise getrennt in EUR pro mg und US-Angebote in USD pro mg auf Basis einzelner Vials ohne unbestaetigte Gutscheine.',
+        },
+        {
+          q: 'Warum steht ein Rabattcode bei manchen Partnern nur auf der Review-Seite?',
+          a: 'Einige Shops untersagen in ihren Partnerbedingungen oeffentliche Sammel-Code-Listen. Bei diesen Partnern beachten wir die schriftliche Vorgabe strikt und zeigen den freigegebenen Leser-Code ausschliesslich auf der jeweiligen Shop-Review-Seite.',
+        },
+        {
+          q: 'Warum gibt es auf dieser Seite keine Dosier- oder Anwendungsangaben?',
+          a: 'Alle aufgefuehrten Verbindungen werden als Research-Use-Only-Laborreagenzien (RUO) gehandelt und sind keine zugelassenen Arzneimittel. Deshalb machen wir keine Angaben zu menschlicher oder tieraerztlicher Anwendung, Dosierung oder Wirkung.',
+        },
+        {
+          q: 'Kaufen Shops ueber Sponsorings oder Provisionen einen besseren Score?',
+          a: 'Nein. Affiliate-Provisionen und B2B-Sponsorships beeinflussen niemals Scores, Verifizierungszaehler oder Schwaechen im Bericht. Bezahlte Sichtbarkeit ist eindeutig als Sponsored gekennzeichnet.',
+        },
+      ],
+    }
+  : {
+      title: `Peptide Vendor Audit & COA Verification FAQ | ${SITE_NAME}`,
+      description: `Answers on how we audit ${TOTALS.shops} RUO peptide shops, verify ${TOTALS.reportsOpened} lab reports (${TOTALS.portalVerified} portal-verified), track mg fill variance, and compare $/mg.`,
+      crumb: 'FAQ',
+      eyebrow: 'Audit Methodology, COAs & Pricing',
+      h1: 'Frequently asked questions on PeptideLabIndex',
+      intro: `Factual answers on how we audit ${TOTALS.shops} research peptide shops, verify ${TOTALS.reportsOpened} opened Certificates of Analysis, and compare listed prices per mg as of ${date}. Strictly Research Use Only (RUO).`,
+      faqs: [
+        {
+          q: 'How does PeptideLabIndex verify a Certificate of Analysis (COA)?',
+          a: `We open published lab reports (${TOTALS.reportsOpened} opened to date) and look up the report ID or verification key directly on the issuing laboratory portal, such as Janoshik Analytical, Vanguard Laboratory, ILS Laboratories, or MZ Biolabs. ${TOTALS.portalVerified} reports are currently confirmed on the issuing lab portal.`,
+        },
+        {
+          q: 'What does measured mg fill variance mean on a shop review?',
+          a: 'Quantitative HPLC reports list the actual measured peptide mass in a vial alongside the label claim. We calculate measured mg divided by label mg and report the exact observed fill percentage range with report dates and portal status.',
+        },
+        {
+          q: 'What is the exact 0-5 vendor audit scoring formula?',
+          a: 'Every audited supplier is scored using the same public weights: 30% lab portal verification, 20% fill accuracy against label mg, 20% test panel depth (HPLC purity, LC-MS identity, heavy metals, sterility/endotoxin), 15% legal entity transparency, 10% dispatch reliability, and 5% listed value per mg.',
+        },
+        {
+          q: 'Why do non-partner shops stay listed without an outbound store button?',
+          a: `Out of ${TOTALS.shops} audited shops, our ${TOTALS.partners} disclosed affiliate partners receive outbound links marked rel="sponsored". Non-partner shops keep their full public COA breakdown, pricing data, and score on their review page without an external link.`,
+        },
+        {
+          q: 'Why are EUR and USD price-per-mg tables kept separate?',
+          a: 'Shipping zones, VAT rules, customs exposure, and payment surcharges differ between EU and US stores. Keeping EUR/mg and USD/mg separate avoids artificial currency distortion on single-vial comparisons.',
+        },
+        {
+          q: 'Why are some partner reader codes shown only on the vendor review page?',
+          a: 'Several shops enforce partner terms prohibiting third-party coupon aggregator pages. Where terms require it, we restrict the verified code display strictly to that shop review page rather than /discount-codes/.',
+        },
+        {
+          q: 'Does PeptideLabIndex publish dosing protocols or human-use advice?',
+          a: `No. Every compound and product tracked on ${SITE_NAME} is presented strictly as a Research Use Only (RUO) laboratory reagent. Our concentration calculator computes stock concentration (mg/mL) only.`,
+        },
+        {
+          q: 'Can shops pay or use affiliate commissions to improve their audit score?',
+          a: `No. Commissions and B2B Featured Partner placements (inquiries via ${SITE_BRAND.contactEmail}) never change audit scores, portal verification counts, or listed weaknesses.`,
+        },
+      ],
+    };
+
+const crumbs = [{ name: t(lang, 'common.home'), url: L('/') }, { name: ui.crumb, url: L('/faq/') }];
+---
+<BaseLayout lang={lang} title={ui.title} description={ui.description} crumbs={crumbs} jsonLd={faqSchema(ui.faqs)}>
+  <PageHero crumbs={crumbs} eyebrow={ui.eyebrow} title={ui.h1} intro={ui.intro} />
+  <div class="wrap mt-12 space-y-14">
+    <FAQ items={ui.faqs} title={t(lang, 'c.faq')} />
+    <RelatedLinks links={[
+      { href: L('/methodology/'), label: t(lang, 'footer.howWeTest') },
+      { href: L('/coa-checker/'), label: t(lang, 'chk.crumb') },
+      { href: L('/vendors/'), label: t(lang, 'footer.bestShops'), sub: tn(lang, 'common.shops', TOTALS.shops) },
+      { href: L('/prices/'), label: t(lang, 'footer.allPrices'), sub: `${TOTALS.products} prices` },
+      { href: L('/discount-codes/'), label: t(lang, 'footer.codes'), sub: `${PARTNERS.length} partners` },
+      { href: L('/advertise/'), label: t(lang, 'footer.forShops') },
+    ]} />
+  </div>
+</BaseLayout>

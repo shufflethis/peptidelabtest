@@ -1,25 +1,172 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import FAQ from '../components/FAQ.astro';
+import RelatedLinks from '../components/RelatedLinks.astro';
 import { SITE_BRAND } from '../data/affiliates';
-import { TOTALS } from '../lib/site';
-import { t, tt, td, tlist, lp, type Lang } from '../i18n';
+import { TOTALS, faqSchema, CHECKED_ISO } from '../lib/site';
+import { t, tt, td, tlist, lp, fmtDate, type Lang } from '../i18n';
+
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const L = (p: string) => lp(lang, p);
+const isDe = lang === 'de';
 const V = { site: SITE_BRAND.name, shops: TOTALS.shops };
-const crumbs = [{ name: t(lang, 'common.home'), url: L('/') }, { name: t(lang, 'footer.forShops'), url: L('/advertise/') }];
+const date = fmtDate(lang, CHECKED_ISO);
+const crumbs = [
+  { name: t(lang, 'common.home'), url: L('/') },
+  { name: t(lang, 'footer.forShops'), url: L('/advertise/') },
+];
+
+const ui = isDe
+  ? {
+      eyebrow: 'B2B-Sichtbarkeit & Partnerschaften',
+      tiersH: 'Exklusive Featured-Partner-Plaetze',
+      tiersP:
+        'Ein klar gekennzeichneter Platz pro Markt (EU oder USA) und Produktkategorie. Leser vergleichen bei uns reale Laborberichte und Preis pro mg vor dem Kauf.',
+      monthlyTag: 'Monatlich · Gruenderpreis',
+      monthlyPrice: '$299 / Monat',
+      monthlyNote: 'Standardpreis $350/Monat. 12 Monate Preisbindung bei Rechnung zum Monatsanfang. Jederzeit zum Monatsende kuendbar.',
+      monthlyCta: 'Monatliche Rechnung anfragen',
+      annualTag: 'Best Value · 12 Monate',
+      annualPrice: '$2.990 / Jahr',
+      annualNote: 'Einmalzahlung per Rechnung, zwei Monate gratis ($598 Ersparnis gegenueber monatlich). Keine automatische Verlaengerung.',
+      annualCta: 'Jahresplatz reservieren',
+      includesH: 'Was ein Featured-Partner-Platz enthaelt',
+      includes: [
+        'Exklusiver Slot: genau ein Featured Partner pro Kategorie und Markt (EU oder USA), ohne direkte Wettbewerber in derselben Box.',
+        'Top-Platzierung in der Kategorie: als „Featured Partner, Sponsored“ gekennzeichnete Box ueber den Preisvergleichs-Tabellen.',
+        'Featured-Kennzeichnung auf der Review-Seite Ihres Shops sowie Einbindung im Bereich Featured Partners auf der Startseite.',
+        'Monatliches Reporting zu Seitenaufrufen und ausgehenden Klicks der Seiten, auf denen Ihre Platzierung erscheint.',
+      ],
+      wallH: 'Was Geld nicht kauft (Redaktionelle Mauer)',
+      wallP:
+        'Sponsoring oder Affiliate-Provisionen veraendern niemals Audit-Scores (0-5), Laborportal-Verifizierungen, gemessene Fuellmengen, dokumentierte Schwaechen oder die Vergabe des Top-Pick-Status nach Score.',
+      faqTitle: 'Haeufige Fragen fuer Shops und Hersteller',
+      faqs: [
+        {
+          q: 'Veraendert ein Featured-Partner-Platz unseren Audit-Score?',
+          a: 'Nein. Der Audit-Score (0 bis 5) folgt einer oeffentlichen Formel (30% Laborprüfung, 20% Fuellgenauigkeit, 20% Testumfang, 15% Betreiber-Transparenz, 10% Versandangaben, 5% Preis pro mg). Bezahlte Sichtbarkeit wird immer als Sponsored markiert.',
+        },
+        {
+          q: 'Welche Compliance-Regeln gelten fuer teilnehmende Shops?',
+          a: 'Alle gelisteten Produkte sind reine Research-Use-Only-Laborreagenzien (RUO). Wir veroeffentlichen keine Anwendungshinweise, Dosierungen oder Gesundheits- und Wirkversprechen.',
+        },
+        {
+          q: 'Wie reiche ich neue COAs fuer die naechste Pruefung ein?',
+          a: `Schicken Sie oeffentliche PDF-Links und die Laborportal-Keys (z. B. Janoshik oder Vanguard) per E-Mail an ${SITE_BRAND.contactEmail}. Wir pruefen jeden Bericht direkt beim Labor vor Aufnahme.`,
+        },
+        {
+          q: 'Kann unser Shop einen eigenen Rabattcode bereitstellen?',
+          a: 'Ja. Wenn Sie einen schriftlich freigegebenen Leser-Code ausgeben und Ihre Programmregeln es erlauben, zeigen wir ihn auf Ihrer Review-Seite (oder im Code-Verzeichnis, sofern vereinbart) mit echtem Pruefdatum an.',
+        },
+      ],
+    }
+  : {
+      eyebrow: 'B2B Visibility & Shop Partnerships',
+      tiersH: 'Exclusive Featured Partner placements',
+      tiersP:
+        'One clearly labeled slot per market (EU or US) and compound category. Readers compare portal-verified COAs and price per mg before clicking out.',
+      monthlyTag: 'Monthly · Founding Rate',
+      monthlyPrice: '$299 / month',
+      monthlyNote: 'Standard rate $350/month. Locked for 12 months, invoiced at the start of each month via bank transfer. Cancel at any month end.',
+      monthlyCta: 'Request monthly invoice',
+      annualTag: 'Best Value · 12 Months',
+      annualPrice: '$2,990 / year',
+      annualNote: 'One-time invoice payment with two months free ($598 saved vs. monthly). Secures your category slot for 12 months with zero auto-renewal.',
+      annualCta: 'Reserve annual slot',
+      includesH: 'What every Featured Partner placement includes',
+      includes: [
+        'Exclusive slot: one Featured Partner per category and market (EU or US), with no competitor sharing that placement.',
+        'Category header box: a clearly labeled "Featured Partner, Sponsored" unit above category price-per-mg comparison tables.',
+        'Featured Partner badge on your shop review page and placement in the Featured Partners block on the homepage.',
+        'Monthly traffic summary covering page views and outbound clicks on the audited pages carrying your placement.',
+      ],
+      wallH: 'Editorial wall: what money does not buy',
+      wallP:
+        'Sponsorships and affiliate commissions never modify audit scores (0-5), lab-portal verification counts, measured mg fill accuracy, documented weaknesses, or score-ranked Top Pick order.',
+      faqTitle: 'Frequently asked questions for shops',
+      faqs: [
+        {
+          q: 'Does a Featured Partner slot change our audit score?',
+          a: 'No. Every shop is scored with the exact same formula (30% lab verification, 20% fill accuracy, 20% panel depth, 15% entity transparency, 10% dispatch info, 5% value per mg). Paid slots are strictly labeled as Sponsored visibility.',
+        },
+        {
+          q: 'What compliance rules apply to listed shops?',
+          a: 'Every listed product is treated strictly as a research-use-only (RUO) laboratory reagent. We do not publish human or veterinary dosing, injection guidance, or health claims.',
+        },
+        {
+          q: 'How do we submit new COAs for the next audit cycle?',
+          a: `Email your public COA links and testing-lab verification keys to ${SITE_BRAND.contactEmail}. We verify each report directly on the issuing lab portal before updating the dataset.`,
+        },
+        {
+          q: 'Can our shop issue an exclusive reader discount code?',
+          a: 'Yes. If you issue a written-approved reader code for PeptideLabIndex, we display it on your vendor review page and, where your affiliate terms allow, on our verified discount codes directory.',
+        },
+      ],
+    };
+
+const mailMonthly = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Featured Partner Inquiry ($299/mo) - PeptideLabIndex')}`;
+const mailAnnual = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Featured Partner Inquiry ($2,990/yr) - PeptideLabIndex')}`;
 ---
-<BaseLayout lang={lang} title={tt(lang, 'adv.title', V)} description={td(lang, 'adv.description', V)} crumbs={crumbs}>
-  <PageHero crumbs={crumbs} title={t(lang, 'adv.h1')} intro={t(lang, 'adv.intro', V)} />
-  <div class="wrap mt-12">
+<BaseLayout lang={lang} title={tt(lang, 'adv.title', V)} description={td(lang, 'adv.description', V)} crumbs={crumbs} jsonLd={faqSchema(ui.faqs)}>
+  <PageHero crumbs={crumbs} eyebrow={ui.eyebrow} title={t(lang, 'adv.h1')} intro={t(lang, 'adv.intro', V)} />
+  <div class="wrap mt-12 space-y-14">
+    <section class="space-y-6">
+      <div class="max-w-[70ch]">
+        <h2 class="h2">{ui.tiersH}</h2>
+        <p class="mt-2 text-slate-700">{ui.tiersP}</p>
+      </div>
+      <div class="grid gap-6 md:grid-cols-2 max-w-4xl">
+        <div class="card p-6 flex flex-col justify-between gap-5">
+          <div>
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">
+              <Icon name="calendar" class="w-3.5 h-3.5" />{ui.monthlyTag}
+            </span>
+            <p class="mt-4 text-3xl font-extrabold text-slate-900 tabular-nums">{ui.monthlyPrice}</p>
+            <p class="mt-2 text-slate-700 text-sm leading-relaxed">{ui.monthlyNote}</p>
+          </div>
+          <a href={mailMonthly} class="btn-ghost w-full">{ui.monthlyCta} <Icon name="arrow-right" class="w-4 h-4" /></a>
+        </div>
+        <div class="card p-6 border-teal-300 ring-1 ring-teal-200 flex flex-col justify-between gap-5">
+          <div>
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800 border border-teal-200">
+              <Icon name="award" class="w-3.5 h-3.5" />{ui.annualTag}
+            </span>
+            <p class="mt-4 text-3xl font-extrabold text-slate-900 tabular-nums">{ui.annualPrice}</p>
+            <p class="mt-2 text-slate-700 text-sm leading-relaxed">{ui.annualNote}</p>
+          </div>
+          <a href={mailAnnual} class="btn-primary w-full">{ui.annualCta} <Icon name="arrow-right" class="w-4 h-4" /></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card p-6 max-w-4xl bg-slate-50/70 space-y-3">
+      <div class="flex items-center gap-2 text-teal-800 font-bold">
+        <Icon name="shield-check" class="w-5 h-5" />
+        <h2 class="h3">{ui.wallH}</h2>
+      </div>
+      <p class="text-slate-700 leading-relaxed">{ui.wallP}</p>
+    </section>
+
     <div class="prose-read">
+      <h2>{ui.includesH}</h2>
+      <ul>{ui.includes.map((x) => <li>{x}</li>)}</ul>
       <h2>{t(lang, 'adv.sendH')}</h2>
       <p>{t(lang, 'adv.sendP')}</p>
       <h2>{t(lang, 'adv.progH')}</h2>
       <ul>{tlist(lang, 'adv.prog').map((x) => <li>{x}</li>)}</ul>
       <h2>{t(lang, 'footer.contact')}</h2>
-      <p><a href={`mailto:${SITE_BRAND.contactEmail}`}>{SITE_BRAND.contactEmail}</a> · <a href={L('/contact/')}>{t(lang, 'footer.contact')}</a></p>
+      <p><a href={`mailto:${SITE_BRAND.contactEmail}`}>{SITE_BRAND.contactEmail}</a> · <a href={L('/contact/')}>{t(lang, 'footer.contact')}</a> · {t(lang, 'common.lastChecked', { date })}</p>
     </div>
+
+    <FAQ items={ui.faqs} title={ui.faqTitle} />
+    <RelatedLinks links={[
+      { href: L('/methodology/'), label: t(lang, 'footer.howWeTest') },
+      { href: L('/affiliate-disclosure/'), label: t(lang, 'footer.affiliate') },
+      { href: L('/faq/'), label: t(lang, 'c.faq') },
+      { href: L('/vendors/'), label: t(lang, 'footer.bestShops') },
+    ]} />
   </div>
 </BaseLayout>
