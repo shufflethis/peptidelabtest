@@ -13,7 +13,7 @@ import CompareBox from '../components/CompareBox.astro';
 import FAQ from '../components/FAQ.astro';
 import RelatedLinks from '../components/RelatedLinks.astro';
 import Disclosure from '../components/Disclosure.astro';
-import { AFFILIATE_CONFIG } from '../data/affiliates';
+import { AFFILIATE_CONFIG, SITE_BRAND } from '../data/affiliates';
 import { VENDORS } from '../data/vendors';
 import {
   publicVendorRank, isPartner, shopHref, productHref, REL_SPONSORED, codeInfo, alternativesFor, shopPairsFor,
@@ -431,6 +431,24 @@ const related = [
     </section>
 
     <RelatedLinks links={related} />
+    <section class="card p-5 sm:p-6 bg-slate-50 border-slate-200 max-w-4xl flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      <div class="space-y-1 max-w-[60ch]">
+        <h2 class="h3">{lang === 'de' ? `Vertreten Sie ${v.name}?` : `Represent ${v.name}?`}</h2>
+        <p class="text-sm text-slate-700 leading-relaxed">
+          {lang === 'de'
+            ? `Reichen Sie kostenlose COA-Updates oder Laborportal-Keys ein, geben Sie einen Leser-Code frei oder buchen Sie einen exklusiven Featured-Partner-Platz ($299/Monat, als Sponsored markiert). Scores sind nicht kaeuflich.`
+            : `Submit new COA portal keys for free verification, issue an official reader code, or inquire about an exclusive Featured Partner (Sponsored) slot ($299/mo). Audit scores stay 100% independent.`}
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-2.5 shrink-0">
+        <a href={`mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent(`Shop Inquiry (${v.name}) - ${SITE_NAME}`)}`} class="btn-ghost text-sm">
+          {SITE_BRAND.contactEmail}
+        </a>
+        <a href={L('/advertise/')} class="btn-primary text-sm">
+          {lang === 'de' ? 'B2B & Sponsoring' : 'B2B & Sponsorships'}
+        </a>
+      </div>
+    </section>
     <Disclosure />
   </div>
   {href ? (
