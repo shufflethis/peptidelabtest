@@ -7,6 +7,7 @@ import ScoreRing from '../components/ScoreRing.astro';
 import CodeBadge from '../components/CodeBadge.astro';
 import FAQ from '../components/FAQ.astro';
 import Disclosure from '../components/Disclosure.astro';
+import { SITE_BRAND } from '../data/affiliates';
 import { PARTNERS, NON_PARTNERS, shopHref, REL_SPONSORED, codeInfo, CHECKED_ISO, faqSchema, YEAR, shopShort } from '../lib/site';
 import { t, tt, td, tfaq, lp, fmtDate, type Lang } from '../i18n';
 import { fmt } from '../i18n/format';
@@ -14,14 +15,29 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const F = fmt(lang);
 const L = (p: string) => lp(lang, p);
+const isDe = lang === 'de';
 const withCode = PARTNERS.filter((p) => codeInfo(p.slug).kind === 'code');
 const V = { n: withCode.length, year: YEAR, date: fmtDate(lang, CHECKED_ISO), others: NON_PARTNERS.length };
 const crumbs = [{ name: t(lang, 'common.home'), url: L('/') }, { name: t(lang, 'footer.codes'), url: L('/discount-codes/') }];
 const faqs = tfaq(lang, 'dc.faqs', V);
+const tgTitle = isDe ? 'COA- & Code-Alerts auf Telegram' : 'Verified COA & Code Alerts on Telegram';
+const tgText = isDe
+  ? 'Neue Laborportal-Pruefungen, Preis-pro-mg-Aenderungen und schriftlich freigegebene Partner-Codes direkt im Kanal @peptidelabindex. Nur Laborreagenzien (RUO), kein Spam.'
+  : 'Verified lab portal updates, price-per-mg shifts, and written-authorized partner codes posted directly in @peptidelabindex. Strictly Research Use Only (RUO), zero spam.';
+const tgCta = isDe ? 'Kanal @peptidelabindex oeffnen' : 'Open @peptidelabindex';
 ---
 <BaseLayout lang={lang} title={tt(lang, 'dc.title', V)} description={td(lang, 'dc.description', V)} crumbs={crumbs} jsonLd={faqSchema(faqs)}>
   <PageHero crumbs={crumbs} title={t(lang, 'dc.h1', V)} intro={t(lang, 'dc.intro', V)} />
   <div class="wrap mt-12 space-y-14">
+    <section class="card p-5 sm:p-6 bg-teal-50/70 border-teal-200 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <div class="space-y-1 max-w-[65ch]">
+        <h2 class="h3">{tgTitle}</h2>
+        <p class="text-sm text-slate-700 leading-relaxed">{tgText}</p>
+      </div>
+      <a href={SITE_BRAND.telegramUrl} target="_blank" rel="noopener noreferrer" class="btn-primary shrink-0">
+        {tgCta} <Icon name="external-link" class="w-4 h-4" />
+      </a>
+    </section>
     <section class="space-y-4">
       <h2 class="h2">{t(lang, 'dc.byScore')}</h2>
       <ul class="grid gap-4 md:grid-cols-2">

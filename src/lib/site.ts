@@ -25,7 +25,7 @@ export const REPORT_COVERAGE_END = [AUDIT_COVERAGE.latest, ...VENDORS.flatMap(v 
  * Telegram per language; empty language channels fall back to telegramEn.
  */
 export const SOCIAL = {
-  telegramEn: '',
+  telegramEn: 'https://t.me/peptidelabindex',
   telegramDe: '',
   telegramEs: '',
   telegramFr: '',

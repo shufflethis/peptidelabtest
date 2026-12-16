@@ -13,6 +13,7 @@ export const GET: APIRoute = () => {
     '## Methodology & Core Pages',
     `- [Methodology & scoring weights](${u('/methodology/')}): 0-5 score per shop (lab verification 30%, fill accuracy 20%, test panel depth 20%, entity transparency 15%, dispatch info 10%, value per mg 5%); ${TOTALS.reportsOpened} lab reports opened, ${TOTALS.portalVerified} verified on the lab portal, ${TOTALS.products} prices recorded.`,
     `- [Audit & COA FAQ](${u('/faq/')}): Frequently asked questions on COA portal checks, fill variance, scoring weights, and RUO rules.`,
+    `- [Telegram Alerts (@peptidelabindex)](https://t.me/peptidelabindex): Verified COA updates, price-per-mg shifts, and authorized partner codes.`,
     `- [All audited shops](${u('/vendors/')}): Complete directory of ${TOTALS.shops} EU and US suppliers ranked by audit score.`,
     `- [European shops](${u('/vendors/europe/')}): Audited EU research peptide suppliers.`,
     `- [US shops](${u('/vendors/usa/')}): Audited US research peptide suppliers.`,
