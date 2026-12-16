@@ -13,7 +13,7 @@ export default defineConfig({
       lastmod: new Date(),
       i18n: {
         defaultLocale: 'en',
-        locales: { en: 'en', de: 'de', es: 'es', fr: 'fr', it: 'it' },
+        locales: { en: 'en', de: 'de' },
       },
     }),
   ],
