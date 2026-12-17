@@ -411,11 +411,12 @@
   },
   "pc": {
     "title": [
+      "{c} for Sale: Price per mg at {n} Shops ({year})",
       "{c} Price per mg: {n} Shops Compared ({year})",
       "{c} Price per mg: {n} Shops Compared",
       "{c} Prices: {n} Shops"
     ],
-    "h1": "{c} price comparison {year}: {n} shops, price per mg and lab tests",
+    "h1": "{c} for sale {year}: {n} shops compared by price per mg and lab tests",
     "description": [
       "{c} costs from {from} at {n} audited shops. Compare {nl} listings, vial sizes and opened lab reports.",
       "{c}: {nl} listings at {n} audited shops, price per mg in EUR and USD and opened lab reports. Compare prices before you order.",
@@ -442,8 +443,8 @@
       "one": "{n} US shop",
       "other": "{n} US shops"
     },
-    "fq1": "Where to buy {c} for research?",
-    "fa1": "{n} audited shops list {c}: {euShops} and {usShops}.",
+    "fq1": "Where can I buy {c} online for research?",
+    "fa1": "{n} audited shops list {c} for sale online: {euShops} and {usShops}.",
     "fa1p": "Shops with a store link on this site, ranked by audit score: {list}.",
     "fa1none": "None of them is a partner shop with a store link.",
     "fa1end": "The tables show comparable listings with price per mg and lab report status.",
@@ -470,7 +471,7 @@
     "statReports": "Lab reports opened",
     "nPortal": "{n} portal-verified",
     "bySize": "Prices by vial size:",
-    "wtbH": "Where to buy {c} for research: {n} audited shops compared",
+    "wtbH": "{c} for sale: where to buy for research at {n} audited shops",
     "repH": "{c} lab reports: measured vs label",
     "repP": "{reports} opened from {repShops}; {portal} verified on the lab portal. Report URLs and IDs are listed on",
     "chartTitle": "{c}: measured content as % of label",

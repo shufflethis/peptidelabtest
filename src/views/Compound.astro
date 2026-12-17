@@ -92,7 +92,7 @@ const related = [
       })}
     </section>
 
-    {hasPrices && <WhereToBuy compound={c.slug} title={t(lang, 'pc.wtbH', { c: short })} />}
+    {hasPrices && <WhereToBuy compound={c.slug} title={t(lang, 'pc.wtbH', { c: short, n: shopsCarrying(c.slug).length })} />}
 
     <section class="space-y-4">
       <h2 class="h2">{t(lang, 'cmp.coverageH')}</h2>
