@@ -30,7 +30,7 @@ export const SOCIAL = {
   telegramEs: '',
   telegramFr: '',
   telegramIt: '',
-  youtube: '',
+  youtube: 'https://www.youtube.com/@PeptideLabIndex',
   x: '',
 };
 const SOCIAL_ICONS = {
