@@ -406,6 +406,14 @@
       {
         "q": "Do you give usage or health information?",
         "a": "No. All listed products are sold as research-use-only laboratory reagents. We compare lab reports, listed prices and shop transparency only."
+      },
+      {
+        "q": "Where can I see third-party lab reports for research peptides?",
+        "a": "Here. We opened {reports} lab reports (COAs) from {withReports} of the {shops} audited shops, and {portal} of them were verified on the testing lab's own portal. The batch tracker lists the reports that state measured mg and purity, filterable by shop, compound or lab. Each shop review lists every report we opened for that shop."
+      },
+      {
+        "q": "How do I find and check a peptide lab report myself?",
+        "a": "Take the task number and verification key from the shop's COA and look the report up on the testing lab's own portal. If the lab's copy shows the same compound, batch and results as the shop's copy, the report is portal-verified. Our COA reading guide explains each field, and the COA checker shows whether we opened a report and confirmed it on the lab portal."
       }
     ]
   },
