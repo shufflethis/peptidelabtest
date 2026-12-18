@@ -97,7 +97,7 @@ const related = [
       </div>
     </section>
 
-    <WhereToBuy compound={compound} title={t(lang, 'pc.wtbH', { c })} />
+    <WhereToBuy compound={compound} title={t(lang, 'pc.wtbH', { c, n: shopsCarrying(compound).length })} />
 
     <section class="space-y-5">
       <div class="max-w-[70ch]">
