@@ -56,9 +56,10 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'licensed-peptides': {
     slug: 'licensed-peptides',
     baseUrl: 'https://licensedpeptides.com/',
-    // Approved 2026-11-19 (ID 77181). Rule: send page draft to vendor BEFORE activating the link.
+    // Approved 2026-11-19 (ID 77181); written page-draft OK received 2026-11-20 from service@licensedpeptides.com
+    // ("Yes, it looks like everything is good to go!"). Link live; add 5% coupon only after creating in dashboard & email confirmation.
     affiliateUrl: 'https://licensedpeptides.com/ref/77181/',
-    isApproved: false,
+    isApproved: true,
     hasProgram: true,
     network: 'In-House',
     signupUrl: 'https://licensedpeptides.com/affiliates/',
@@ -364,7 +365,8 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     slug: 'bluum-peptides',
     baseUrl: 'https://bluumpeptides.com/',
     // Verified 2026-12-10: custom Medusa partner portal (20% first / 10% reorders 12m, ACH $0 min,
-    // explicitly allows editorial review/comparison sites; bans coupon/deal sites). Not applied yet.
+    // explicitly allows editorial review/comparison sites; bans coupon/deal sites).
+    // Applied 2026-12-10 on partners.bluumpeptides.com; followed up 2026-12-15, awaiting approval.
     affiliateUrl: 'https://bluumpeptides.com/',
     isApproved: false,
     hasProgram: true,

@@ -72,7 +72,7 @@ const COUNTRY: Record<string, string> = {
   NO: 'Norway', GB: 'United Kingdom', US: 'United States', EE: 'Estonia', LT: 'Lithuania', LV: 'Latvia', HU: 'Hungary',
   BG: 'Bulgaria', AT: 'Austria', ES: 'Spain', FR: 'France', IT: 'Italy', SI: 'Slovenia', HR: 'Croatia', CH: 'Switzerland',
 };
-const DRAFTS = new Set(['licensed-peptides']);
+const DRAFTS = new Set<string>([]);
 const half = (n: number) => (n < 0 ? -1 : Math.round(n * 5) / 10);
 const fmt = (n: number) => (Math.round(n * 10) / 10).toString();
 
