@@ -30,17 +30,17 @@
   },
   "tv": {
     "title": [
-      "Trusted Peptide Vendors {year}: {shops} Lab-Audited",
-      "Most Trusted Peptide Vendors {year}"
+      "Third-Party Tested Peptide Vendors {year}: {shops} Audited",
+      "Third-Party Tested Research Peptides {year}"
     ],
     "description": [
-      "Most trusted peptide vendors {year}: {partners} shops with a store link ranked by lab-portal checks, company data and measured mg. See all {shops} audits.",
-      "Most trusted peptide vendors {year}: ranked by lab-portal checks, company data and measured mg. See all {shops} audits."
+      "Third-party tested research peptides {year}: {shops} peptide suppliers audited for HPLC purity, batch COAs, endotoxins and net peptide content. {portal} verified.",
+      "Third-party tested research peptides {year}: peptide suppliers audited for HPLC purity, batch COAs and verified lab reports."
     ],
-    "crumb": "Most trusted vendors",
-    "h1": "Most trusted peptide vendors {year}",
-    "eyebrow": "Trust ranking",
-    "intro": "{top} ranks first among the audited shops with a store link (score {topScore} of 5), followed by {second} ({secondScore}) and {third} ({thirdScore}). Through {date} we opened {reports} lab reports from {withReports} shops; {portal} of them could be confirmed on the lab's own portal.",
+    "crumb": "Third-party tested vendors",
+    "h1": "Third-Party Tested Peptide Vendors & Research Peptide Suppliers ({year})",
+    "eyebrow": "Independent lab verification",
+    "intro": "{top} ranks first among audited third-party tested peptide suppliers with a store link (score {topScore} of 5), followed by {second} ({secondScore}) and {third} ({thirdScore}). Through {date} we opened {reports} Certificate of Analysis (COA) lab reports from {withReports} peptide companies selling lyophilized research peptides; {portal} reports were verified directly on independent laboratory portals.",
     "statShops": "Shops audited",
     "statReports": "Reports opened",
     "statPortal": "Confirmed on lab portal",

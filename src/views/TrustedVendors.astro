@@ -1,13 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PageHero from '../components/PageHero.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Ranking from '../components/Ranking.astro';
 import BarList from '../components/BarList.astro';
 import FAQ from '../components/FAQ.astro';
 import RelatedLinks from '../components/RelatedLinks.astro';
 import Disclosure from '../components/Disclosure.astro';
 import Icon from '../components/Icon.astro';
-import { PARTNERS, VENDORS_BY_SCORE, TOTALS, REPORT_COVERAGE_END, YEAR, SUBSCORE_LABELS, faqSchema, itemListSchema, isPartner, partnersIn, shopShort } from '../lib/site';
+import { PARTNERS, VENDORS_BY_SCORE, TOTALS, REPORT_COVERAGE_END, YEAR, SUBSCORE_LABELS, faqSchema, itemListSchema, isPartner, partnersIn } from '../lib/site';
 import { t, tt, td, lp, fmtDate, type Lang } from '../i18n';
 import { fmt } from '../i18n/format';
 interface Props { lang: Lang }
@@ -32,19 +32,49 @@ const V = {
   top: p1.name, topScore: F.score(p1.overallScore), second: p2.name, secondScore: F.score(p2.overallScore), third: p3.name, thirdScore: F.score(p3.overallScore),
 };
 const weights = t(lang, 'tv.weights', w);
+const extraEnFaqs = lang === 'en' ? [
+  {
+    q: 'How do independent laboratories test lyophilized research peptides?',
+    a: 'Independent laboratories run analytical chemistry assays on each batch before a Certificate of Analysis (COA) is issued: reverse-phase HPLC measures peptide purity, LC-MS mass spectrometry confirms molecular identity after peptide synthesis, quantitative HPLC assays verify net peptide content per vial, and optional panels check sterility and bacterial endotoxins.',
+  },
+  {
+    q: 'What does "third-party tested" mean for research peptides for sale online?',
+    a: 'It means an independent testing laboratory with no ownership tie to the supplier analyzed a vial from the current production batch and issued a verifiable report key. A batch is tested credibly only when every peptide product page links to a COA that matches the batch code on the lab portal.',
+  },
+  {
+    q: 'Are research peptides legal to purchase for laboratory research use?',
+    a: 'Rules vary by jurisdiction and compound status. Suppliers in this index label their catalog strictly "for research use only" as laboratory research materials, not for human or veterinary use. Always check local chemical and import regulations before ordering research peptides online.',
+  },
+] : [];
 const faqs = [
   { q: t(lang, 'tv.fq1'), a: t(lang, 'tv.fa1', V) },
   { q: t(lang, 'tv.fq2'), a: t(lang, 'tv.fa2', { w: weights }) },
   { q: t(lang, 'tv.fq3'), a: t(lang, 'tv.fa3', V) },
   { q: t(lang, 'tv.fq4'), a: t(lang, 'tv.fa4', { eu: eu?.name, euScore: eu ? F.score(eu.overallScore) : '', us: us?.name, usScore: us ? F.score(us.overallScore) : '' }) },
   { q: t(lang, 'tv.fq5'), a: t(lang, 'tv.fa5') },
+  ...extraEnFaqs,
 ];
 const bars = withRep
   .map((v) => ({ v, share: (v.coaStats.portalVerified / v.coaStats.opened) * 100 }))
   .sort((a, b) => b.share - a.share || b.v.overallScore - a.v.overallScore)
   .map(({ v, share }) => ({ label: v.name, value: share, display: `${v.coaStats.portalVerified}/${v.coaStats.opened}`, accent: isPartner(v.slug), href: L(`/vendors/${v.slug}/`) }));
 const crumbs = [{ name: t(lang, 'common.home'), url: L('/') }, { name: t(lang, 'tv.crumb'), url: L('/trusted-peptide-vendors/') }];
-const jsonLd = [faqSchema(faqs), itemListSchema(t(lang, 'tv.rankH'), PARTNERS.map((p) => ({ name: p.name, url: L(`/vendors/${p.slug}/`) })))];
+const heroImageUrl = 'https://www.peptidelabtest.org/images/third-party-tested-peptide-vendors-hplc-lab-hero.webp';
+const heroImageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ImageObject',
+  contentUrl: heroImageUrl,
+  url: heroImageUrl,
+  width: 1600,
+  height: 900,
+  encodingFormat: 'image/webp',
+  caption: 'Clear borosilicate lyophilized research peptide vials and HPLC laboratory testing equipment for independent third-party COA verification',
+};
+const jsonLd = [
+  faqSchema(faqs),
+  itemListSchema(t(lang, 'tv.rankH'), PARTNERS.map((p) => ({ name: p.name, url: L(`/vendors/${p.slug}/`) }))),
+  heroImageSchema,
+];
 const related = [
   { href: L('/how-to-tell-if-a-peptide-vendor-is-legit/'), label: t(lang, 'tv.relLegit') },
   { href: L('/vendors/europe/'), label: t(lang, 'tv.relEU') },
@@ -53,21 +83,94 @@ const related = [
   { href: L('/methodology/'), label: t(lang, 'tv.relMethod') },
   { href: L('/is-it-legal-to-buy-peptides-online/'), label: t(lang, 'leg.h1') },
 ];
+const funnelSteps = [
+  { label: lang === 'en' ? 'Audited peptide suppliers' : t(lang, 'tv.statShops'), count: TOTALS.shops, pct: 100, color: '#0f766e' },
+  { label: lang === 'en' ? 'Publish batch COAs we could open' : t(lang, 'tv.statReports'), count: withRep.length, pct: Math.round((withRep.length / TOTALS.shops) * 100), color: '#0d9488' },
+  { label: lang === 'en' ? 'Portal-verified on independent labs' : t(lang, 'tv.statPortal'), count: withPortal.length, pct: Math.round((withPortal.length / TOTALS.shops) * 100), color: '#14b8a6' },
+  { label: lang === 'en' ? 'Every opened batch inside 90-110% fill' : t(lang, 'tv.statAll'), count: within.length, pct: Math.round((within.length / TOTALS.shops) * 100), color: '#2dd4bf' },
+];
 ---
 <BaseLayout lang={lang} title={tt(lang, 'tv.title', V)} description={td(lang, 'tv.description', V)} crumbs={crumbs} jsonLd={jsonLd}>
-  <PageHero lang={lang} crumbs={crumbs} title={t(lang, 'tv.h1', V)} eyebrow={t(lang, 'tv.eyebrow')} intro={t(lang, 'tv.intro', V)}>
-    <dl class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl">
-      <div class="stat"><dt>{t(lang, 'tv.statShops')}</dt><dd>{TOTALS.shops}</dd></div>
-      <div class="stat"><dt>{t(lang, 'tv.statReports')}</dt><dd>{TOTALS.reportsOpened}</dd></div>
-      <div class="stat"><dt>{t(lang, 'tv.statPortal')}</dt><dd>{TOTALS.portalVerified}</dd></div>
-      <div class="stat"><dt>{t(lang, 'tv.statAll')}</dt><dd>{allPortal.length}</dd></div>
-    </dl>
-  </PageHero>
+  <section class="relative overflow-hidden bg-slate-950 text-white border-b border-slate-800">
+    <img
+      src="/images/third-party-tested-peptide-vendors-hplc-lab-hero.webp"
+      alt="Clear borosilicate lyophilized research peptide vials and HPLC chromatography laboratory glassware for third-party COA purity verification"
+      width="1600"
+      height="900"
+      fetchpriority="high"
+      decoding="async"
+      class="absolute inset-0 h-full w-full object-cover object-right opacity-85 pointer-events-none select-none"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-950/85 to-slate-950/45" aria-hidden="true"></div>
+    <div class="wrap relative z-10 pt-8 pb-11 sm:pt-11 sm:pb-14">
+      <div class="[&_a]:text-slate-300 [&_a:hover]:text-teal-300 [&_span]:text-slate-300 [&_nav]:text-slate-300">
+        <Breadcrumbs items={crumbs} />
+      </div>
+      <div class="mt-5">
+        <span class="inline-flex items-center gap-1.5 rounded-full border border-teal-400/35 bg-teal-950/70 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-teal-200">
+          <Icon name="shield-check" class="w-3.5 h-3.5" />
+          {t(lang, 'tv.eyebrow')}
+        </span>
+      </div>
+      <h1 class="mt-4 max-w-3xl text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">{t(lang, 'tv.h1', V)}</h1>
+      <p class="mt-4 max-w-2xl text-base sm:text-lg leading-relaxed text-slate-200" data-answer>{t(lang, 'tv.intro', V)}</p>
+      <dl class="mt-7 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl">
+        <div class="rounded-xl border border-white/15 bg-slate-900/75 backdrop-blur-sm px-4 py-3">
+          <dt class="text-xs font-medium text-slate-300">{t(lang, 'tv.statShops')}</dt>
+          <dd class="mt-1 text-2xl font-extrabold tabular-nums text-white">{TOTALS.shops}</dd>
+        </div>
+        <div class="rounded-xl border border-white/15 bg-slate-900/75 backdrop-blur-sm px-4 py-3">
+          <dt class="text-xs font-medium text-slate-300">{t(lang, 'tv.statReports')}</dt>
+          <dd class="mt-1 text-2xl font-extrabold tabular-nums text-white">{TOTALS.reportsOpened}</dd>
+        </div>
+        <div class="rounded-xl border border-teal-400/30 bg-teal-950/65 backdrop-blur-sm px-4 py-3">
+          <dt class="text-xs font-medium text-teal-200">{t(lang, 'tv.statPortal')}</dt>
+          <dd class="mt-1 text-2xl font-extrabold tabular-nums text-teal-300">{TOTALS.portalVerified}</dd>
+        </div>
+        <div class="rounded-xl border border-white/15 bg-slate-900/75 backdrop-blur-sm px-4 py-3">
+          <dt class="text-xs font-medium text-slate-300">{t(lang, 'tv.statAll')}</dt>
+          <dd class="mt-1 text-2xl font-extrabold tabular-nums text-white">{allPortal.length}</dd>
+        </div>
+      </dl>
+      <p class="mt-5 inline-flex items-center gap-1.5 text-sm text-slate-300"><Icon name="calendar" class="w-4 h-4 text-teal-300" />{t(lang, 'common.lastChecked', { date })}</p>
+    </div>
+  </section>
+
   <div class="wrap mt-12 space-y-14">
     <div>
       <p class="mb-4 text-slate-700 max-w-[70ch]">{t(lang, 'tv.rankP')}</p>
       <Ranking partners={PARTNERS} others={[]} partnerTitle={t(lang, 'tv.rankH')} />
     </div>
+
+    <section class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7 shadow-sm">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 class="h2">{lang === 'en' ? 'Independent Peptide Testing Funnel: Audited vs. Lab-Verified Suppliers' : t(lang, 'tv.critH')}</h2>
+        <span class="text-xs font-mono text-slate-500">n = {TOTALS.shops} ({date})</span>
+      </div>
+      <p class="mt-2 text-sm text-slate-700 max-w-[75ch]">
+        {lang === 'en'
+          ? `Of ${TOTALS.shops} audited peptide companies offering research peptides for sale, only ${withPortal.length} had at least one Certificate of Analysis (COA) verified on an independent lab portal, and ${within.length} stayed within 90% to 110% measured vial fill across every opened batch.`
+          : t(lang, 'tv.critP')}
+      </p>
+      <div class="mt-5 overflow-x-auto">
+        <svg viewBox="0 0 760 228" class="w-full h-auto min-w-[540px]" role="img" aria-labelledby="plt-funnel-title plt-funnel-desc">
+          <title id="plt-funnel-title">Third-party tested peptide vendor verification funnel</title>
+          <desc id="plt-funnel-desc">Horizontal bar chart showing how many of {TOTALS.shops} audited peptide suppliers publish open batch COAs ({withRep.length}), verify them on independent lab portals ({withPortal.length}), and keep every opened batch within 90 to 110 percent of label mg ({within.length}).</desc>
+          {funnelSteps.map((step, i) => {
+            const y = 16 + i * 52;
+            const barW = Math.max(18, Math.round((step.pct / 100) * 410));
+            return (
+              <g transform={`translate(0, ${y})`}>
+                <text x="0" y="20" fill="#0f172a" font-size="13" font-weight="600" font-family="system-ui, sans-serif">{step.label}</text>
+                <rect x="265" y="4" width="410" height="24" rx="6" fill="#f1f5f9" />
+                <rect x="265" y="4" width={barW} height="24" rx="6" fill={step.color} class="tv-bar-grow" style={`animation-delay:${i * 90}ms`} />
+                <text x="688" y="21" fill="#0f172a" font-size="13" font-weight="700" font-family="ui-monospace, monospace">{step.count}/{TOTALS.shops} ({step.pct}%)</text>
+              </g>
+            );
+          })}
+        </svg>
+      </div>
+    </section>
 
     <section class="space-y-5">
       <div class="max-w-[70ch]">
@@ -81,6 +184,38 @@ const related = [
       </div>
       <p class="text-slate-700 max-w-[75ch]">{weights} <a href={L('/methodology/')} class="text-link">{t(lang, 'tv.method')}</a></p>
     </section>
+
+    {lang === 'en' && (
+      <section class="grid gap-6 lg:grid-cols-2">
+        <div class="card p-6 space-y-3">
+          <h2 class="h2">What "Third-Party Tested" Means for Research Peptides &amp; Peptide Testing</h2>
+          <p class="text-slate-700 leading-relaxed">
+            When laboratories compare the best peptide companies and third-party tested peptide suppliers, a badge on a storefront is never proof. Credible peptide testing requires that a sample vial from every batch is tested by an independent analytical chemistry facility, not by the peptide synthesis manufacturer or vendor in-house.
+          </p>
+          <ul class="space-y-2.5 text-sm text-slate-700 list-disc pl-5">
+            <li><strong class="text-slate-900">HPLC purity &amp; net peptide content:</strong> Reverse-phase HPLC verifies peptide purity percentage and quantifies real milligram fill weight per lyophilized vial against the label claim.</li>
+            <li><strong class="text-slate-900">Mass spectrometry identity:</strong> LC-MS mass spectrometry confirms the exact molecular mass produced during peptide synthesis so mislabeled research materials are caught before distribution.</li>
+            <li><strong class="text-slate-900">Endotoxins &amp; sterility panels:</strong> Comprehensive COAs from independent laboratories add bacterial endotoxins and sterility checks alongside standard HPLC purity screens.</li>
+            <li><strong class="text-slate-900">Research use boundary:</strong> Every supplier in this audit lists lyophilized peptides strictly "for research use" as laboratory research use reagents, never for human or veterinary use.</li>
+          </ul>
+        </div>
+        <div class="card p-6 space-y-3">
+          <h2 class="h2">How to Verify Batch COAs Before Ordering Research Peptides Online</h2>
+          <p class="text-slate-700 leading-relaxed">
+            Whether evaluating US or EU suppliers offering research peptides for sale, use a four-step Certificate of Analysis verification workflow before trusting any product page claim when comparing where to buy research peptides for laboratory workflows:
+          </p>
+          <ol class="space-y-2.5 text-sm text-slate-700 list-decimal pl-5">
+            <li><strong class="text-slate-900">Open the COA on the product page:</strong> Confirm that every peptide SKU displays a current batch number and test date rather than a single generic chromatogram from a prior year.</li>
+            <li><strong class="text-slate-900">Verify the key on the lab portal:</strong> Enter the verification key directly on the independent laboratory site (such as Janoshik Analytical, Vanguard Laboratory, Finnrick, MZ Biolabs or Chromate) or test it in our <a href={L('/coa-checker/')} class="text-link">COA Checker</a>.</li>
+            <li><strong class="text-slate-900">Compare HPLC purity and vial fill:</strong> Check both purity percentage and measured milligrams per vial; overfills or underfills outside 90% to 110% indicate weak batch consistency.</li>
+            <li><strong class="text-slate-900">Confirm the legal entity behind the shop:</strong> Reputable peptide suppliers publish a verifiable corporate name and address and keep full batch archive history accessible to the research community.</li>
+          </ol>
+          <p class="pt-1 text-sm text-slate-700">
+            Need SKU-level pricing? Compare verified cost per mg in our <a href={L('/price-index/')} class="text-link">Peptide Price Index</a> or cross-check supplier code names in our <a href={L('/code-names/')} class="text-link">Code-Name Directory</a>.
+          </p>
+        </div>
+      </section>
+    )}
 
     <section class="space-y-4" id="all-shops">
       <div class="max-w-[70ch]">
@@ -119,3 +254,18 @@ const related = [
     <Disclosure compact />
   </div>
 </BaseLayout>
+
+<style>
+  .tv-bar-grow {
+    transform-box: fill-box;
+    transform-origin: left center;
+    animation: tvBarReveal 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  @keyframes tvBarReveal {
+    from { transform: scaleX(0); opacity: 0.4; }
+    to { transform: scaleX(1); opacity: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tv-bar-grow { animation: none; }
+  }
+</style>
