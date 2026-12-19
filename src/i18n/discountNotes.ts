@@ -27,6 +27,12 @@ const NOTES: Record<string, Partial<Record<Lang, string>>> = {
     fr: '15 % de remise sur les produits (hors livraison)',
     it: '15% di sconto sui prodotti (spedizione esclusa)',
   },
+  '20% OFF any order (or BOGO on 2+ vials)': {
+    de: '20 % Rabatt auf jede Bestellung (oder BOGO ab 2 Vials)',
+    es: '20 % de descuento en cualquier pedido (o BOGO en 2+ viales)',
+    fr: '20 % de remise sur toute commande (ou BOGO dès 2 flacons)',
+    it: '20% di sconto su qualsiasi ordine (o BOGO su 2+ flaconcini)',
+  },
 };
 
 export function discountNote(lang: Lang, note: string | undefined): string | undefined {

@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE_URL = 'https://www.peptidelabtest.org';
-const DRAFTS = new Set(['licensed-peptides']);
+const DRAFTS = new Set();
 
 const audit = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/audit.json'), 'utf8'));
 const affSrc = fs.readFileSync(path.join(ROOT, 'src/data/affiliates.ts'), 'utf8');

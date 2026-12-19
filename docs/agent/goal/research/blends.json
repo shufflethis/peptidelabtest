@@ -1307,6 +1307,38 @@
    "url": "https://glacieraminos.shop/product/cjc-1295-no-dac-ipa-blend/",
    "readAt": "2026-11-21",
    "note": "per-compound amounts not stated"
+  },
+  {
+   "shop": "helion-research",
+   "blend": "wolverine",
+   "shopProductName": "Wolverine (BPC-157, TB-500) 10mg",
+   "totalMg": 10,
+   "composition": {
+    "bpc-157": 5,
+    "tb-500": 5
+   },
+   "price": 49.99,
+   "salePrice": null,
+   "currency": "USD",
+   "inStock": true,
+   "url": "https://helionresearchusa.com/product.html?sku=bb10",
+   "readAt": "2026-12-19"
+  },
+  {
+   "shop": "helion-research",
+   "blend": "cjc-ipamorelin",
+   "shopProductName": "CJC-1295 + Ipamorelin 10mg",
+   "totalMg": 10,
+   "composition": {
+    "cjc-1295": 5,
+    "ipamorelin": 5
+   },
+   "price": 44.99,
+   "salePrice": null,
+   "currency": "USD",
+   "inStock": true,
+   "url": "https://helionresearchusa.com/product.html?sku=cp10",
+   "readAt": "2026-12-19"
   }
  ],
  "reports": [
@@ -1447,6 +1479,50 @@
    "verifiable": false,
    "readAt": "2026-11-21",
    "note": "shop states >99% purity by HPLC"
+  },
+  {
+   "shop": "helion-research",
+   "blend": "cjc-ipamorelin",
+   "lab": "ILS Laboratories",
+   "lot": "335XA",
+   "reportId": "COA-2026-955706",
+   "testDate": "2026-07-02",
+   "purityPercent": 99.85,
+   "labelMg": 10,
+   "measured": 10.51,
+   "url": "https://portal.ils-lab.com/verify/obS70tv3DBNsy9wN",
+   "verifiable": true,
+   "readAt": "2026-12-19"
+  },
+  {
+   "shop": "helion-research",
+   "blend": "wolverine",
+   "lab": "ILS Laboratories",
+   "lot": "BB03",
+   "reportId": "COA-2026-955704",
+   "testDate": "2026-06-10",
+   "purityPercent": 99.89,
+   "labelMg": 20,
+   "measured": 21.14,
+   "url": "https://portal.ils-lab.com/verify/ANzR1yLUEjbfwhX6",
+   "verifiable": true,
+   "readAt": "2026-12-19",
+   "note": "listed on the 5mg/5mg (10mg) product page, while ILS COA-2026-955704 (lot BB03) is for 10/10mg (21.14 mg measured)"
+  },
+  {
+   "shop": "helion-research",
+   "blend": "glow",
+   "lab": "ILS Laboratories",
+   "lot": "GL03",
+   "reportId": "COA-2026-955711",
+   "testDate": "2026-06-10",
+   "purityPercent": 99.88,
+   "labelMg": 70,
+   "measured": 74.02,
+   "url": "https://portal.ils-lab.com/verify/oJmiwqczzOBbYKnD",
+   "verifiable": true,
+   "readAt": "2026-12-19",
+   "note": "published on coa.html; GLOW 70mg not currently listed in live 11-item products.json catalog"
   }
  ]
 }

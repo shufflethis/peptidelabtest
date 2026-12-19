@@ -390,6 +390,23 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     discountNote: '15% OFF products (shipping excluded)',
     codeOnlyOnVendorPage: false,
   },
+  'helion-research': {
+    slug: 'helion-research',
+    baseUrl: 'https://helionresearchusa.com/',
+    // Approved 2026-12-19 by email (support@helionresearchusa.com): link https://helionresearchusa.com/?ref=labindex
+    // (30-day cookie), code LABINDEX (20% off any order, no minimum; on 2+ vials automatic BOGO applies instead when
+    // it saves more, still attributed), 20% lifetime commission (25% >$5k/mo, 30% >$15k/mo). Written OK granted to
+    // list LABINDEX on both the Helion Research review page and /discount-codes/.
+    affiliateUrl: 'https://helionresearchusa.com/?ref=labindex',
+    isApproved: true,
+    hasProgram: true,
+    network: 'In-House',
+    signupUrl: 'https://helionresearchusa.com/partners.html',
+    promoCode: 'LABINDEX',
+    discountPercent: 20,
+    discountNote: '20% OFF any order (or BOGO on 2+ vials)',
+    codeOnlyOnVendorPage: false,
+  },
 };
 
 export function resolveVendorLink(slug: string): {
