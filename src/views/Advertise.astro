@@ -21,49 +21,42 @@ const crumbs = [
 
 const ui = isDe
   ? {
-      eyebrow: 'B2B-Sichtbarkeit & Partnerschaften',
-      tiersH: 'Exklusive Featured-Partner-Plaetze',
+      eyebrow: 'B2B-Sichtbarkeit & Monatliche Partnerschaften',
+      tiersH: 'Monatliche Partner-Abos (jederzeit zum Monatsende kuendbar)',
       tiersP:
-        'Ein klar gekennzeichneter Platz pro Markt (EU oder USA) und Produktkategorie. Leser vergleichen bei uns reale Laborberichte und Preis pro mg vor dem Kauf.',
-      monthlyTag: 'Monatlich · Gruenderpreis',
+        'Das regulaere Basis-Listing in unserer Audit-Warteschlange (2 bis 4 Wochen) ist immer kostenlos. Fuer laufendes Batch-Monitoring, exklusive Kategorie-Platzierungen und Lab-Spotlights bieten wir drei transparente Monats-Abos:',
+      monitorTag: 'Monatlich · Batch Monitoring',
+      monitorPrice: '$149 / Monat',
+      monitorNote: '48-Stunden-Prioritaets-Onboarding, laufende monatliche Pruefung neuer Chargen-COAs (Janoshik, Accumark, Freedom Diagnostics, Optiq, Vanguard) & Preis-pro-mg-Updates sowie einbettbares Verified-SVG-Badge. Jederzeit zum Monatsende kuendbar.',
+      monitorCta: 'Monitoring-Abo anfragen',
+      monthlyTag: 'Beliebt · Gruenderpreis (12 Mo. fix)',
       monthlyPrice: '$299 / Monat',
-      monthlyNote: 'Standardpreis $350/Monat. 12 Monate Preisbindung per Rechnung (Bankueberweisung, Wise oder USDC). Jederzeit zum Monatsende kuendbar.',
-      monthlyCta: 'Monatliche Rechnung anfragen',
-      annualTag: 'Best Value · 12 Monate',
-      annualPrice: '$2.990 / Jahr',
-      annualNote: 'Einmalzahlung per Rechnung (Bankueberweisung, Wise oder USDC), zwei Monate gratis ($598 Ersparnis). Keine automatische Verlaengerung.',
-      annualCta: 'Jahresplatz reservieren',
-      fastH: 'Einmalige Fast-Track- & Spotlight-Optionen',
-      fastP:
-        'Das Standard-Listing in unserer regulaeren Audit-Warteschlange (2 bis 4 Wochen) ist immer kostenlos. Fuer schnellere Bearbeitung oder ein redaktionell getrenntes Lab-Portrait bieten wir zwei einmalige Optionen:',
-      expressTag: 'Fast-Track · 48 Stunden',
-      expressPrice: '$149 einmalig',
-      expressNote: 'Ueberspringt die 2-4-woechige Warteschlange: vollstaendige Laborportal-Pruefung Ihrer COAs (Janoshik, Accumark, Freedom Diagnostics, Optiq, Vanguard), Live-Profil und einbettbares Verified-SVG-Badge innerhalb von 48 Stunden. Der 0-5-Score bleibt 100% unabhaengig.',
-      expressCta: 'Express-48h-Audit anfragen',
-      spotlightTag: 'Sponsored Lab Spotlight',
-      spotlightPrice: '$399 einmalig',
-      spotlightNote: 'Klar als „Sponsored Lab Spotlight“ gekennzeichneter Fachbeitrag ueber Ihr Pruefprotokoll, Chargen-Lookup und Katalog-Spezifikationen (RUO-konform, rel="sponsored"). Veraendert niemals den objektiven Audit-Score.',
-      spotlightCta: 'Lab Spotlight anfragen',
-      paymentNote: 'Abrechnung per B2B-Rechnung (Final Master LLC) via SEPA/ACH/Wise-Ueberweisung oder USDC.',
-      includesH: 'Was ein Featured-Partner-Platz enthaelt',
+      monthlyNote: 'Enthaelt das volle Batch Monitoring plus einen exklusiven „Featured Partner, Sponsored“-Slot ueber den Preis-pro-mg-Tabellen (genau 1 Partner pro Kategorie & Markt), Startseiten-Box und monatliches Traffic-/Klick-Reporting. Standardpreis $350/Mo., jederzeit zum Monatsende kuendbar.',
+      monthlyCta: 'Featured-Partner-Abo anfragen',
+      retainerTag: 'Full Visibility · Monats-Retainer',
+      retainerPrice: '$499 / Monat',
+      retainerNote: 'Alles aus dem Featured-Partner-Abo plus ein dauerhaft gepflegtes, klar als „Sponsored Lab Spotlight“ gekennzeichnetes Pruefprotokoll-Portrait ueber alle Sprachversionen (EN/DE/ES/IT/FR, rel="sponsored"). Jederzeit zum Monatsende kuendbar.',
+      retainerCta: 'Spotlight-Retainer anfragen',
+      paymentNote: 'Alle Pakete sind laufende Monats-Abos ohne Einmalgebuehr. Monatliche B2B-Rechnung ueber Final Master LLC (SEPA/ACH/Wise-Ueberweisung oder USDC), jederzeit zum Monatsende kuendbar.',
+      includesH: 'Was ein Featured-Partner-Abo enthaelt',
       includes: [
         'Exklusiver Slot: genau ein Featured Partner pro Kategorie und Markt (EU oder USA), ohne direkte Wettbewerber in derselben Box.',
         'Top-Platzierung in der Kategorie: als „Featured Partner, Sponsored“ gekennzeichnete Box ueber den Preisvergleichs-Tabellen.',
-        'Featured-Kennzeichnung auf der Review-Seite Ihres Shops sowie Einbindung im Bereich Featured Partners auf der Startseite.',
+        'Laufendes COA- & Preis-Monitoring neuer Chargen inkl. Featured-Kennzeichnung auf der Review-Seite und Startseite.',
         'Monatliches Reporting zu Seitenaufrufen und ausgehenden Klicks der Seiten, auf denen Ihre Platzierung erscheint.',
       ],
       wallH: 'Was Geld nicht kauft (Redaktionelle Mauer)',
       wallP:
-        'Sponsoring, Express-Audits oder Affiliate-Provisionen veraendern niemals Audit-Scores (0-5), Laborportal-Verifizierungen, gemessene Fuellmengen, dokumentierte Schwaechen oder die Vergabe des Top-Pick-Status nach Score.',
+        'Monatliche Partner-Abos, Monitoring-Pakete oder Affiliate-Provisionen veraendern niemals Audit-Scores (0-5), Laborportal-Verifizierungen, gemessene Fuellmengen, dokumentierte Schwaechen oder die Vergabe des Top-Pick-Status nach Score.',
       faqTitle: 'Haeufige Fragen fuer Shops und Hersteller',
       faqs: [
         {
-          q: 'Veraendert ein Express-Audit oder Featured-Partner-Platz unseren Audit-Score?',
-          a: 'Nein. Der Audit-Score (0 bis 5) folgt einer oeffentlichen Formel (30% Laborpruefung, 20% Fuellgenauigkeit, 20% Testumfang, 15% Betreiber-Transparenz, 10% Versandangaben, 5% Preis pro mg). Der $149 Express-Audit beschleunigt ausschliesslich die Pruefzeit auf 48 Stunden; bezahlte Sichtbarkeit wird immer als Sponsored markiert.',
+          q: 'Veraendert ein monatliches Partner- oder Monitoring-Abo unseren Audit-Score?',
+          a: 'Nein. Der Audit-Score (0 bis 5) folgt einer oeffentlichen Formel (30% Laborpruefung, 20% Fuellgenauigkeit, 20% Testumfang, 15% Betreiber-Transparenz, 10% Versandangaben, 5% Preis pro mg). Bezahlte Sichtbarkeit wird immer als Sponsored markiert.',
         },
         {
-          q: 'Welche Zahlungsmethoden akzeptiert PeptideLabIndex?',
-          a: 'Alle B2B-Buchungen werden ordentlich ueber Final Master LLC fakturiert und koennen per Bankueberweisung (SEPA/ACH/Wise) oder USDC beglichen werden.',
+          q: 'Welche Laufzeit und Zahlungsmethoden gelten fuer die Monats-Abos?',
+          a: 'Alle Abos laufen monatlich und sind jederzeit zum Monatsende kuendbar. Die monatliche B2B-Rechnung kommt von Final Master LLC und kann per Bankueberweisung (SEPA/ACH/Wise) oder USDC bezahlt werden.',
         },
         {
           q: 'Welche Compliance-Regeln gelten fuer teilnehmende Shops?',
@@ -80,49 +73,42 @@ const ui = isDe
       ],
     }
   : {
-      eyebrow: 'B2B Visibility & Shop Partnerships',
-      tiersH: 'Exclusive Featured Partner placements',
+      eyebrow: 'B2B Visibility & Monthly Partnerships',
+      tiersH: 'Monthly partner plans (cancel anytime at month end)',
       tiersP:
-        'One clearly labeled slot per market (EU or US) and compound category. Readers compare portal-verified COAs and price per mg before clicking out.',
-      monthlyTag: 'Monthly · Founding Rate',
+        'Standard inclusion in our regular audit queue (2 to 4 weeks) is always free. For continuous batch monitoring, exclusive category visibility, and ongoing spotlight coverage, choose one of three transparent monthly plans:',
+      monitorTag: 'Monthly · Batch Monitoring',
+      monitorPrice: '$149 / month',
+      monitorNote: '48-hour priority initial COA onboarding, ongoing monthly re-checks for new lots (Janoshik, Accumark, Freedom Diagnostics, Optiq, Vanguard) and price-per-mg updates, plus an embeddable live Verified SVG badge. Cancel anytime at month end.',
+      monitorCta: 'Start monitoring plan',
+      monthlyTag: 'Most Popular · Founding Rate (12m lock)',
       monthlyPrice: '$299 / month',
-      monthlyNote: 'Standard rate $350/month. Locked for 12 months, invoiced at the start of each month via bank transfer, Wise, or USDC. Cancel at any month end.',
-      monthlyCta: 'Request monthly invoice',
-      annualTag: 'Best Value · 12 Months',
-      annualPrice: '$2,990 / year',
-      annualNote: 'One-time invoice payment (bank transfer, Wise, or USDC) with two months free ($598 saved vs. monthly). Zero auto-renewal.',
-      annualCta: 'Reserve annual slot',
-      fastH: 'One-time Fast-Track Audit & Spotlight options',
-      fastP:
-        'Listing in our regular audit queue (2 to 4 weeks) is always free. For faster turnaround or a clearly labeled testing spotlight, choose a one-time option:',
-      expressTag: 'Fast-Track · 48 Hours',
-      expressPrice: '$149 one-time',
-      expressNote: 'Skip the 2-4 week standard queue: full lab-portal COA verification (Janoshik, Accumark, Freedom Diagnostics, Optiq, Vanguard), live vendor profile, and embeddable Verified SVG score badge within 48 hours. Editorial score stays 100% independent.',
-      expressCta: 'Request Express 48h Audit',
-      spotlightTag: 'Sponsored Lab Spotlight',
-      spotlightPrice: '$399 one-time',
-      spotlightNote: 'Dedicated, clearly labeled "Sponsored Lab Spotlight" article profiling your batch testing workflow, lab verification steps, and RUO catalog specs (rel="sponsored"). Never changes your objective 0-5 audit score.',
-      spotlightCta: 'Request Lab Spotlight',
-      paymentNote: 'Invoiced via Final Master LLC. Payable by ACH/SEPA/Wise bank transfer or USDC.',
-      includesH: 'What every Featured Partner placement includes',
+      monthlyNote: 'Includes full Batch Monitoring plus one exclusive "Featured Partner, Sponsored" box above category price-per-mg tables (one sponsor per category and market), homepage Featured Partners block, and monthly traffic/click reports. Standard $350/mo, cancel any month end.',
+      monthlyCta: 'Book Featured Partner',
+      retainerTag: 'Full Visibility · Monthly Retainer',
+      retainerPrice: '$499 / month',
+      retainerNote: 'Everything in Featured Partner plus a continuously updated, clearly labeled "Sponsored Lab Spotlight" profile covering your testing workflow and new batch releases across all language editions (EN/DE/ES/IT/FR, rel="sponsored"). Cancel any month end.',
+      retainerCta: 'Book Spotlight Retainer',
+      paymentNote: 'Monthly recurring subscriptions only (no setup fee). Monthly B2B invoice via Final Master LLC, payable by ACH/SEPA/Wise bank transfer or USDC. Cancel anytime at month end.',
+      includesH: 'What every Featured Partner subscription includes',
       includes: [
         'Exclusive slot: one Featured Partner per category and market (EU or US), with no competitor sharing that placement.',
         'Category header box: a clearly labeled "Featured Partner, Sponsored" unit above category price-per-mg comparison tables.',
-        'Featured Partner badge on your shop review page and placement in the Featured Partners block on the homepage.',
+        'Ongoing monthly batch COA & price-per-mg refreshes plus Featured Partner badge on your review page and homepage.',
         'Monthly traffic summary covering page views and outbound clicks on the audited pages carrying your placement.',
       ],
       wallH: 'Editorial wall: what money does not buy',
       wallP:
-        'Sponsorships, express audits, and affiliate commissions never modify audit scores (0-5), lab-portal verification counts, measured mg fill accuracy, documented weaknesses, or score-ranked Top Pick order.',
+        'Monthly sponsorships, batch monitoring plans, and affiliate commissions never modify audit scores (0-5), lab-portal verification counts, measured mg fill accuracy, documented weaknesses, or score-ranked Top Pick order.',
       faqTitle: 'Frequently asked questions for shops',
       faqs: [
         {
-          q: 'Does an Express Audit or Featured Partner slot change our audit score?',
-          a: 'No. Every shop is scored with the exact same formula (30% lab verification, 20% fill accuracy, 20% panel depth, 15% entity transparency, 10% dispatch info, 5% value per mg). The $149 Express Audit accelerates turnaround to 48 hours only; paid visibility is always labeled as Sponsored.',
+          q: 'Does a monthly Monitoring or Featured Partner plan change our audit score?',
+          a: 'No. Every shop is scored with the exact same formula (30% lab verification, 20% fill accuracy, 20% panel depth, 15% entity transparency, 10% dispatch info, 5% value per mg). Paid visibility is always labeled as Sponsored.',
         },
         {
-          q: 'What payment methods are accepted?',
-          a: 'All B2B orders are invoiced by Final Master LLC and payable via bank transfer (ACH, SEPA, or Wise) or USDC.',
+          q: 'What billing terms and payment methods are accepted?',
+          a: 'All plans are flexible month-to-month subscriptions with zero setup fee, cancelable at any month end. Monthly B2B invoices are issued by Final Master LLC and payable via bank transfer (ACH, SEPA, or Wise) or USDC.',
         },
         {
           q: 'What compliance rules apply to listed shops?',
@@ -139,10 +125,9 @@ const ui = isDe
       ],
     };
 
-const mailMonthly = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Featured Partner Inquiry ($299/mo) - PeptideLabIndex')}`;
-const mailAnnual = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Featured Partner Inquiry ($2,990/yr) - PeptideLabIndex')}`;
-const mailExpress = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Express 48h Audit & Verified Badge ($149) - PeptideLabIndex')}`;
-const mailSpotlight = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Sponsored Lab Spotlight ($399) - PeptideLabIndex')}`;
+const mailMonitor = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Verified Batch Monitoring Subscription ($149/mo) - PeptideLabIndex')}`;
+const mailMonthly = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Featured Partner Subscription ($299/mo) - PeptideLabIndex')}`;
+const mailRetainer = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Featured Partner + Spotlight Retainer ($499/mo) - PeptideLabIndex')}`;
 ---
 <BaseLayout lang={lang} title={tt(lang, 'adv.title', V)} description={td(lang, 'adv.description', V)} crumbs={crumbs} jsonLd={faqSchema(ui.faqs)}>
   <PageHero crumbs={crumbs} eyebrow={ui.eyebrow} title={t(lang, 'adv.h1')} intro={t(lang, 'adv.intro', V)} />
@@ -152,58 +137,39 @@ const mailSpotlight = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComp
         <h2 class="h2">{ui.tiersH}</h2>
         <p class="mt-2 text-slate-700">{ui.tiersP}</p>
       </div>
-      <div class="grid gap-6 md:grid-cols-2 max-w-4xl">
+      <div class="grid gap-6 md:grid-cols-3 max-w-6xl">
         <div class="card p-6 flex flex-col justify-between gap-5">
           <div>
             <span class="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">
-              <Icon name="calendar" class="w-3.5 h-3.5" />{ui.monthlyTag}
+              <Icon name="clock" class="w-3.5 h-3.5" />{ui.monitorTag}
             </span>
-            <p class="mt-4 text-3xl font-extrabold text-slate-900 tabular-nums">{ui.monthlyPrice}</p>
-            <p class="mt-2 text-slate-700 text-sm leading-relaxed">{ui.monthlyNote}</p>
+            <p class="mt-4 text-3xl font-extrabold text-slate-900 tabular-nums">{ui.monitorPrice}</p>
+            <p class="mt-2 text-slate-700 text-sm leading-relaxed">{ui.monitorNote}</p>
           </div>
-          <a href={mailMonthly} class="btn-ghost w-full">{ui.monthlyCta} <Icon name="arrow-right" class="w-4 h-4" /></a>
+          <a href={mailMonitor} class="btn-ghost w-full">{ui.monitorCta} <Icon name="arrow-right" class="w-4 h-4" /></a>
         </div>
         <div class="card p-6 border-teal-300 ring-1 ring-teal-200 flex flex-col justify-between gap-5">
           <div>
             <span class="inline-flex items-center gap-1.5 rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800 border border-teal-200">
-              <Icon name="award" class="w-3.5 h-3.5" />{ui.annualTag}
+              <Icon name="award" class="w-3.5 h-3.5" />{ui.monthlyTag}
             </span>
-            <p class="mt-4 text-3xl font-extrabold text-slate-900 tabular-nums">{ui.annualPrice}</p>
-            <p class="mt-2 text-slate-700 text-sm leading-relaxed">{ui.annualNote}</p>
+            <p class="mt-4 text-3xl font-extrabold text-slate-900 tabular-nums">{ui.monthlyPrice}</p>
+            <p class="mt-2 text-slate-700 text-sm leading-relaxed">{ui.monthlyNote}</p>
           </div>
-          <a href={mailAnnual} class="btn-primary w-full">{ui.annualCta} <Icon name="arrow-right" class="w-4 h-4" /></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="space-y-6">
-      <div class="max-w-[70ch]">
-        <h2 class="h2">{ui.fastH}</h2>
-        <p class="mt-2 text-slate-700">{ui.fastP}</p>
-      </div>
-      <div class="grid gap-6 md:grid-cols-2 max-w-4xl">
-        <div class="card p-6 flex flex-col justify-between gap-5">
-          <div>
-            <span class="inline-flex items-center gap-1.5 rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800 border border-teal-200">
-              <Icon name="clock" class="w-3.5 h-3.5" />{ui.expressTag}
-            </span>
-            <p class="mt-4 text-3xl font-extrabold text-slate-900 tabular-nums">{ui.expressPrice}</p>
-            <p class="mt-2 text-slate-700 text-sm leading-relaxed">{ui.expressNote}</p>
-          </div>
-          <a href={mailExpress} class="btn-primary w-full">{ui.expressCta} <Icon name="arrow-right" class="w-4 h-4" /></a>
+          <a href={mailMonthly} class="btn-primary w-full">{ui.monthlyCta} <Icon name="arrow-right" class="w-4 h-4" /></a>
         </div>
         <div class="card p-6 flex flex-col justify-between gap-5">
           <div>
             <span class="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">
-              <Icon name="file-text" class="w-3.5 h-3.5" />{ui.spotlightTag}
+              <Icon name="file-text" class="w-3.5 h-3.5" />{ui.retainerTag}
             </span>
-            <p class="mt-4 text-3xl font-extrabold text-slate-900 tabular-nums">{ui.spotlightPrice}</p>
-            <p class="mt-2 text-slate-700 text-sm leading-relaxed">{ui.spotlightNote}</p>
+            <p class="mt-4 text-3xl font-extrabold text-slate-900 tabular-nums">{ui.retainerPrice}</p>
+            <p class="mt-2 text-slate-700 text-sm leading-relaxed">{ui.retainerNote}</p>
           </div>
-          <a href={mailSpotlight} class="btn-ghost w-full">{ui.spotlightCta} <Icon name="arrow-right" class="w-4 h-4" /></a>
+          <a href={mailRetainer} class="btn-ghost w-full">{ui.retainerCta} <Icon name="arrow-right" class="w-4 h-4" /></a>
         </div>
       </div>
-      <p class="text-xs text-slate-600 max-w-4xl">{ui.paymentNote}</p>
+      <p class="text-xs text-slate-600 max-w-6xl">{ui.paymentNote}</p>
     </section>
 
     <section class="card p-6 max-w-4xl bg-slate-50/70 space-y-3">
