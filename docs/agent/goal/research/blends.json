@@ -1339,6 +1339,22 @@
    "inStock": true,
    "url": "https://helionresearchusa.com/product.html?sku=cp10",
    "readAt": "2026-12-19"
+  },
+  {
+   "shop": "white-label-labs",
+   "blend": "cjc-ipamorelin",
+   "shopProductName": "CJC-1295 (No DAC) 5mg + Ipamorelin 5mg",
+   "totalMg": 10,
+   "composition": {
+    "cjc-1295": 5,
+    "ipamorelin": 5
+   },
+   "price": 105,
+   "salePrice": null,
+   "currency": "USD",
+   "inStock": null,
+   "url": "https://getwll.com/products/cjc-1295-5mg-ipamorelin-5mg/",
+   "readAt": "2026-12-23"
   }
  ],
  "reports": [
@@ -1523,6 +1539,21 @@
    "verifiable": true,
    "readAt": "2026-12-19",
    "note": "published on coa.html; GLOW 70mg not currently listed in live 11-item products.json catalog"
+  },
+  {
+   "shop": "white-label-labs",
+   "blend": "cjc-ipamorelin",
+   "lab": "Freedom Diagnostics Testing",
+   "lot": "WLL-CJCI10-01",
+   "reportId": "2609010318 (Search Code Whit2609010318)",
+   "testDate": "2026-09-03",
+   "purityPercent": 99.71,
+   "labelMg": 10,
+   "measured": 10.83,
+   "url": "https://coas.freedomdiagnosticstesting.com/Whit2609010318.pdf",
+   "verifiable": true,
+   "readAt": "2026-12-23",
+   "note": "Freedom Diagnostics reports 5.12 mg Ipamorelin and 5.71 mg CJC-1295 (10.83 mg combined)"
   }
  ]
 }

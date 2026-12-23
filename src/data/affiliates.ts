@@ -407,6 +407,15 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     discountNote: '20% OFF any order (or BOGO on 2+ vials)',
     codeOnlyOnVendorPage: false,
   },
+  'white-label-labs': {
+    slug: 'white-label-labs',
+    baseUrl: 'https://getwll.com/',
+    // Audited 2026-12-23 following inbound submission from research@getwll.com; no affiliate program confirmed yet.
+    affiliateUrl: 'https://getwll.com/',
+    isApproved: false,
+    hasProgram: false,
+    network: 'None',
+  },
 };
 
 export function resolveVendorLink(slug: string): {

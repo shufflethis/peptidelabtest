@@ -15965,6 +15965,311 @@
   "rank": 35
  },
  {
+  "slug": "white-label-labs",
+  "name": "White Label Labs",
+  "shopUrl": "https://getwll.com/",
+  "region": "US",
+  "originCountry": "US",
+  "shipsTo": "not published",
+  "legalEntity": "not published",
+  "testingLabs": [
+   "Freedom Diagnostics Testing"
+  ],
+  "coaAccess": "Public server-rendered COA index at /verify with lot lookup covering all 8 live catalog SKUs on 2026-12-23 (7 compound or blend vials and 1 bacteriostatic water vial). All 8 PDFs match the originals hosted at coas.freedomdiagnosticstesting.com byte-for-byte (identical SHA-256) under client White Label Labs, reported 2026-09-03.",
+  "coaExamples": [
+   {
+    "compound": "retatrutide",
+    "shopProductName": "3A 10mg",
+    "labelMg": 10,
+    "measuredMg": 9.03,
+    "purityPercent": 99.99,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "2609010313 (Search Code Whit2609010313, lot WLL-3A10-01)",
+    "testDate": "2026-09-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Whit2609010313.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-23"
+   },
+   {
+    "compound": "ghk-cu",
+    "shopProductName": "GHK-Cu 100mg",
+    "labelMg": 100,
+    "measuredMg": 101.75,
+    "purityPercent": 99.86,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "2609010314 (Search Code Whit2609010314, lot WLL-GHK100-01)",
+    "testDate": "2026-09-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Whit2609010314.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-23"
+   },
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 10mg",
+    "labelMg": 10,
+    "measuredMg": 8.48,
+    "purityPercent": 99.92,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "2609010315 (Search Code Whit2609010315, lot WLL-BPC10-01)",
+    "testDate": "2026-09-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Whit2609010315.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-23"
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-C 10mg",
+    "labelMg": 10,
+    "measuredMg": 11.76,
+    "purityPercent": 99.86,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "2609010316 (Search Code Whit2609010316, lot WLL-MOTS10-01)",
+    "testDate": "2026-09-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Whit2609010316.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-23"
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 1000mg",
+    "labelMg": 1000,
+    "measuredMg": 1015.51,
+    "purityPercent": 99.96,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "2609010317 (Search Code Whit2609010317, lot WLL-NAD1000-01)",
+    "testDate": "2026-09-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Whit2609010317.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-23"
+   },
+   {
+    "compound": "cjc-1295-ipamorelin",
+    "shopProductName": "CJC-1295 no DAC + Ipamorelin 10mg (5.71 mg CJC-1295 + 5.12 mg Ipamorelin)",
+    "labelMg": 10,
+    "measuredMg": 10.83,
+    "purityPercent": 99.71,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "2609010318 (Search Code Whit2609010318, lot WLL-CJCI10-01)",
+    "testDate": "2026-09-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Whit2609010318.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-23"
+   },
+   {
+    "compound": "glutathione",
+    "shopProductName": "Glutathione 1500mg",
+    "labelMg": 1500,
+    "measuredMg": 1554.97,
+    "purityPercent": 99.82,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "2609010321 (Search Code Whit2609010321, lot WLL-GSH1500-01)",
+    "testDate": "2026-09-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Whit2609010321.pdf",
+    "verifiable": true,
+    "reportReadAt": "2026-12-23"
+   }
+  ],
+  "panels": {
+   "hplc": true,
+   "lcms": true,
+   "mass": true,
+   "endotoxin": false,
+   "sterility": false,
+   "heavyMetals": false
+  },
+  "paymentMethods": [
+   "Cryptocurrency (third-party cryptocurrency payment processor)"
+  ],
+  "freeShippingThreshold": "Free Standard Shipping on all orders (paid expedited options at checkout)",
+  "dispatchInfo": "Orders are processed after payment in plain, unbranded outer packaging with tracking sent once packed and released; free standard shipping applies to all orders with paid expedited options at checkout. Processing times, carriers, transit estimates, shipping destinations and return terms are not published; no test order was placed.",
+  "products": [
+   {
+    "compound": "glutathione",
+    "shopProductName": "Glutathione 1500mg",
+    "vialMg": 1500,
+    "price": 99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://getwll.com/products/glutathione/",
+    "inStock": null,
+    "pricePerMg": 0.066,
+    "priceReadAt": "2026-12-23"
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 1000mg",
+    "vialMg": 1000,
+    "price": 99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://getwll.com/products/nad/",
+    "inStock": null,
+    "pricePerMg": 0.099,
+    "priceReadAt": "2026-12-23"
+   },
+   {
+    "compound": "ghk-cu",
+    "shopProductName": "GHK-Cu 100mg",
+    "vialMg": 100,
+    "price": 45,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://getwll.com/products/ghk-cu/",
+    "inStock": null,
+    "pricePerMg": 0.45,
+    "priceReadAt": "2026-12-23"
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-c 10mg",
+    "vialMg": 10,
+    "price": 65,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://getwll.com/products/mots-c/",
+    "inStock": null,
+    "pricePerMg": 6.5,
+    "priceReadAt": "2026-12-23"
+   },
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 10mg",
+    "vialMg": 10,
+    "price": 66,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://getwll.com/products/bpc-157/",
+    "inStock": null,
+    "pricePerMg": 6.6,
+    "priceReadAt": "2026-12-23"
+   },
+   {
+    "compound": "retatrutide",
+    "shopProductName": "3A 10mg",
+    "vialMg": 10,
+    "price": 105,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://getwll.com/products/3a/",
+    "inStock": null,
+    "pricePerMg": 10.5,
+    "priceReadAt": "2026-12-23"
+   }
+  ],
+  "subscores": {
+   "labVerification": 8,
+   "fillAccuracy": 4,
+   "panelDepth": 4,
+   "entityTransparency": 2,
+   "dispatchReliability": 5,
+   "valuePerMg": 4
+  },
+  "subscore_reasons": {
+   "labVerification": "All 8 published Freedom Diagnostics Testing certificates (7 compound or blend vials plus 1 bacteriostatic water vial) verified directly on coas.freedomdiagnosticstesting.com with byte-for-byte identical SHA-256 hashes under client White Label Labs (reported 2026-09-03), covering the entire 8-SKU catalog from a single initial release batch.",
+   "fillAccuracy": "Measured net content across the 7 compound and blend reports spans 84.8% to 117.6% of label: GHK-Cu 100mg (101.75 mg), NAD+ 1000mg (1015.51 mg) and Glutathione 1500mg (1554.97 mg) sit close to nominal mass, while BPC-157 10mg (8.48 mg, 84.8%) and 3A 10mg (9.03 mg, 90.3%) measured under 95% and MOTS-C 10mg measured 11.76 mg (117.6%).",
+   "panelDepth": "All 7 peptide and compound certificates cover HPLC-UV purity (99.71% to 99.99%), LC-MS identity and net content only, without endotoxin, sterility or heavy-metal panels (which the shop states plainly on /compare/); only the separate Bacteriostatic Water 10ml report adds USP <85> endotoxin and microbial PCR checks.",
+   "entityTransparency": "Terms of Service on /terms/ is labeled DRAFT pending attorney review and references Wyoming governing law, while /about/ lists only the brand name White Label Labs and research@getwll.com without a registered legal entity name, corporate number or street address.",
+   "dispatchReliability": "Shipping policy states free standard shipping on all orders, paid expedited options at checkout, discreet unbranded outer packaging and emailed tracking after payment; processing days, carriers, transit windows, shipping countries and return terms are not published and no test order was placed.",
+   "valuePerMg": "Public pre-discount prices are competitive on high-mass SKUs (GHK-Cu 100mg at $0.45/mg, NAD+ 1000mg at $0.099/mg, Glutathione 1500mg at $0.066/mg) with free standard shipping, while core 10mg peptides sit above the US market median (3A 10mg at $10.50/mg, BPC-157 10mg at $6.60/mg, MOTS-c 10mg at $6.50/mg)."
+  },
+  "strengths": [
+   "100% COA coverage across all 8 live catalog SKUs on a public server-rendered /verify index, with all 8 Freedom Diagnostics Testing PDFs verified byte-for-byte on coas.freedomdiagnosticstesting.com (reported 2026-09-03, HPLC purity 99.71% to 99.99%).",
+   "Plain, transparent disclosure on /compare/ that current peptide COAs cover identity, purity and net content only, paired with free standard shipping on all orders and competitive per-mg pricing on GHK-Cu 100mg ($0.45/mg) and NAD+ 1000mg ($0.099/mg)."
+  ],
+  "weaknesses": [
+   "Two core 10mg peptides from the September 2026 release batch measured below 95% of label mass (BPC-157 10mg at 8.48 mg or 84.8%; 3A 10mg at 9.03 mg or 90.3%), MOTS-C 10mg measured 11.76 mg (117.6%), and peptide COAs do not include endotoxin, sterility or heavy-metal testing.",
+   "Terms of Service is explicitly marked DRAFT with no published LLC or corporate name, street address, shipping destination list, carrier or processing timeframe; checkout accepts cryptocurrency only and live stock status is gated behind client-side verification."
+  ],
+  "verdict": "White Label Labs (getwll.com) earned strong verification marks in our 2026-12-23 audit: all 8 Freedom Diagnostics Testing PDFs matched the lab portal byte-for-byte (99.71% to 99.99% HPLC purity) and cover 100% of its compact 8-SKU catalog. Overall scoring (2.5/5) is held back by underfilled September 2026 vials on BPC-157 (84.8%) and 3A (90.3%), a 3-test peptide panel without endotoxin or heavy metals, DRAFT terms with no published legal entity or address, and crypto-only checkout without stated shipping countries or transit times.",
+  "summary": "US research supplier at getwll.com with a compact 8-SKU catalog and a public /verify lot index where all 8 Freedom Diagnostics Testing PDFs (7 compounds/blends plus Bacteriostatic Water 10ml) verified byte-for-byte on coas.freedomdiagnosticstesting.com on 2026-12-23. High HPLC purity (99.71% to 99.99%) and free standard shipping are offset by underfill on BPC-157 10mg (84.8%) and 3A 10mg (90.3%), a 3-test peptide panel, and unpublished legal entity details on draft Terms of Service.",
+  "notes": "Read-only audit on 2026-12-23 following vendor submission from research@getwll.com. All 8 PDFs fetched from getwll.com/coas/Whit26090103{13,14,15,16,17,18,21,22}.pdf matched https://coas.freedomdiagnosticstesting.com/Whit26090103{13,14,15,16,17,18,21,22}.pdf byte-for-byte (identical SHA-256). 8th report Whit2609010322 covers Bacteriostatic Water 10ml (lot WLL-BW10ML-01 / registry WLL-BACWATER-2609-01, 99.91% HPLC purity, 0.89% benzyl alcohol, USP <85> endotoxin Pass <=0.05 EU/mL, microbial PCR Pass) and is documented in coaAccess rather than peptide mg coaExamples. 3A is confirmed as GLP RT (retatrutide) by LC-MS on Whit2609010313. Live inventory fails closed in static SSR HTML until client-side wll_stock_status RPC runs, so inStock is recorded as null.",
+  "sources": [
+   "https://getwll.com/",
+   "https://getwll.com/verify",
+   "https://getwll.com/compare/",
+   "https://getwll.com/about",
+   "https://getwll.com/shipping",
+   "https://getwll.com/terms",
+   "https://getwll.com/privacy",
+   "https://getwll.com/policy",
+   "https://getwll.com/faq",
+   "https://getwll.com/products/3a/",
+   "https://getwll.com/products/bpc-157/",
+   "https://getwll.com/products/cjc-1295-5mg-ipamorelin-5mg/",
+   "https://getwll.com/products/ghk-cu/",
+   "https://getwll.com/products/glutathione/",
+   "https://getwll.com/products/mots-c/",
+   "https://getwll.com/products/nad/",
+   "https://getwll.com/products/reconstitution-solution/",
+   "https://coas.freedomdiagnosticstesting.com/Whit2609010313.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Whit2609010314.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Whit2609010315.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Whit2609010316.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Whit2609010317.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Whit2609010318.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Whit2609010321.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Whit2609010322.pdf"
+  ],
+  "readAt": "2026-12-23",
+  "overallScore": 2.5,
+  "coaStats": {
+   "opened": 7,
+   "portalVerified": 7,
+   "purityMin": 99.71,
+   "purityMax": 99.99,
+   "purityMedian": 99.86,
+   "fillMinPct": 84.8,
+   "fillMaxPct": 117.6
+  },
+  "panelLabels": [
+   "HPLC purity",
+   "LC-MS identity",
+   "Measured mg"
+  ],
+  "blendProducts": [
+   {
+    "blend": "cjc-ipamorelin",
+    "shopProductName": "CJC-1295 (No DAC) 5mg + Ipamorelin 5mg",
+    "totalMg": 10,
+    "composition": {
+     "cjc-1295": 5,
+     "ipamorelin": 5
+    },
+    "price": 105,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": null,
+    "url": "https://getwll.com/products/cjc-1295-5mg-ipamorelin-5mg/",
+    "readAt": "2026-12-23",
+    "pricePerMg": 10.5
+   }
+  ],
+  "blendReports": [
+   {
+    "blend": "cjc-ipamorelin",
+    "lab": "Freedom Diagnostics Testing",
+    "lot": "WLL-CJCI10-01",
+    "reportId": "2609010318 (Search Code Whit2609010318)",
+    "testDate": "2026-09-03",
+    "purityPercent": 99.71,
+    "labelMg": 10,
+    "measured": 10.83,
+    "url": "https://coas.freedomdiagnosticstesting.com/Whit2609010318.pdf",
+    "verifiable": true,
+    "readAt": "2026-12-23",
+    "note": "Freedom Diagnostics reports 5.12 mg Ipamorelin and 5.71 mg CJC-1295 (10.83 mg combined)"
+   }
+  ],
+  "rank": 36
+ },
+ {
   "slug": "peptides-eu",
   "name": "Peptides EU",
   "shopUrl": "https://www.peptides-eu.net",
@@ -16592,7 +16897,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 36
+  "rank": 37
  },
  {
   "slug": "cenexa-labs",
@@ -17188,7 +17493,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 37
+  "rank": 38
  },
  {
   "slug": "onyx-peptides",
@@ -17517,7 +17822,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 38
+  "rank": 39
  },
  {
   "slug": "biotech-peptides",
@@ -17945,7 +18250,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 39
+  "rank": 40
  },
  {
   "slug": "glacier-aminos",
@@ -18174,7 +18479,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 40
+  "rank": 41
  },
  {
   "slug": "pepup-performance",
@@ -18562,7 +18867,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 41
+  "rank": 42
  },
  {
   "slug": "modern-aminos",
@@ -18822,7 +19127,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 42
+  "rank": 43
  },
  {
   "slug": "biolab-shop",
@@ -19005,7 +19310,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 43
+  "rank": 44
  },
  {
   "slug": "pen-peptide",
@@ -19430,7 +19735,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 44
+  "rank": 45
  },
  {
   "slug": "peptide-pro",
@@ -19511,7 +19816,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 45
+  "rank": 46
  },
  {
   "slug": "nordic-peptides",
@@ -19864,6 +20169,6 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 46
+  "rank": 47
  }
 ]
