@@ -1,0 +1,136 @@
+import type { Lang } from '../i18n';
+
+export interface SeasonalPromoText {
+  badge: string;
+  headline: string;
+  summary: string;
+  windowLabel: string;
+  ctaLabel: string;
+}
+
+export interface SeasonalPromo {
+  id: string;
+  slug: string;
+  brand: string;
+  code?: string;
+  startsAt: string;
+  endsAt: string;
+  ctaUrl: string;
+  isSponsored: boolean;
+  scopes: Array<'banner' | 'deals' | 'review'>;
+  langOnly?: Lang;
+  copy: {
+    en: SeasonalPromoText;
+    de?: SeasonalPromoText;
+  };
+}
+
+export const SEASONAL_PROMOS: SeasonalPromo[] = [
+  {
+    id: 'arctic-xmas-bogo-2026',
+    slug: 'arctic-lab-supply',
+    brand: 'Arctic Lab Supply',
+    code: 'VENDORS',
+    startsAt: '2026-12-24T00:00:00Z',
+    endsAt: '2026-12-28T05:59:59Z',
+    ctaUrl: 'https://arcticlabsupply.com/?ref=VENDORS',
+    isSponsored: true,
+    scopes: ['banner', 'deals', 'review'],
+    copy: {
+      en: {
+        badge: 'Holiday Partner Offer · Through Dec 27, 2026',
+        headline: 'Arctic Lab Supply Christmas BOGO + Free Travel Case ($99+)',
+        summary:
+          'Buy 1, get 1 free on third-party lab-tested research supplies (GHK-Cu, BPC-157, MOTS-C, KLOW, Glow) plus a free hard travel case on orders over $99 through Dec 27, 2026. Use partner code VENDORS at checkout. Strictly Research Use Only (RUO).',
+        windowLabel: 'Through Dec 27',
+        ctaLabel: 'Open Arctic Lab Supply',
+      },
+      de: {
+        badge: 'Weihnachts-Partnerangebot · Bis 27.12.2026',
+        headline: 'Arctic Lab Supply Weihnachts-BOGO + Gratis-Travel-Case (ab 99 USD)',
+        summary:
+          'Buy 1, Get 1 Free auf laborgepruefte Forschungsreagenzien (GHK-Cu, BPC-157, MOTS-C, KLOW, Glow) plus kostenloses Hard-Travel-Case ab 99 USD Bestellwert bis 27.12.2026. Partner-Code VENDORS im Checkout nutzen. Strikt nur Forschungszwecke (RUO).',
+        windowLabel: 'Bis 27.12.',
+        ctaLabel: 'Zu Arctic Lab Supply',
+      },
+    },
+  },
+  {
+    id: 'licensed-holiday-bogo-2026',
+    slug: 'licensed-peptides',
+    brand: 'LicensedPeptides',
+    startsAt: '2026-12-24T00:00:00Z',
+    endsAt: '2027-01-01T05:59:59Z',
+    ctaUrl: 'https://licensedpeptides.com/ref/77181/',
+    isSponsored: true,
+    scopes: ['banner', 'deals', 'review'],
+    copy: {
+      en: {
+        badge: 'Holiday Partner Offer · Through Dec 31, 2026',
+        headline: 'LicensedPeptides Holiday BOGO: Buy 1, Get Any 1 Free',
+        summary:
+          'Holiday offer reported Dec 24, 2026: choose one research product and get any second item free (no promo code required; verify live cart eligibility at licensedpeptides.com). Strictly Research Use Only (RUO).',
+        windowLabel: 'Through Dec 31',
+        ctaLabel: 'Open LicensedPeptides',
+      },
+      de: {
+        badge: 'Feiertags-Partnerangebot · Bis 31.12.2026',
+        headline: 'LicensedPeptides Feiertags-BOGO: 1 kaufen, 1 gratis waehlen',
+        summary:
+          'Gemeldetes Feiertagsangebot (Stand 24.12.2026): 1 Forschungsprodukt waehlen und ein weiteres Produkt gratis erhalten (ohne Code; aktuelle Warenkorb-Bedingungen direkt bei licensedpeptides.com pruefen). Nur fuer Laborforschung (RUO).',
+        windowLabel: 'Bis 31.12.',
+        ctaLabel: 'Zu LicensedPeptides',
+      },
+    },
+  },
+  {
+    id: 'limitless-newyear-2027',
+    slug: 'limitless-life-nootropics',
+    brand: 'Limitless Biotech',
+    startsAt: '2026-12-28T05:00:00Z',
+    endsAt: '2027-01-02T05:59:59Z',
+    ctaUrl: 'https://www.limitlesslifenootropics.com/?_ef_transaction_id=&oid=1&affid=11048',
+    isSponsored: true,
+    // Strictly scoped to the English review page per written partner approval (no coupon/deal-page placement).
+    scopes: ['review'],
+    langOnly: 'en',
+    copy: {
+      en: {
+        badge: "New Year's Sale · Dec 28, 2026 to Jan 1, 2027",
+        headline: 'Limitless Biotech: 30% Off Sitewide (Auto-Applied at Checkout)',
+        summary:
+          "Official New Year's Sale running December 28, 2026 through January 1, 2027: 30% off sitewide, automatically applied at checkout with no promo code required. Strictly Research Use Only (RUO).",
+        windowLabel: 'Dec 28 to Jan 1',
+        ctaLabel: 'Visit Limitless Biotech',
+      },
+    },
+  },
+];
+
+export function promoText(promo: SeasonalPromo, lang: Lang): SeasonalPromoText {
+  if (lang === 'de' && promo.copy.de) return promo.copy.de;
+  return promo.copy.en;
+}
+
+export function isPromoExpiredAtBuild(promo: SeasonalPromo, nowMs = Date.now()): boolean {
+  return nowMs > Date.parse(promo.endsAt);
+}
+
+export function isPromoActiveAtBuild(promo: SeasonalPromo, nowMs = Date.now()): boolean {
+  return nowMs >= Date.parse(promo.startsAt) && nowMs <= Date.parse(promo.endsAt);
+}
+
+export function getScheduledPromos(
+  scope: SeasonalPromo['scopes'][number],
+  lang: Lang,
+  slug?: string,
+  nowMs = Date.now(),
+): SeasonalPromo[] {
+  return SEASONAL_PROMOS.filter((p) => {
+    if (isPromoExpiredAtBuild(p, nowMs)) return false;
+    if (!p.scopes.includes(scope)) return false;
+    if (p.langOnly && p.langOnly !== lang) return false;
+    if (slug && p.slug !== slug) return false;
+    return true;
+  });
+}

@@ -8,6 +8,7 @@ import CodeBadge from '../components/CodeBadge.astro';
 import FAQ from '../components/FAQ.astro';
 import Disclosure from '../components/Disclosure.astro';
 import { SITE_BRAND } from '../data/affiliates';
+import { getScheduledPromos, isPromoActiveAtBuild, promoText } from '../data/promos';
 import { PARTNERS, NON_PARTNERS, shopHref, REL_SPONSORED, codeInfo, CHECKED_ISO, faqSchema, YEAR, shopShort } from '../lib/site';
 import { t, tt, td, tfaq, lp, fmtDate, type Lang } from '../i18n';
 import { fmt } from '../i18n/format';
@@ -25,10 +26,64 @@ const tgText = isDe
   ? 'Neue Laborportal-Pruefungen, Preis-pro-mg-Aenderungen und schriftlich freigegebene Partner-Codes direkt im Kanal @peptidelabindex. Nur Laborreagenzien (RUO), kein Spam.'
   : 'Verified lab portal updates, price-per-mg shifts, and written-authorized partner codes posted directly in @peptidelabindex. Strictly Research Use Only (RUO), zero spam.';
 const tgCta = isDe ? 'Kanal @peptidelabindex oeffnen' : 'Open @peptidelabindex';
+const seasonalPromos = getScheduledPromos('deals', lang);
+const seasonalHeading = isDe ? 'Aktuelle Feiertags- & Saisonangebote' : 'Active Seasonal Partner Offers';
+const seasonalSub = isDe
+  ? 'Zeitlich begrenzte Aktionen gepruefter Partner. Angebote werden nach Ablauf automatisch ausgeblendet.'
+  : 'Time-limited offers reported by audited partners. Promotions automatically revert to standard pricing when their window ends.';
 ---
 <BaseLayout lang={lang} title={tt(lang, 'dc.title', V)} description={td(lang, 'dc.description', V)} crumbs={crumbs} jsonLd={faqSchema(faqs)}>
   <PageHero crumbs={crumbs} title={t(lang, 'dc.h1', V)} intro={t(lang, 'dc.intro', V)} />
   <div class="wrap mt-12 space-y-14">
+    {seasonalPromos.length > 0 && (
+      <section data-promo-section id="seasonal-promos" class="space-y-4">
+        <div class="space-y-1">
+          <h2 class="h2">{seasonalHeading}</h2>
+          <p class="text-sm text-slate-700 max-w-[70ch]">{seasonalSub}</p>
+        </div>
+        <div class="grid gap-4 md:grid-cols-2">
+          {seasonalPromos.map((promo) => {
+            const copy = promoText(promo, lang);
+            return (
+              <article
+                data-promo-id={promo.id}
+                data-promo-start={promo.startsAt}
+                data-promo-end={promo.endsAt}
+                hidden={!isPromoActiveAtBuild(promo)}
+                class="card p-5 border-2 border-teal-500/40 bg-teal-50/70 flex flex-col gap-3"
+              >
+                <p class="text-xs font-bold uppercase tracking-wider text-teal-900">{copy.badge}</p>
+                <h3 class="text-lg font-extrabold text-slate-900">{copy.headline}</h3>
+                <p class="text-sm text-slate-700 leading-relaxed">{copy.summary}</p>
+                <div class="mt-auto pt-2 flex flex-wrap items-center gap-3">
+                  {promo.code && (
+                    <button
+                      type="button"
+                      data-copy={promo.code}
+                      data-brand={promo.slug}
+                      class="btn-ghost text-sm font-mono font-bold"
+                      aria-label={t(lang, 'c.copyCode', { code: promo.code })}
+                    >
+                      <Icon name="copy" class="w-4 h-4" />{promo.code}
+                    </button>
+                  )}
+                  <a
+                    href={promo.ctaUrl}
+                    rel={promo.isSponsored ? REL_SPONSORED : 'noopener noreferrer'}
+                    target="_blank"
+                    data-brand={promo.slug}
+                    data-slot="seasonal-promo-card"
+                    class="btn-primary"
+                  >
+                    {copy.ctaLabel} <Icon name="external-link" class="w-4 h-4" />
+                  </a>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+    )}
     <section class="card p-5 sm:p-6 bg-teal-50/70 border-teal-200 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
       <div class="space-y-1 max-w-[65ch]">
         <h2 class="h3">{tgTitle}</h2>

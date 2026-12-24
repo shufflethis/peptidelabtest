@@ -4,6 +4,7 @@ import Icon from '../components/Icon.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { splitLang, t, lp, fmtDate, LIVE_LANGS, LANG_LABEL, LANG_NAME, OG_LOCALE, type Lang } from '../i18n';
 import { SITE_BRAND } from '../data/affiliates';
+import { getScheduledPromos, isPromoActiveAtBuild } from '../data/promos';
 import { SITE_URL, SITE_NAME, CHECKED_ISO, AUDIT_COVERAGE, padDesc, SOCIAL_SAME_AS } from '../lib/site';
 
 interface Crumb {
@@ -98,6 +99,8 @@ const nav = [
 ];
 const current = langPath;
 const showSwitch = translated && LIVE_LANGS.length > 1;
+const bannerPromos = getScheduledPromos('banner', lang);
+const bannerLabel = lang === 'de' ? 'Feiertags-Partnerangebote' : 'Holiday Partner Offers';
 ---
 
 <!doctype html>
@@ -161,6 +164,37 @@ const showSwitch = translated && LIVE_LANGS.length > 1;
         window.plausible(cta.indexOf('coa-')===0?'COA Action':'Affiliate Click',{props:props});
       });
     </script>
+    <style is:inline>[hidden]{display:none!important;}</style>
+    <script is:inline id="auto-promo-scheduler">
+      (function(){
+        function syncPromos(){
+          var now=Date.now(),activeIds={},activeGroups={};
+          document.querySelectorAll('[data-promo-start][data-promo-end]').forEach(function(el){
+            var id=el.getAttribute('data-promo-id')||'',grp=el.getAttribute('data-promo-group')||'';
+            var s=Date.parse(el.getAttribute('data-promo-start')||''),e=Date.parse(el.getAttribute('data-promo-end')||'');
+            var on=!isNaN(s)&&!isNaN(e)&&now>=s&&now<=e;
+            if(on){el.removeAttribute('hidden');el.removeAttribute('aria-hidden');if(id)activeIds[id]=true;if(grp)activeGroups[grp]=true;}
+            else{el.setAttribute('hidden','');el.setAttribute('aria-hidden','true');}
+          });
+          document.querySelectorAll('[data-promo-fallback-for]').forEach(function(el){
+            var id=el.getAttribute('data-promo-fallback-for')||'';
+            if(activeIds[id]){el.setAttribute('hidden','');el.setAttribute('aria-hidden','true');}
+            else{el.removeAttribute('hidden');el.removeAttribute('aria-hidden');}
+          });
+          document.querySelectorAll('[data-promo-fallback-group]').forEach(function(el){
+            var grp=el.getAttribute('data-promo-fallback-group')||'';
+            if(activeGroups[grp]){el.setAttribute('hidden','');el.setAttribute('aria-hidden','true');}
+            else{el.removeAttribute('hidden');el.removeAttribute('aria-hidden');}
+          });
+          document.querySelectorAll('[data-promo-section]').forEach(function(sec){
+            var hasVisible=Boolean(sec.querySelector('[data-promo-start]:not([hidden])'));
+            if(hasVisible){sec.removeAttribute('hidden');sec.removeAttribute('aria-hidden');}
+            else{sec.setAttribute('hidden','');sec.setAttribute('aria-hidden','true');}
+          });
+        }
+        if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',syncPromos);}else{syncPromos();}
+      })();
+    </script>
   </head>
   <body class="min-h-screen flex flex-col bg-white font-sans text-slate-700 antialiased" data-copied={t(lang, 'layout.copied')}>
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:px-3 focus:py-2 focus:rounded-lg">{t(lang, 'layout.skip')}</a>
@@ -168,6 +202,25 @@ const showSwitch = translated && LIVE_LANGS.length > 1;
     <div class="bg-slate-900 text-slate-100 text-sm py-2 px-4 text-center leading-snug no-print">
       {t(lang, 'layout.topPre')} <strong class="text-white font-semibold">{fmtDate(lang, AUDIT_COVERAGE.latest)}</strong>. {t(lang, 'layout.topPost')}
       <a href={L('/methodology/')} class="tap ml-1 underline underline-offset-2 text-teal-200 hover:text-white">{t(lang, 'layout.howWeScore')}</a>
+      {bannerPromos.length > 0 && (
+        <span data-promo-section class="inline-flex flex-wrap items-center gap-1 ml-2">
+          <span class="text-slate-500" aria-hidden="true">|</span>
+          <a href={L('/discount-codes/#seasonal-promos')} class="tap underline underline-offset-2 font-semibold text-emerald-300 hover:text-white">
+            {bannerLabel}
+          </a>
+          {bannerPromos.map((p) => (
+            <span
+              data-promo-id={p.id}
+              data-promo-start={p.startsAt}
+              data-promo-end={p.endsAt}
+              hidden={!isPromoActiveAtBuild(p)}
+              class="sr-only"
+            >
+              {p.brand}
+            </span>
+          ))}
+        </span>
+      )}
     </div>
 
     <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-xl border-b border-slate-200/80">
