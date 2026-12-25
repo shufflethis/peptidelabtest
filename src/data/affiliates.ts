@@ -1,5 +1,5 @@
 /**
- * CENTRAL AFFILIATE & PROMO CODE CONFIGURATION — PeptideLabIndex.com
+ * CENTRAL AFFILIATE & PROMO CODE CONFIGURATION - PeptideLabIndex.com
  * ------------------------------------------------------------------
  * Edit ONLY this file whenever a vendor approves your affiliate account
  * or activates your custom discount code (default target code: LABINDEX).

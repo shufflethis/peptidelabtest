@@ -35,7 +35,7 @@ export const GET: APIRoute = () => {
     const readDate = report.reportReadAt ?? vendor.reviewedAt;
     const link = `${SITE_URL}/vendors/${vendor.slug}/#lab-reports`;
     const guid = `coa:${vendor.slug}:${report.reportId ?? `${comp}-${report.testDate ?? readDate}`}`;
-    const title = `${vendor.name} — ${comp} (${labelStr}): ${status}`;
+    const title = `${vendor.name} - ${comp} (${labelStr}): ${status}`;
     const desc = `Lab: ${report.lab} | Test date: ${report.testDate ?? 'n/a'} | Measured: ${measStr} | Purity: ${purStr} | Report ID: ${report.reportId ?? 'n/a'} | Checked: ${readDate}. RUO audit data only.`;
     return `    <item>
       <title>${esc(title)}</title>
@@ -49,7 +49,7 @@ export const GET: APIRoute = () => {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${esc(SITE_NAME)} — COA Report Updates</title>
+    <title>${esc(SITE_NAME)} - COA Report Updates</title>
     <link>${SITE_URL}/coa-checker/</link>
     <atom:link href="${SITE_URL}/coa-updates.xml" rel="self" type="application/rss+xml" />
     <description>Latest opened and lab-portal-confirmed research peptide COAs recorded by ${esc(SITE_NAME)}. Research Use Only audit records.</description>

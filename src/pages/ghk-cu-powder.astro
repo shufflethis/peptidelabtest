@@ -1,9 +1,9 @@
 ---
 /**
- * /ghk-cu-powder/ — GHK-Cu powder vs vials: price per mg by pack size (English only, translated={false}).
+ * /ghk-cu-powder/ - GHK-Cu powder vs vials: price per mg by pack size (English only, translated={false}).
  * Every number is read from src/data/audit.json via vendors.ts. Basis = site-wide basis (same as offersFor / /prices/ghk-cu/):
  * displayed price (sale price where recorded, else list price) / label mg, i.e. audit.json pricePerMg.
- * List price and list price per mg stay visible as extra columns. Ranking by price per mg, ties by audit score — never by commission.
+ * List price and list price per mg stay visible as extra columns. Ranking by price per mg, ties by audit score - never by commission.
  * No reader codes on this page (WhereToBuy hideCodes). /compounds/ghk-cu/ stays the compound overview.
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -33,9 +33,9 @@ interface Row {
   p: VendorProduct;
   mg: number;
   format: Format;
-  /** Displayed price (sale price where recorded, else list price) — same as offersFor().price */
+  /** Displayed price (sale price where recorded, else list price) - same as offersFor().price */
   shown: number;
-  /** Site-wide basis: audit.json pricePerMg (= shown / label mg) — same as offersFor().perMg */
+  /** Site-wide basis: audit.json pricePerMg (= shown / label mg) - same as offersFor().perMg */
   perMg: number;
   onSale: boolean;
   listPerMg: number;
