@@ -32,12 +32,13 @@ const ui = isDe
       monthlyTag: 'Beliebt · Gruenderpreis (12 Mo. fix)',
       monthlyPrice: '$299 / Monat',
       monthlyNote: 'Enthaelt das volle Batch Monitoring plus einen exklusiven „Featured Partner, Sponsored“-Slot ueber den Preis-pro-mg-Tabellen (genau 1 Partner pro Kategorie & Markt), Startseiten-Box und monatliches Traffic-/Klick-Reporting. Standardpreis $350/Mo., jederzeit zum Monatsende kuendbar.',
-      monthlyCta: 'Featured-Partner-Abo anfragen',
+      monthlyCta: 'Featured Partner buchen ($299/Mo.)',
+      monthlyInvoiceCta: 'Oder Rechnung (SEPA/ACH/USDC) per Mail anfragen',
       retainerTag: 'Full Visibility · Monats-Retainer',
       retainerPrice: '$499 / Monat',
       retainerNote: 'Alles aus dem Featured-Partner-Abo plus ein dauerhaft gepflegtes, klar als „Sponsored Lab Spotlight“ gekennzeichnetes Pruefprotokoll-Portrait ueber alle Sprachversionen (EN/DE/ES/IT/FR, rel="sponsored"). Jederzeit zum Monatsende kuendbar.',
       retainerCta: 'Spotlight-Retainer anfragen',
-      paymentNote: 'Alle Pakete sind laufende Monats-Abos ohne Einmalgebuehr. Monatliche B2B-Rechnung ueber Final Master LLC (SEPA/ACH/Wise-Ueberweisung oder USDC), jederzeit zum Monatsende kuendbar.',
+      paymentNote: 'Alle Pakete sind laufende Monats-Abos ohne Einmalgebuehr. Direkter Self-Service-Checkout ueber Stripe (Final Master LLC, inkl. automatischer Belege und USt-IdNr.-Feld) oder monatliche B2B-Rechnung per SEPA/ACH/Wise oder USDC. Jederzeit zum Monatsende kuendbar.',
       includesH: 'Was ein Featured-Partner-Abo enthaelt',
       includes: [
         'Exklusiver Slot: genau ein Featured Partner pro Kategorie und Markt (EU oder USA), ohne direkte Wettbewerber in derselben Box.',
@@ -84,12 +85,13 @@ const ui = isDe
       monthlyTag: 'Most Popular · Founding Rate (12m lock)',
       monthlyPrice: '$299 / month',
       monthlyNote: 'Includes full Batch Monitoring plus one exclusive "Featured Partner, Sponsored" box above category price-per-mg tables (one sponsor per category and market), homepage Featured Partners block, and monthly traffic/click reports. Standard $350/mo, cancel any month end.',
-      monthlyCta: 'Book Featured Partner',
+      monthlyCta: 'Reserve Featured Partner ($299/mo)',
+      monthlyInvoiceCta: 'Or request ACH/SEPA/USDC invoice via email',
       retainerTag: 'Full Visibility · Monthly Retainer',
       retainerPrice: '$499 / month',
       retainerNote: 'Everything in Featured Partner plus a continuously updated, clearly labeled "Sponsored Lab Spotlight" profile covering your testing workflow and new batch releases across all language editions (EN/DE/ES/IT/FR, rel="sponsored"). Cancel any month end.',
       retainerCta: 'Book Spotlight Retainer',
-      paymentNote: 'Monthly recurring subscriptions only (no setup fee). Monthly B2B invoice via Final Master LLC, payable by ACH/SEPA/Wise bank transfer or USDC. Cancel anytime at month end.',
+      paymentNote: 'Monthly recurring subscriptions only (no setup fee). Instant self-serve Stripe checkout via Final Master LLC (supports custom UTM tracking URLs, automatic PDF receipts, and tax ID fields) or monthly B2B invoice payable via ACH/SEPA/Wise or USDC. Cancel anytime at month end.',
       includesH: 'What every Featured Partner subscription includes',
       includes: [
         'Exclusive slot: one Featured Partner per category and market (EU or US), with no competitor sharing that placement.',
@@ -126,6 +128,7 @@ const ui = isDe
     };
 
 const mailMonitor = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Verified Batch Monitoring Subscription ($149/mo) - PeptideLabIndex')}`;
+const stripeMonthly = 'https://buy.stripe.com/7sY9AU9TW97j25H3X44sE0l?client_reference_id=peptidelabtest';
 const mailMonthly = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Featured Partner Subscription ($299/mo) - PeptideLabIndex')}`;
 const mailRetainer = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURIComponent('Featured Partner + Spotlight Retainer ($499/mo) - PeptideLabIndex')}`;
 ---
@@ -156,7 +159,10 @@ const mailRetainer = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURICompo
             <p class="mt-4 text-3xl font-extrabold text-slate-900 tabular-nums">{ui.monthlyPrice}</p>
             <p class="mt-2 text-slate-700 text-sm leading-relaxed">{ui.monthlyNote}</p>
           </div>
-          <a href={mailMonthly} class="btn-primary w-full">{ui.monthlyCta} <Icon name="arrow-right" class="w-4 h-4" /></a>
+          <div class="space-y-2.5">
+            <a href={stripeMonthly} target="_blank" rel="noopener noreferrer" class="btn-primary w-full">{ui.monthlyCta} <Icon name="arrow-right" class="w-4 h-4" /></a>
+            <a href={mailMonthly} class="block text-center text-xs font-medium text-slate-600 underline hover:text-slate-900">{ui.monthlyInvoiceCta}</a>
+          </div>
         </div>
         <div class="card p-6 flex flex-col justify-between gap-5">
           <div>

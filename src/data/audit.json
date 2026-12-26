@@ -5278,7 +5278,7 @@
    "Kovera Labs": "shop_named_public_deep_link_unread",
    "ILS Laboratories": "shop_named_no_public_forge_code_found"
   },
-  "coaAccess": "The shop's COA archive and catalog require sign-in. Freedom Diagnostics Testing has a public lookup, and 6 reports were read on its own domain. The shop names Kovera Labs and ILS Laboratories, but no Forge report could be read on those portals in this audit.",
+  "coaAccess": "The shop's COA archive and catalog require sign-in. Freedom Diagnostics Testing has a public lookup, and 7 reports were read on its own domain. The shop names Kovera Labs and ILS Laboratories, but no Forge report could be read on those portals in this audit.",
   "coaExamples": [
    {
     "compound": "bpc-157",
@@ -5379,6 +5379,23 @@
     "catalogLotMatch": null,
     "verifiable": true,
     "reportReadAt": "2026-12-24"
+   },
+   {
+    "compound": "tesamorelin-ipamorelin",
+    "shopProductName": "Tesamorelin / Ipamorelin 16mg (3-vial avg: 99.25% purity, 12.49 mg Tesamorelin + 3.01 mg Ipamorelin = 15.50 mg net)",
+    "labelMg": 16,
+    "measuredMg": 15.5,
+    "purityPercent": 99.25,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Forg2612234060 (lot TESIPA16-2612-01-CLR-COP)",
+    "testDate": "2026-12-24",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Forg2612234060.pdf",
+    "clientAsPrinted": "Forge Performance Co.",
+    "lotAsPrinted": "TESIPA16-2612-01-CLR-COP",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-26"
    }
   ],
   "panels": {
@@ -5410,25 +5427,25 @@
    "valuePerMg": -1
   },
   "subscore_reasons": {
-   "labVerification": "All 6 sampled Freedom Diagnostics Testing reports were read on the laboratory domain and name Forge as client; the BPC-157 document also matches the shop-hosted copy byte for byte, but catalog lots were not publicly visible.",
-   "fillAccuracy": "The 6 opened reports measured 107.2%–129.6% of the stated label mass, all above label; this sample does not establish what is currently shipping.",
+   "labVerification": "All 7 sampled Freedom Diagnostics Testing reports were read on the laboratory domain and name Forge as client; the BPC-157 document also matches the shop-hosted copy byte for byte, but catalog lots were not publicly visible.",
+   "fillAccuracy": "The 7 opened reports measured 96.9%-129.6% of the stated label mass (6 above label, 1 blend at 96.9%); this sample does not establish what is currently shipping.",
    "panelDepth": "The reports show HPLC purity, LC-MS identity and net content; some also show endotoxin, microbial PCR, heavy metals and fentanyl screening. A microbial PCR screen alone does not establish sterility.",
    "entityTransparency": "The Texas Comptroller lists the LLC as active and supplies a registered office, while the shop identifies its published Austin address as a mailbox and does not publish the packing address.",
    "dispatchReliability": "The published shipping policy states a same-day cutoff, tracked carriers, domestic exclusions and free-shipping thresholds; actual performance was not tested.",
    "valuePerMg": "Current prices were not available on the signed-out catalog or sampled live product page."
   },
   "strengths": [
-   "6 Forge reports read on the Freedom Diagnostics Testing domain, including a BPC-157 report identical to the shop copy, a 3-vial blend COA (Forg2612181203) and a 3-vial Melanotan-II 10mg COA (Forg2612223059)",
+   "7 Forge reports read on the Freedom Diagnostics Testing domain, including a BPC-157 report identical to the shop copy, a 3-vial blend COA (Forg2612181203), a 3-vial Melanotan-II 10mg COA (Forg2612223059), and a 3-vial Tesamorelin/Ipamorelin 16mg COA (Forg2612234060)",
    "Texas entity record matches the company name in the shop's chargeback policy; shipping policy specifies cutoff, carriers and rates"
   ],
   "weaknesses": [
    "The catalog, live prices and COA archive require sign-in, so the reviewed lots could not be matched to current stock",
-   "All 6 opened reports measured above label; the older TB-500 report has no lot identifier",
+   "6 of 7 opened reports measured above label (up to 129.6%); the older TB-500 report has no lot identifier",
    "The Austin address published by the shop is a mailbox; the actual packing address is not disclosed"
   ],
-  "verdict": "Forge has a named Texas LLC and a published domestic shipping policy. We read 6 reports on the laboratory's domain, and all measured above label. One matched the shop copy exactly, but the signed-out catalog did not allow us to confirm the lots currently on sale.",
+  "verdict": "Forge has a named Texas LLC and a published domestic shipping policy. We read 7 reports on the laboratory's domain (6 above label, 1 Tesamorelin/Ipamorelin 16mg blend at 96.9%). One matched the shop copy exactly, but the signed-out catalog did not allow us to confirm the lots currently on sale.",
   "summary": "Texas research-use shop operated by Forge Performance Company LLC. Its catalog and COA archive require sign-in, but Forge reports are publicly readable through Freedom Diagnostics Testing. The shop states it ships only within the United States.",
-  "notes": "Report dates are the dates printed as reported, and the product names in report examples are the report names, not verified live listings. GLP RT is left as printed; the certificate does not name a compound beyond that code. Report Forg2612181203 (lot BBKC60-2612-01-PUR-SLV, reported 2026-12-19, read 2026-12-22) lists 3-vial averages of 99.61% purity and 65.25 mg combined net content against a 60 mg label (Cartalax 23.74 mg, KPV 14.39 mg, BPC-157 13.79 mg, TB-500 13.33 mg), plus passing endotoxin, microbial PCR, ICP-MS heavy-metal and fentanyl screens. The BPC-157 shop PDF publicly resolves, and its product, client and lot match the identical lab PDF; signed-out access did not expose the current catalog lot. The Kovera TB-500 deep link was access denied in the browser; the ILS verifier was readable but asks for a code, and we found no public Forge code. The payment methods are those named in the privacy policy, not a checkout test. The registered office, business mailbox and undisclosed packing address are distinct.",
+  "notes": "Report dates are the dates printed as reported, and the product names in report examples are the report names, not verified live listings. GLP RT is left as printed; the certificate does not name a compound beyond that code. Report Forg2612181203 (lot BBKC60-2612-01-PUR-SLV, reported 2026-12-19, read 2026-12-22) lists 3-vial averages of 99.61% purity and 65.25 mg combined net content against a 60 mg label (Cartalax 23.74 mg, KPV 14.39 mg, BPC-157 13.79 mg, TB-500 13.33 mg), plus passing endotoxin, microbial PCR, ICP-MS heavy-metal and fentanyl screens. The BPC-157 shop PDF publicly resolves, and its product, client and lot match the identical lab PDF; signed-out access did not expose the current catalog lot. The Kovera TB-500 deep link was access denied in the browser; the ILS verifier was readable but asks for a code, and we found no public Forge code. The payment methods are those named in the privacy policy, not a checkout test. The registered office, business mailbox and undisclosed packing address are distinct. Report Forg2612234060 (lot TESIPA16-2612-01-CLR-COP, reported 2026-12-24, read 2026-12-26) lists 3-vial averages of 99.25% purity and 15.50 mg combined net content against a 16 mg label (Tesamorelin 12.49 mg, Ipamorelin 3.01 mg), plus passing endotoxin (< 30 EU/vial), microbial PCR, ICP-MS heavy-metal and fentanyl screens.",
   "sources": [
    "https://www.forgeperformanceco.com/",
    "https://www.forgeperformanceco.com/shop/",
@@ -5449,6 +5466,7 @@
    "https://coas.freedomdiagnosticstesting.com/Forg2611123039.pdf",
    "https://coas.freedomdiagnosticstesting.com/Forg2612181203.pdf",
    "https://coas.freedomdiagnosticstesting.com/Forg2612223059.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Forg2612234060.pdf",
    "https://www.forgeperformanceco.com/wp-content/uploads/2026/09/Forg2609150546BPC20.pdf",
    "https://koveralabs.com/#/verify?t=54dda4cc7b745b209110a0c2",
    "https://ils-lab.com/verify/"
@@ -5456,12 +5474,12 @@
   "readAt": "2026-11-23",
   "overallScore": 3.4,
   "coaStats": {
-   "opened": 6,
-   "portalVerified": 6,
+   "opened": 7,
+   "portalVerified": 7,
    "purityMin": 99.16,
    "purityMax": 99.92,
-   "purityMedian": 99.57,
-   "fillMinPct": 107.2,
+   "purityMedian": 99.53,
+   "fillMinPct": 96.9,
    "fillMaxPct": 129.6
   },
   "panelLabels": [

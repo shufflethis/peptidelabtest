@@ -30,7 +30,6 @@ export const SEASONAL_PROMOS: SeasonalPromo[] = [
     id: 'arctic-xmas-bogo-2026',
     slug: 'arctic-lab-supply',
     brand: 'Arctic Lab Supply',
-    code: 'VENDORS',
     startsAt: '2026-12-24T00:00:00Z',
     endsAt: '2026-12-28T05:59:59Z',
     ctaUrl: 'https://arcticlabsupply.com/?ref=VENDORS',
@@ -38,20 +37,20 @@ export const SEASONAL_PROMOS: SeasonalPromo[] = [
     scopes: ['banner', 'deals', 'review'],
     copy: {
       en: {
-        badge: 'Holiday Partner Offer · Through Dec 27, 2026',
+        badge: 'Holiday Partner Offer · Ends Sun Dec 27 (11:59 PM AKST)',
         headline: 'Arctic Lab Supply Christmas BOGO + Free Travel Case ($99+)',
         summary:
-          'Buy 1, get 1 free on third-party lab-tested research supplies (GHK-Cu, BPC-157, MOTS-C, KLOW, Glow) plus a free hard travel case on orders over $99 through Dec 27, 2026. Use partner code VENDORS at checkout. Strictly Research Use Only (RUO).',
-        windowLabel: 'Through Dec 27',
-        ctaLabel: 'Open Arctic Lab Supply',
+          'Buy 1, get 1 free on single third-party lab-tested research items (GHK-Cu, BPC-157, MOTS-C, KLOW, Glow) plus a free hard travel case on orders over $99 through Dec 27, 2026. BOGO applies automatically in cart via our partner link (no promo code needed at checkout). Strictly Research Use Only (RUO).',
+        windowLabel: 'Ends Dec 27',
+        ctaLabel: 'Claim Arctic BOGO Offer',
       },
       de: {
-        badge: 'Weihnachts-Partnerangebot · Bis 27.12.2026',
+        badge: 'Weihnachts-Partnerangebot · Endet So 27.12. (23:59 AKST)',
         headline: 'Arctic Lab Supply Weihnachts-BOGO + Gratis-Travel-Case (ab 99 USD)',
         summary:
-          'Buy 1, Get 1 Free auf laborgepruefte Forschungsreagenzien (GHK-Cu, BPC-157, MOTS-C, KLOW, Glow) plus kostenloses Hard-Travel-Case ab 99 USD Bestellwert bis 27.12.2026. Partner-Code VENDORS im Checkout nutzen. Strikt nur Forschungszwecke (RUO).',
-        windowLabel: 'Bis 27.12.',
-        ctaLabel: 'Zu Arctic Lab Supply',
+          'Buy 1, Get 1 Free auf laborgepruefte Einzelartikel (GHK-Cu, BPC-157, MOTS-C, KLOW, Glow) plus kostenloses Hard-Travel-Case ab 99 USD bis 27.12.2026. Der BOGO-Rabatt greift automatisch im Warenkorb ueber unseren Partner-Link (kein Gutscheincode im Checkout noetig). Strikt nur Forschungszwecke (RUO).',
+        windowLabel: 'Endet 27.12.',
+        ctaLabel: 'Arctic BOGO oeffnen',
       },
     },
   },
