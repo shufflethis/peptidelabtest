@@ -416,6 +416,21 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     hasProgram: false,
     network: 'None',
   },
+  'evervial': {
+    slug: 'evervial',
+    baseUrl: 'https://evervial.com/',
+    // Approved 2026-12-26 by email (admin@evervial.com): link https://evervial.com/LABINDEX (90-day cookie,
+    // auto-applies 15% off on price list and works in cart), compound deep links at /LABINDEX/<compound>,
+    // 20% commission on paid vial spend ($17 per $100), paid 1st of month. Pre-launch: orders open Jan 31, 2027.
+    affiliateUrl: 'https://evervial.com/LABINDEX',
+    isApproved: true,
+    hasProgram: true,
+    network: 'In-House',
+    promoCode: 'LABINDEX',
+    discountPercent: 15,
+    discountNote: '15% OFF vial prices (orders open Jan 31, 2027)',
+    codeOnlyOnVendorPage: false,
+  },
 };
 
 export function resolveVendorLink(slug: string): {

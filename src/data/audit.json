@@ -16306,6 +16306,588 @@
   "rank": 36
  },
  {
+  "slug": "evervial",
+  "name": "EverVial",
+  "shopUrl": "https://evervial.com/",
+  "region": "US",
+  "originCountry": "US",
+  "shipsTo": [
+   "US"
+  ],
+  "legalEntity": "not published",
+  "testingLabs": [
+   "Janoshik Analytical"
+  ],
+  "coaAccess": "Public CSV and /reports index listing 17 manufacturer-ordered Janoshik task numbers and keys across 15 of 27 compounds, plus 3 report images on-site. EverVial states it does not run its own batch tests and shipped vials may come from another batch; keys were not portal-verified during this automated pass.",
+  "coaExamples": [
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 10mg (2-vial avg 10.43 mg, 99.88% purity; maker-ordered)",
+    "labelMg": 10,
+    "measuredMg": 10.43,
+    "purityPercent": 99.88,
+    "lab": "Janoshik Analytical",
+    "reportId": "#125064 / key 2T3SWW4HHHW8",
+    "testDate": "2026-03-19",
+    "url": "https://evervial.com/coa/janoshik-coa-bpc-157-10mg.jpg",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
+   },
+   {
+    "compound": "ghk-cu",
+    "shopProductName": "GHK-Cu 100mg (maker-ordered)",
+    "labelMg": 100,
+    "measuredMg": 98.51,
+    "purityPercent": 99.95,
+    "lab": "Janoshik Analytical",
+    "reportId": "#196354 / key QF59U1HR7M9Z",
+    "testDate": "2026-06-26",
+    "url": "https://evervial.com/coa/janoshik-coa-ghk-cu-100mg.jpg",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 500mg (2-vial avg 607.76 mg; purity not stated; maker-ordered)",
+    "labelMg": 500,
+    "measuredMg": 607.76,
+    "purityPercent": null,
+    "lab": "Janoshik Analytical",
+    "reportId": "#125076 / key PVH75NYZC5PU",
+    "testDate": "2026-03-19",
+    "url": "https://evervial.com/coa/janoshik-coa-nad-plus-500mg.jpg",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
+   },
+   {
+    "compound": "cjc-1295",
+    "shopProductName": "CJC-1295 with DAC 5mg (maker-ordered)",
+    "labelMg": 5,
+    "measuredMg": 4.88,
+    "purityPercent": 99.725,
+    "lab": "Janoshik Analytical",
+    "reportId": "#260380 / key NUZG7IXKNFCC",
+    "testDate": "2026-12-17",
+    "url": "https://evervial.com/compounds/cjc-1295-dac#reports",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-c 10mg (2-vial avg 10.74 mg, 99.03% purity; maker-ordered)",
+    "labelMg": 10,
+    "measuredMg": 10.74,
+    "purityPercent": 99.03,
+    "lab": "Janoshik Analytical",
+    "reportId": "#171544 / key WWDCG4IWMQ7V",
+    "testDate": "2026-06-08",
+    "url": "https://evervial.com/compounds/mots-c#reports",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-c 40mg (2-vial avg 42.01 mg, 99.18% purity; maker-ordered)",
+    "labelMg": 40,
+    "measuredMg": 42.01,
+    "purityPercent": 99.18,
+    "lab": "Janoshik Analytical",
+    "reportId": "#171545 / key JJ17CSBWI4E8",
+    "testDate": "2026-06-08",
+    "url": "https://evervial.com/compounds/mots-c#reports",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
+   },
+   {
+    "compound": "selank",
+    "shopProductName": "Selank 10mg (2-vial avg 11.40 mg, 99.61% purity; maker-ordered)",
+    "labelMg": 10,
+    "measuredMg": 11.4,
+    "purityPercent": 99.61,
+    "lab": "Janoshik Analytical",
+    "reportId": "#125071 / key PQHN6U119YGZ",
+    "testDate": "2026-03-19",
+    "url": "https://evervial.com/compounds/selank#reports",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
+   },
+   {
+    "compound": "kpv",
+    "shopProductName": "KPV 10mg (maker-ordered)",
+    "labelMg": 10,
+    "measuredMg": 11.92,
+    "purityPercent": 99.924,
+    "lab": "Janoshik Analytical",
+    "reportId": "#66347 / key 288YQN7DITXH",
+    "testDate": "2025-05-28",
+    "url": "https://evervial.com/compounds/kpv#reports",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
+   },
+   {
+    "compound": "tb-500",
+    "shopProductName": "TB-500 (Thymosin beta-4) 5mg (maker-ordered)",
+    "labelMg": 5,
+    "measuredMg": 5.97,
+    "purityPercent": 99.109,
+    "lab": "Janoshik Analytical",
+    "reportId": "#62995 / key EWFA7JJSQXBP",
+    "testDate": "2025-04-24",
+    "url": "https://evervial.com/compounds/tb-500#reports",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
+   }
+  ],
+  "panels": {
+   "hplc": true,
+   "lcms": false,
+   "mass": true,
+   "endotoxin": false,
+   "sterility": false,
+   "heavyMetals": false
+  },
+  "paymentMethods": [
+   "not published"
+  ],
+  "freeShippingThreshold": "$150 (US flat shipping $9.95 below $150)",
+  "dispatchInfo": "Pre-launch US-only store opening January 31, 2027. US delivery is $9.95 flat and free from $150 of vials; dispatch cutoff and payment methods are not yet published.",
+  "products": [
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 5mg",
+    "vialMg": 5,
+    "price": 29.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/bpc-157",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 5.8
+   },
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 10mg",
+    "vialMg": 10,
+    "price": 39.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/bpc-157",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 3.9
+   },
+   {
+    "compound": "tb-500",
+    "shopProductName": "TB-500 (Thymosin beta-4) 5mg",
+    "vialMg": 5,
+    "price": 32.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/tb-500",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 6.4
+   },
+   {
+    "compound": "tb-500",
+    "shopProductName": "TB-500 (Thymosin beta-4) 10mg",
+    "vialMg": 10,
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/tb-500",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 4.9
+   },
+   {
+    "compound": "ghk-cu",
+    "shopProductName": "GHK-Cu 50mg",
+    "vialMg": 50,
+    "price": 29.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/ghk-cu",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 0.58
+   },
+   {
+    "compound": "ghk-cu",
+    "shopProductName": "GHK-Cu 100mg",
+    "vialMg": 100,
+    "price": 39.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/ghk-cu",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 0.39
+   },
+   {
+    "compound": "cjc-1295",
+    "shopProductName": "CJC-1295 without DAC 5mg",
+    "vialMg": 5,
+    "price": 37.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/cjc-1295-no-dac",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 7.4
+   },
+   {
+    "compound": "cjc-1295",
+    "shopProductName": "CJC-1295 without DAC 10mg",
+    "vialMg": 10,
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/cjc-1295-no-dac",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 4.9
+   },
+   {
+    "compound": "ipamorelin",
+    "shopProductName": "Ipamorelin 5mg",
+    "vialMg": 5,
+    "price": 27.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/ipamorelin",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 5.4
+   },
+   {
+    "compound": "ipamorelin",
+    "shopProductName": "Ipamorelin 10mg",
+    "vialMg": 10,
+    "price": 35.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/ipamorelin",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 3.5
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-c 10mg",
+    "vialMg": 10,
+    "price": 39.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/mots-c",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 3.9
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-c 40mg",
+    "vialMg": 40,
+    "price": 95.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/mots-c",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 2.375
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 500mg",
+    "vialMg": 500,
+    "price": 59.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/nad-plus",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 0.118
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 1000mg",
+    "vialMg": 1000,
+    "price": 82.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/nad-plus",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 0.082
+   },
+   {
+    "compound": "selank",
+    "shopProductName": "Selank 5mg",
+    "vialMg": 5,
+    "price": 25.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/selank",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 5.0
+   },
+   {
+    "compound": "selank",
+    "shopProductName": "Selank 10mg",
+    "vialMg": 10,
+    "price": 35.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/selank",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 3.5
+   },
+   {
+    "compound": "kpv",
+    "shopProductName": "KPV 10mg",
+    "vialMg": 10,
+    "price": 35.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/kpv",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 3.5
+   },
+   {
+    "compound": "epithalon",
+    "shopProductName": "Epithalon 10mg",
+    "vialMg": 10,
+    "price": 27.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/epithalon",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 2.7
+   },
+   {
+    "compound": "epithalon",
+    "shopProductName": "Epithalon 50mg",
+    "vialMg": 50,
+    "price": 79.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/epithalon",
+    "inStock": false,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26",
+    "pricePerMg": 1.58
+   }
+  ],
+  "subscores": {
+   "labVerification": 5,
+   "fillAccuracy": 7,
+   "panelDepth": 4,
+   "entityTransparency": 2,
+   "dispatchReliability": 5,
+   "valuePerMg": 9
+  },
+  "subscore_reasons": {
+   "labVerification": "Publishes 17 Janoshik task/key pairs in reports.csv plus 3 on-site report images, but all reports are ordered by the manufacturer rather than EverVial, shipped vials may be from another batch, and keys were not portal-verified in this pass.",
+   "fillAccuracy": "Published manufacturer Janoshik results across 9 indexed single-compound COAs span 97.6%-121.6% of label (e.g. CJC-1295 DAC 5mg 4.88 mg, GHK-Cu 100mg 98.51 mg, NAD+ 500mg 607.76 mg); buyer-side lot testing is not performed.",
+   "panelDepth": "Covers measured mg content (all 17 reports) and HPLC purity (12 of 17 reports) only. No endotoxin, sterility, or heavy-metals testing is published.",
+   "entityTransparency": "No registered legal company name, physical address, or phone line is published on-site (email contact only), although EverVial openly discloses this and keeps strictly RUO copy.",
+   "dispatchReliability": "States US-only shipping at $9.95 flat (free from $150 of vials) with orders opening January 31, 2027; checkout payment methods and shipping cutoff are not yet live.",
+   "valuePerMg": "Very competitive published US pricing per mg (e.g. GHK-Cu 100mg $39 / $0.39/mg, BPC-157 10mg $39 / $3.90/mg, NAD+ 1000mg $82 / $0.082/mg) before the 15% LABINDEX partner discount."
+  },
+  "strengths": [
+   "Unusually candid documentation: publishes machine-readable prices.csv and reports.csv (17 Janoshik task/key pairs) and explicitly discloses that reports are manufacturer-ordered rather than shop-run batch tests",
+   "Low published US $/mg prices across 27 catalog compounds (e.g. GHK-Cu 100mg $39, BPC-157 10mg $39, Epithalon 10mg $27) plus 15% off with code LABINDEX",
+   "Strict research-use-only positioning with CAS numbers, sequences, and zero health or dosing claims"
+  ],
+  "weaknesses": [
+   "Does not run its own batch tests; all 17 Janoshik COAs are in the manufacturer name and shipped vials may come from a different batch",
+   "No endotoxin, sterility, or heavy-metals testing published on any report",
+   "No legal company entity name or physical business address published on-site, and store is pre-launch until January 31, 2027"
+  ],
+  "verdict": "EverVial is a pre-launch US research shop opening January 31, 2027 with aggressive $/mg pricing and rare candor: it publishes 17 Janoshik keys in CSV form while openly warning buyers that all COAs come from the manufacturer, may not match the shipped batch, and omit endotoxin, sterility, and heavy-metals screens.",
+  "summary": "Pre-launch US-only research supplier opening January 31, 2027 with 27 catalog compounds, $9.95 US shipping (free over $150), and public CSV datasets for prices and 17 manufacturer-ordered Janoshik reports. No legal entity is listed on-site.",
+  "notes": "Audited 2026-12-26 following direct submission from admin@evervial.com. EverVial confirmed orders open January 31, 2027, US shipping is $9.95 (free from $150 of vials), and that it does not run its own batch tests. Automated requests to janoshik.com/verify/ returned HTTP 403, so report keys are recorded with verifiable=false until checked interactively. Affiliate link https://evervial.com/LABINDEX verified HTTP 302 setting a 90-day cookie and automatic 15% discount.",
+  "sources": [
+   "https://evervial.com/",
+   "https://evervial.com/prices.csv",
+   "https://evervial.com/reports",
+   "https://evervial.com/reports.csv",
+   "https://evervial.com/about",
+   "https://evervial.com/quality",
+   "https://evervial.com/terms",
+   "https://evervial.com/coa/janoshik-coa-bpc-157-10mg.jpg",
+   "https://evervial.com/coa/janoshik-coa-ghk-cu-100mg.jpg",
+   "https://evervial.com/coa/janoshik-coa-nad-plus-500mg.jpg"
+  ],
+  "readAt": "2026-12-26",
+  "overallScore": 2.5,
+  "coaStats": {
+   "opened": 9,
+   "portalVerified": 0,
+   "purityMin": 99.03,
+   "purityMax": 99.95,
+   "purityMedian": 99.67,
+   "fillMinPct": 97.6,
+   "fillMaxPct": 121.6
+  },
+  "panelLabels": [
+   "HPLC purity",
+   "Measured mg"
+  ],
+  "blendProducts": [
+   {
+    "blend": "wolverine",
+    "shopProductName": "BPC-157 and TB-500 blend 10mg (5mg + 5mg)",
+    "totalMg": 10,
+    "composition": {
+     "bpc-157": 5,
+     "tb-500": 5
+    },
+    "price": 52.0,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": false,
+    "url": "https://evervial.com/compounds/bpc-157-tb-500",
+    "readAt": "2026-12-26",
+    "pricePerMg": 5.2
+   },
+   {
+    "blend": "wolverine",
+    "shopProductName": "BPC-157 and TB-500 blend 20mg (10mg + 10mg)",
+    "totalMg": 20,
+    "composition": {
+     "bpc-157": 10,
+     "tb-500": 10
+    },
+    "price": 72.0,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": false,
+    "url": "https://evervial.com/compounds/bpc-157-tb-500",
+    "readAt": "2026-12-26",
+    "pricePerMg": 3.6
+   },
+   {
+    "blend": "cjc-ipamorelin",
+    "shopProductName": "CJC-1295 and Ipamorelin blend 10mg (5mg + 5mg)",
+    "totalMg": 10,
+    "composition": {
+     "cjc-1295": 5,
+     "ipamorelin": 5
+    },
+    "price": 55.0,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": false,
+    "url": "https://evervial.com/compounds/cjc-1295-ipamorelin",
+    "readAt": "2026-12-26",
+    "pricePerMg": 5.5
+   },
+   {
+    "blend": "glow",
+    "shopProductName": "GLOW blend 70mg",
+    "totalMg": 70,
+    "composition": {
+     "ghk-cu": 50,
+     "bpc-157": 10,
+     "tb-500": 10
+    },
+    "price": 72.0,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": false,
+    "url": "https://evervial.com/compounds/glow",
+    "readAt": "2026-12-26",
+    "pricePerMg": 1.029
+   },
+   {
+    "blend": "klow",
+    "shopProductName": "KLOW blend 80mg",
+    "totalMg": 80,
+    "composition": {
+     "ghk-cu": 50,
+     "bpc-157": 10,
+     "tb-500": 10,
+     "kpv": 10
+    },
+    "price": 87.0,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": false,
+    "url": "https://evervial.com/compounds/klow",
+    "readAt": "2026-12-26",
+    "pricePerMg": 1.087
+   }
+  ],
+  "blendReports": [
+   {
+    "blend": "wolverine",
+    "lab": "Janoshik Analytical",
+    "lot": "maker-ordered",
+    "reportId": "#260415 / key 2SZRX41HSYGC",
+    "testDate": "2026-12-18",
+    "purityPercent": null,
+    "labelMg": 20,
+    "measured": 23.01,
+    "url": "https://evervial.com/compounds/bpc-157-tb-500#reports",
+    "verifiable": false,
+    "readAt": "2026-12-26",
+    "note": "Manufacturer-ordered Janoshik report lists BPC-157 12.16 mg + TB-500 (TB4) 10.85 mg (23.01 mg combined)."
+   },
+   {
+    "blend": "cjc-ipamorelin",
+    "lab": "Janoshik Analytical",
+    "lot": "maker-ordered",
+    "reportId": "#260432 / key 6LBB9LMC4W1C",
+    "testDate": "2026-12-17",
+    "purityPercent": null,
+    "labelMg": 10,
+    "measured": 10.67,
+    "url": "https://evervial.com/compounds/cjc-1295-ipamorelin#reports",
+    "verifiable": false,
+    "readAt": "2026-12-26",
+    "note": "Manufacturer-ordered Janoshik report lists Ipamorelin 5.41 mg + CJC-1295 without DAC 5.26 mg (10.67 mg combined)."
+   },
+   {
+    "blend": "glow",
+    "lab": "Janoshik Analytical",
+    "lot": "maker-ordered",
+    "reportId": "#224347 / key VCJ5NI4VRD3S",
+    "testDate": "2026-08-25",
+    "purityPercent": null,
+    "labelMg": 70,
+    "measured": 66.42,
+    "url": "https://evervial.com/compounds/glow#reports",
+    "verifiable": false,
+    "readAt": "2026-12-26",
+    "note": "Manufacturer-ordered Janoshik report lists GHK-Cu 47.84 mg + BPC-157 9.46 mg + TB-500 (TB4) 9.12 mg (66.42 mg combined)."
+   }
+  ],
+  "rank": 37
+ },
+ {
   "slug": "peptides-eu",
   "name": "Peptides EU",
   "shopUrl": "https://www.peptides-eu.net",
@@ -16933,7 +17515,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 37
+  "rank": 38
  },
  {
   "slug": "cenexa-labs",
@@ -17529,7 +18111,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 38
+  "rank": 39
  },
  {
   "slug": "onyx-peptides",
@@ -17858,7 +18440,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 39
+  "rank": 40
  },
  {
   "slug": "biotech-peptides",
@@ -18286,7 +18868,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 40
+  "rank": 41
  },
  {
   "slug": "glacier-aminos",
@@ -18515,7 +19097,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 41
+  "rank": 42
  },
  {
   "slug": "pepup-performance",
@@ -18903,7 +19485,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 42
+  "rank": 43
  },
  {
   "slug": "modern-aminos",
@@ -19163,7 +19745,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 43
+  "rank": 44
  },
  {
   "slug": "biolab-shop",
@@ -19346,7 +19928,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 44
+  "rank": 45
  },
  {
   "slug": "pen-peptide",
@@ -19771,7 +20353,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 45
+  "rank": 46
  },
  {
   "slug": "peptide-pro",
@@ -19852,7 +20434,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 46
+  "rank": 47
  },
  {
   "slug": "nordic-peptides",
@@ -20205,6 +20787,6 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 47
+  "rank": 48
  }
 ]

@@ -33,6 +33,12 @@ const NOTES: Record<string, Partial<Record<Lang, string>>> = {
     fr: '20 % de remise sur toute commande (ou BOGO dès 2 flacons)',
     it: '20% di sconto su qualsiasi ordine (o BOGO su 2+ flaconcini)',
   },
+  '15% OFF vial prices (orders open Jan 31, 2027)': {
+    de: '15 % Rabatt auf Vial-Preise (Bestellstart 31.01.2027)',
+    es: '15 % de descuento en viales (pedidos desde el 31/01/2027)',
+    fr: '15 % de remise sur les flacons (ouverture le 31/01/2027)',
+    it: '15% di sconto sulle fiale (ordini dal 31/01/2027)',
+  },
 };
 
 export function discountNote(lang: Lang, note: string | undefined): string | undefined {

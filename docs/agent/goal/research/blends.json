@@ -1355,6 +1355,89 @@
    "inStock": null,
    "url": "https://getwll.com/products/cjc-1295-5mg-ipamorelin-5mg/",
    "readAt": "2026-12-23"
+  },
+  {
+   "shop": "evervial",
+   "blend": "wolverine",
+   "shopProductName": "BPC-157 and TB-500 blend 10mg (5mg + 5mg)",
+   "totalMg": 10,
+   "composition": {
+    "bpc-157": 5,
+    "tb-500": 5
+   },
+   "price": 52.0,
+   "salePrice": null,
+   "currency": "USD",
+   "inStock": false,
+   "url": "https://evervial.com/compounds/bpc-157-tb-500",
+   "readAt": "2026-12-26"
+  },
+  {
+   "shop": "evervial",
+   "blend": "wolverine",
+   "shopProductName": "BPC-157 and TB-500 blend 20mg (10mg + 10mg)",
+   "totalMg": 20,
+   "composition": {
+    "bpc-157": 10,
+    "tb-500": 10
+   },
+   "price": 72.0,
+   "salePrice": null,
+   "currency": "USD",
+   "inStock": false,
+   "url": "https://evervial.com/compounds/bpc-157-tb-500",
+   "readAt": "2026-12-26"
+  },
+  {
+   "shop": "evervial",
+   "blend": "cjc-ipamorelin",
+   "shopProductName": "CJC-1295 and Ipamorelin blend 10mg (5mg + 5mg)",
+   "totalMg": 10,
+   "composition": {
+    "cjc-1295": 5,
+    "ipamorelin": 5
+   },
+   "price": 55.0,
+   "salePrice": null,
+   "currency": "USD",
+   "inStock": false,
+   "url": "https://evervial.com/compounds/cjc-1295-ipamorelin",
+   "readAt": "2026-12-26"
+  },
+  {
+   "shop": "evervial",
+   "blend": "glow",
+   "shopProductName": "GLOW blend 70mg",
+   "totalMg": 70,
+   "composition": {
+    "ghk-cu": 50,
+    "bpc-157": 10,
+    "tb-500": 10
+   },
+   "price": 72.0,
+   "salePrice": null,
+   "currency": "USD",
+   "inStock": false,
+   "url": "https://evervial.com/compounds/glow",
+   "readAt": "2026-12-26"
+  },
+  {
+   "shop": "evervial",
+   "blend": "klow",
+   "shopProductName": "KLOW blend 80mg",
+   "totalMg": 80,
+   "composition": {
+    "ghk-cu": 50,
+    "bpc-157": 10,
+    "tb-500": 10,
+    "kpv": 10
+   },
+   "price": 87.0,
+   "salePrice": null,
+   "currency": "USD",
+   "inStock": false,
+   "url": "https://evervial.com/compounds/klow",
+   "readAt": "2026-12-26"
   }
  ],
  "reports": [
@@ -1554,6 +1637,51 @@
    "verifiable": true,
    "readAt": "2026-12-23",
    "note": "Freedom Diagnostics reports 5.12 mg Ipamorelin and 5.71 mg CJC-1295 (10.83 mg combined)"
+  },
+  {
+   "shop": "evervial",
+   "blend": "wolverine",
+   "lab": "Janoshik Analytical",
+   "lot": "maker-ordered",
+   "reportId": "#260415 / key 2SZRX41HSYGC",
+   "testDate": "2026-12-18",
+   "purityPercent": null,
+   "labelMg": 20,
+   "measured": 23.01,
+   "url": "https://evervial.com/compounds/bpc-157-tb-500#reports",
+   "verifiable": false,
+   "readAt": "2026-12-26",
+   "note": "Manufacturer-ordered Janoshik report lists BPC-157 12.16 mg + TB-500 (TB4) 10.85 mg (23.01 mg combined)."
+  },
+  {
+   "shop": "evervial",
+   "blend": "cjc-ipamorelin",
+   "lab": "Janoshik Analytical",
+   "lot": "maker-ordered",
+   "reportId": "#260432 / key 6LBB9LMC4W1C",
+   "testDate": "2026-12-17",
+   "purityPercent": null,
+   "labelMg": 10,
+   "measured": 10.67,
+   "url": "https://evervial.com/compounds/cjc-1295-ipamorelin#reports",
+   "verifiable": false,
+   "readAt": "2026-12-26",
+   "note": "Manufacturer-ordered Janoshik report lists Ipamorelin 5.41 mg + CJC-1295 without DAC 5.26 mg (10.67 mg combined)."
+  },
+  {
+   "shop": "evervial",
+   "blend": "glow",
+   "lab": "Janoshik Analytical",
+   "lot": "maker-ordered",
+   "reportId": "#224347 / key VCJ5NI4VRD3S",
+   "testDate": "2026-08-25",
+   "purityPercent": null,
+   "labelMg": 70,
+   "measured": 66.42,
+   "url": "https://evervial.com/compounds/glow#reports",
+   "verifiable": false,
+   "readAt": "2026-12-26",
+   "note": "Manufacturer-ordered Janoshik report lists GHK-Cu 47.84 mg + BPC-157 9.46 mg + TB-500 (TB4) 9.12 mg (66.42 mg combined)."
   }
  ]
 }
