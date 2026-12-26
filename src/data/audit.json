@@ -16436,6 +16436,45 @@
     "url": "https://evervial.com/compounds/tb-500#reports",
     "verifiable": false,
     "reportReadAt": "2026-12-26"
+   },
+   {
+    "compound": "dsip",
+    "shopProductName": "DSIP 5mg (maker-ordered)",
+    "labelMg": 5,
+    "measuredMg": 5.3,
+    "purityPercent": 99.011,
+    "lab": "Janoshik Analytical",
+    "reportId": "#94386 / key K23AKKTEBNYJ",
+    "testDate": "2025-12-19",
+    "url": "https://evervial.com/compounds/dsip#reports",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
+   },
+   {
+    "compound": "5-amino-1mq",
+    "shopProductName": "5-Amino-1MQ 50mg (2-vial avg 46.61 mg; purity not stated; maker-ordered)",
+    "labelMg": 50,
+    "measuredMg": 46.61,
+    "purityPercent": null,
+    "lab": "Janoshik Analytical",
+    "reportId": "#164638 / key TDXAUC5QXNBZ",
+    "testDate": "2026-05-25",
+    "url": "https://evervial.com/compounds/5-amino-1mq#reports",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
+   },
+   {
+    "compound": "cartalax",
+    "shopProductName": "Cartalax 20mg (maker-ordered)",
+    "labelMg": 20,
+    "measuredMg": 20.16,
+    "purityPercent": 99.312,
+    "lab": "Janoshik Analytical",
+    "reportId": "#196366 / key 9K62MUXV5MLE",
+    "testDate": "2026-06-23",
+    "url": "https://evervial.com/compounds/cartalax#reports",
+    "verifiable": false,
+    "reportReadAt": "2026-12-26"
    }
   ],
   "panels": {
@@ -16698,6 +16737,97 @@
     "priceReadAt": "2026-12-26",
     "stockReadAt": "2026-12-26",
     "pricePerMg": 1.58
+   },
+   {
+    "compound": "dsip",
+    "shopProductName": "DSIP 5mg",
+    "vialMg": 5,
+    "price": 30.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/dsip",
+    "inStock": false,
+    "pricePerMg": 6.0,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26"
+   },
+   {
+    "compound": "dsip",
+    "shopProductName": "DSIP 10mg",
+    "vialMg": 10,
+    "price": 45.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/dsip",
+    "inStock": false,
+    "pricePerMg": 4.5,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26"
+   },
+   {
+    "compound": "5-amino-1mq",
+    "shopProductName": "5-Amino-1MQ 10mg",
+    "vialMg": 10,
+    "price": 45.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/5-amino-1mq",
+    "inStock": false,
+    "pricePerMg": 4.5,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26"
+   },
+   {
+    "compound": "5-amino-1mq",
+    "shopProductName": "5-Amino-1MQ 50mg",
+    "vialMg": 50,
+    "price": 69.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/5-amino-1mq",
+    "inStock": false,
+    "pricePerMg": 1.38,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26"
+   },
+   {
+    "compound": "ll-37",
+    "shopProductName": "LL-37 5mg",
+    "vialMg": 5,
+    "price": 45.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/ll-37",
+    "inStock": false,
+    "pricePerMg": 9.0,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26"
+   },
+   {
+    "compound": "pinealon",
+    "shopProductName": "Pinealon 10mg",
+    "vialMg": 10,
+    "price": 35.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/pinealon",
+    "inStock": false,
+    "pricePerMg": 3.5,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26"
+   },
+   {
+    "compound": "cartalax",
+    "shopProductName": "Cartalax 20mg",
+    "vialMg": 20,
+    "price": 59.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://evervial.com/compounds/cartalax",
+    "inStock": false,
+    "pricePerMg": 2.95,
+    "priceReadAt": "2026-12-26",
+    "stockReadAt": "2026-12-26"
    }
   ],
   "subscores": {
@@ -16744,12 +16874,12 @@
   "readAt": "2026-12-26",
   "overallScore": 2.5,
   "coaStats": {
-   "opened": 9,
+   "opened": 12,
    "portalVerified": 0,
-   "purityMin": 99.03,
+   "purityMin": 99.011,
    "purityMax": 99.95,
-   "purityMedian": 99.67,
-   "fillMinPct": 97.6,
+   "purityMedian": 99.46,
+   "fillMinPct": 93.2,
    "fillMaxPct": 121.6
   },
   "panelLabels": [

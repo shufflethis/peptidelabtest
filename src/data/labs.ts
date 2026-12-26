@@ -112,6 +112,75 @@ export const RESEARCH_ARTICLES: ResearchArticle[] = [
     ],
     data: 'peptide-sciences',
   },
+  {
+    slug: 'hplc-chromatogram-peak-integration-and-salt-weight',
+    title: 'HPLC Chromatograms, Peak Integration & Salt Weight: Why 99% Purity Is Not Enough',
+    h1: 'Why a 99% purity number is not enough without the chromatogram and salt check',
+    category: 'Lab reports',
+    publishedDate: '2026-12-26',
+    excerpt: 'A printed purity percentage depends on how peaks are integrated on the HPLC trace and ignores counter-ion salt weight (acetate or TFA) and moisture. Here is what to check on every chromatogram.',
+    keyPoints: [
+      'HPLC purity is calculated as the area of the main peak divided by the total integrated area of all counted peaks.',
+      'Excluding minor impurity peaks or zooming past early/late elution windows can make an average batch look above 99%.',
+      'Counter-ion salts (acetate or TFA) and residual moisture add powder mass that HPLC area percentage does not measure; only net-content mg assay tells you how much active peptide is in the vial.',
+    ],
+    sections: [
+      {
+        heading: 'How HPLC peak integration works',
+        body: [
+          'In reversed-phase HPLC, dissolved material passes through a packed column so different molecules exit at different retention times. The detector draws a peak for each UV-absorbing substance.',
+          'The headline purity figure is the area under the main compound peak divided by the sum of all integrated peaks. If small side peaks are left out of the integration table, the reported percentage rises even though the physical sample did not change.',
+        ],
+      },
+      {
+        heading: 'Why counter-ion salt weight matters',
+        body: [
+          'Most lyophilized peptides are isolated as acetate or trifluoroacetate (TFA) salts, plus trace moisture and excipients such as mannitol. Those non-peptide components add weight to the dry plug without showing up as impurities on a standard UV chromatogram.',
+          'That is why two vials both claiming 99% HPLC purity can deliver very different amounts of active peptide. Always check for an explicit measured mg (net peptide content) line alongside the chromatogram.',
+        ],
+      },
+      {
+        heading: 'Three checks before trusting a high-purity claim',
+        body: [
+          '1. Look for the actual HPLC chromatogram and peak table, not just a single typed percentage.',
+          '2. Verify a mass-spectrometry identity confirmation (LC-MS or ESI-MS) matching the compound molecular weight.',
+          '3. Confirm measured net content in mg and verify the report directly on the issuing laboratory portal.',
+        ],
+      },
+    ],
+    data: 'purity-vs-fill',
+  },
+  {
+    slug: 'manufacturer-coa-vs-batch-coa-verification',
+    title: 'Manufacturer COAs vs. Shop Batch COAs & NFC Vial Verification (2026 Guide)',
+    h1: 'Manufacturer COAs vs. shop batch COAs and NFC vial tags: chain-of-custody guide',
+    category: 'Lab reports',
+    publishedDate: '2026-12-26',
+    excerpt: 'Not every lab report on a vendor website tests the exact lot sitting in stock. Learn the difference between manufacturer-ordered COAs, shop-commissioned batch reports, and per-vial NFC/QR lot verification.',
+    keyPoints: [
+      'A manufacturer-ordered COA tests a sample sent by the upstream maker and may not come from the exact batch shipped to buyers.',
+      'A shop-commissioned batch COA names the retail vendor as client, lists a matching lot identifier, and resolves directly on the testing lab portal.',
+      'Per-vial NFC tags and QR codes link a physical vial to a lot record, but real verification still depends on matching that lot against an independent laboratory portal.',
+    ],
+    sections: [
+      {
+        heading: 'Three levels of COA chain-of-custody',
+        body: [
+          'Level 1 (Manufacturer COA): The upstream factory sends a sample to a lab and shares the certificate with resellers. Even when the Janoshik or HPLC report itself is genuine, the vial shipped weeks later may come from a different production batch.',
+          'Level 2 (Shop-Commissioned Batch COA): The vendor pulls vials from its own finished inventory, submits them under its own client name with a printed lot number, and publishes a lab-portal lookup key.',
+          'Level 3 (Lot-Matched Vial Tag + Lab Portal): The physical vial carries a lot code, QR code, or NFC tag tying it to a public COA archive whose PDF matches the independent laboratory portal record byte-for-byte.',
+        ],
+      },
+      {
+        heading: 'What NFC and QR vial tags can and cannot prove',
+        body: [
+          'An NFC tap or QR scan makes it faster to check whether a vial lot matches the shop archive and deters casual relabeling. However, the tag still points to a page controlled by the shop.',
+          'To turn a claim into independent evidence, take the task number, accession code, or verification key from that certificate and confirm it directly on the issuing lab domain (such as Janoshik, Freedom Diagnostics, or Liquilabs).',
+        ],
+      },
+    ],
+    data: 'verify',
+  },
 ];
 
 export function getArticleBySlug(slug: string): ResearchArticle | undefined {

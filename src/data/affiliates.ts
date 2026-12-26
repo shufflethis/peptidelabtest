@@ -146,11 +146,15 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'forge-performance-co': {
     slug: 'forge-performance-co',
     baseUrl: 'https://forgeperformanceco.com/',
-    // LABINDEX (10% for readers) has been offered, not issued. Await account setup, the tracking link and reviewed terms.
-    affiliateUrl: '',
-    isApproved: false,
+    // Confirmed live 2026-12-26 by email (info@forgeperformanceco.com, active since Nov 29, 2026):
+    // link https://www.forgeperformanceco.com/ref/55/, reader code LABINDEX (10% off), commission on every order.
+    affiliateUrl: 'https://www.forgeperformanceco.com/ref/55/',
+    isApproved: true,
     hasProgram: true,
     network: 'In-House',
+    promoCode: 'LABINDEX',
+    discountPercent: 10,
+    discountNote: '10% OFF at checkout',
     codeOnlyOnVendorPage: true,
   },
   'onyx-peptides': {
