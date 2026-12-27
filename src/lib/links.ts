@@ -24,8 +24,8 @@ export function compoundExtras(lang: Lang, compound: string, opts: { sizes?: boo
   return out;
 }
 
-/** Hub links (compare hub, blends hub, shop-vs-shop hub, price index, code names). */
-export function hubs(lang: Lang, keys: ('compare' | 'blends' | 'shopPairs' | 'priceIndex' | 'codeNames' | 'calculator')[]): Rel[] {
+/** Hub links (compare hub, blends hub, shop-vs-shop hub, price index, code names, discount codes, vendors). */
+export function hubs(lang: Lang, keys: ('compare' | 'blends' | 'shopPairs' | 'priceIndex' | 'codeNames' | 'calculator' | 'discountCodes' | 'vendors')[]): Rel[] {
   const L = (p: string) => lp(lang, p);
   const m: Record<string, Rel> = {
     compare: { href: L('/compare/'), label: t(lang, 'lnk.compareHub') },
@@ -34,6 +34,8 @@ export function hubs(lang: Lang, keys: ('compare' | 'blends' | 'shopPairs' | 'pr
     priceIndex: { href: L('/price-index/'), label: t(lang, 'lnk.priceIndex') },
     codeNames: { href: L('/code-names/'), label: t(lang, 'lnk.codeNamesHub') },
     calculator: { href: L('/calculator/'), label: t(lang, 'lnk.calcHub') },
+    discountCodes: { href: L('/discount-codes/'), label: t(lang, 'footer.codes') },
+    vendors: { href: L('/vendors/'), label: t(lang, 'nav.shops') },
   };
   return keys.map((k) => m[k]);
 }

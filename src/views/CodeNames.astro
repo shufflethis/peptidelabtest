@@ -5,13 +5,20 @@ import PageHero from '../components/PageHero.astro';
 import FAQ from '../components/FAQ.astro';
 import RelatedLinks from '../components/RelatedLinks.astro';
 import Disclosure from '../components/Disclosure.astro';
-import { compoundShort, faqSchema, CHECKED_ISO, YEAR } from '../lib/site';
+import { compoundShort, faqSchema, CHECKED_ISO, YEAR, PRICE_COMPOUNDS } from '../lib/site';
+import { COMPOUNDS } from '../data/compounds';
 import { CODE_NAMES } from '../lib/m4';
 import { FDA_CODE_NAMES, REG_SOURCES } from '../data/regSources';
 import { t, tt, td, lp, fmtDate, listJoin, type Lang } from '../i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const L = (p: string) => lp(lang, p);
+const compPriceOrGuide = (c: string) =>
+  PRICE_COMPOUNDS.includes(c)
+    ? L(`/prices/${c}/`)
+    : COMPOUNDS.some((x) => x.slug === c)
+      ? L(`/compounds/${c}/`)
+      : L('/compounds/');
 const date = fmtDate(lang, CHECKED_ISO);
 const by = (c: string) => CODE_NAMES.filter((r) => r.compound === c);
 const comps = Array.from(new Set(CODE_NAMES.map((r) => r.compound)));
@@ -37,7 +44,7 @@ const fdaSrc = Array.from(new Set(FDA_CODE_NAMES.map((f) => f.source))).map((id)
                   <td class="font-semibold text-slate-900 min-w-[8rem]">{r.code}</td>
                   <td class="min-w-[10rem]">{r.shops.map((s, i) => <>{i > 0 && ', '}<a href={L(`/vendors/${s.slug}/`)} class="text-link">{s.name}</a></>)}</td>
                   <td class="min-w-[10rem] text-slate-700">{r.examples.join(' · ')}</td>
-                  <td><a href={L(`/prices/${c}/`)} class="text-link">{t(lang, 'cn.priceLink', { c: compoundShort(c) })}</a></td>
+                  <td><a href={compPriceOrGuide(c)} class="text-link">{t(lang, 'cn.priceLink', { c: compoundShort(c) })}</a></td>
                 </tr>
               ))}
             </tbody>
@@ -46,7 +53,7 @@ const fdaSrc = Array.from(new Set(FDA_CODE_NAMES.map((f) => f.source))).map((id)
       </section>
     ))}
 {/* M5chart */}
-    <BarList title={t(lang, 'm5.codeTitle')} rows={[...CODE_NAMES].sort((a, b) => b.shops.length - a.shops.length).map((r) => ({ label: r.code, sub: compoundShort(r.compound), value: r.shops.length, display: t(lang, 'm5.bothDisplay', { n: r.shops.length }), accent: true, href: L(`/prices/${r.compound}/`) }))} />
+    <BarList title={t(lang, 'm5.codeTitle')} rows={[...CODE_NAMES].sort((a, b) => b.shops.length - a.shops.length).map((r) => ({ label: r.code, sub: compoundShort(r.compound), value: r.shops.length, display: t(lang, 'm5.bothDisplay', { n: r.shops.length }), accent: true, href: compPriceOrGuide(r.compound) }))} />
     <section class="prose-read" id="fda">
       <h2 class="!mt-0">{t(lang, 'cn.fdaH')}</h2>
       <p>{t(lang, 'cn.fdaP', V)}</p>
@@ -57,7 +64,7 @@ const fdaSrc = Array.from(new Set(FDA_CODE_NAMES.map((f) => f.source))).map((id)
     </section>
     <FAQ items={faqs} />
     <RelatedLinks links={[
-      ...comps.map((c) => ({ href: L(`/prices/${c}/`), label: t(lang, 'cn.priceLink', { c: compoundShort(c) }) })),
+      ...comps.map((c) => ({ href: compPriceOrGuide(c), label: t(lang, 'cn.priceLink', { c: compoundShort(c) }) })),
       { href: L('/compare/retatrutide-vs-tirzepatide-vs-semaglutide/'), label: 'Retatrutide vs Tirzepatide vs Semaglutide' },
       { href: L('/can-you-buy-retatrutide-in-the-usa/'), label: t(lang, 'ret.crumb') },
       { href: L('/how-to-tell-if-a-peptide-vendor-is-legit/'), label: t(lang, 'lg.crumb') },

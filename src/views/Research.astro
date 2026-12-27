@@ -6,7 +6,7 @@ import Icon from '../components/Icon.astro';
 import { RESEARCH_ARTICLES } from '../data/labs';
 import { BATCH_RECORDS } from '../data/batches';
 import { VENDORS } from '../data/vendors';
-import { LABS_IN_DATA, reportsByLab, TOTALS, CHECKED_ISO, SITE_URL, abs, compoundShort } from '../lib/site';
+import { LABS_IN_DATA, PARTNERS, reportsByLab, TOTALS, CHECKED_ISO, SITE_URL, abs, compoundShort } from '../lib/site';
 import { getLabGuide } from '../data/labGuides';
 import { t, tn, lp, fmtDate, type Lang } from '../i18n';
 import { locArticle, locLabGuide } from '../i18n/data';
@@ -26,6 +26,40 @@ const article = {
 };
 const desc = a.excerpt.length <= 155 ? a.excerpt : `${a.excerpt.slice(0, 150).replace(/\s+\S*$/, '')} …`;
 const title = a.title.length <= 60 ? a.title : a.h1.slice(0, 60);
+const topAuditedPartners = PARTNERS.filter((v) => v.coaStats.opened > 0).slice(0, 6);
+const partnerBoxCopy: Record<Lang, { h: string; sub: string; allShops: string; allCodes: string }> = {
+  en: {
+    h: 'COA-Audited Partner Vendors',
+    sub: 'Highest-scoring research peptide suppliers with opened third-party lab reports and verified reader codes.',
+    allShops: 'View all audited vendors',
+    allCodes: 'Active partner discount codes',
+  },
+  de: {
+    h: 'COA-geprüfte Partner-Anbieter',
+    sub: 'Bestbewertete Anbieter mit geöffneten Drittlabor-Analysen und geprüften Leser-Rabattcodes.',
+    allShops: 'Alle geprüften Anbieter ansehen',
+    allCodes: 'Aktive Partner-Rabattcodes',
+  },
+  es: {
+    h: 'Proveedores socios auditados con COA',
+    sub: 'Proveedores mejor valorados con informes de laboratorio verificados y códigos de descuento activos.',
+    allShops: 'Ver todos los proveedores',
+    allCodes: 'Códigos de descuento activos',
+  },
+  fr: {
+    h: 'Fournisseurs partenaires audités (COA)',
+    sub: 'Fournisseurs les mieux notés avec rapports de laboratoire vérifiés et codes de réduction actifs.',
+    allShops: 'Voir tous les fournisseurs',
+    allCodes: 'Codes de réduction actifs',
+  },
+  it: {
+    h: 'Fornitori partner verificati con COA',
+    sub: 'Fornitori più apprezzati con certificati di laboratorio aperti e codici sconto attivi.',
+    allShops: 'Vedi tutti i fornitori',
+    allCodes: 'Codici sconto attivi',
+  },
+};
+const pb = partnerBoxCopy[lang];
 ---
 <BaseLayout lang={lang} title={title} description={desc} crumbs={crumbs} jsonLd={article} ogType="article">
   <PageHero crumbs={crumbs} title={a.h1} eyebrow={a.category} intro={a.excerpt} />
@@ -63,9 +97,36 @@ const title = a.title.length <= 60 ? a.title : a.h1.slice(0, 60);
       ))}
       {a.data === 'peptide-sciences' && <p><a href={L('/vendors/peptide-sciences/')}>{t(lang, 'r.psLink')}</a>.</p>}
     </article>
+    <section class="rounded-2xl border border-slate-200 bg-slate-50/80 p-5 sm:p-6 space-y-4">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div class="max-w-2xl">
+          <h2 class="h3">{pb.h}</h2>
+          <p class="mt-1 text-sm text-slate-700">{pb.sub}</p>
+        </div>
+        <div class="flex flex-wrap gap-3 text-sm font-semibold">
+          <a href={L('/vendors/')} class="text-link">{pb.allShops}</a>
+          <a href={L('/discount-codes/')} class="text-link">{pb.allCodes}</a>
+        </div>
+      </div>
+      <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {topAuditedPartners.map((v) => (
+          <li>
+            <a href={L(`/vendors/${v.slug}/`)} class="card card-hover block p-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-slate-900">{v.name}</span>
+                <span class="font-mono text-xs font-semibold text-teal-800">{v.overallScore.toFixed(1)}/5</span>
+              </div>
+              <p class="mt-1 text-xs text-slate-600">{v.region} · {tn(lang, 'common.reportsOpened', v.coaStats.opened)}</p>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
     <p class="text-sm text-slate-600">{t(lang, 'r.published', { pub: fmtDate(lang, a.publishedDate), date })}</p>
     <RelatedLinks links={[
       ...RESEARCH_ARTICLES.filter((x) => x.slug !== a.slug).map((x) => locArticle(lang, x)).map((x) => ({ href: L(`/research/${x.slug}/`), label: x.h1, sub: x.category })),
+      { href: L('/vendors/'), label: t(lang, 'nav.shops') },
+      { href: L('/discount-codes/'), label: t(lang, 'footer.codes') },
       { href: L('/batch-tracker/'), label: t(lang, 'footer.reportsOpened') },
       { href: L('/labs/'), label: t(lang, 'footer.labs') },
     ]} />

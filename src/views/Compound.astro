@@ -49,10 +49,18 @@ const faqs = [
   { q: t(lang, 'cmp.fq4', V), a: c.analyticalNotes },
 ];
 const fillRows = reps.map((r) => ({ label: `${r.vendor.name}${r.report.labelMg ? ` ${F.mg(r.report.labelMg)}` : ''}`, sub: r.report.lab, labelMg: r.report.labelMg, measuredMg: r.report.measuredMg, verified: r.report.verifiable }));
+const coaVendors = Array.from(new Map(reps.map((r) => [r.vendor.slug, r.vendor])).values()).sort((a, b) => b.overallScore - a.overallScore);
+const rawCompound = COMPOUNDS.find((x) => x.slug === slug)!;
+const peerCompounds = COMPOUNDS.filter((x) => x.slug !== c.slug && x.category === rawCompound.category);
+const fallbackPeers = peerCompounds.length >= 3
+  ? peerCompounds
+  : [...peerCompounds, ...COMPOUNDS.filter((x) => x.slug !== c.slug && !peerCompounds.some((p) => p.slug === x.slug) && ['epitalon', 'mots-c', 'ss-31', 'nad-plus', 'ghk-cu', 'bpc-157', 'kpv'].includes(x.slug))];
+const peerLinks = fallbackPeers.slice(0, 4).map((x) => ({ href: L(`/compounds/${x.slug}/`), label: compoundShort(x.slug), sub: locCompound(lang, x).category }));
 const related = [
   ...(hasPrices ? [{ href: L(`/prices/${c.slug}/`), label: t(lang, 'pi.itemName', { c: short }), sub: tn(lang, 'common.shops', shops.length) }] : []),
   ...sizePagesFor(c.slug).map((s) => ({ href: L(`/prices/${c.slug}/${s.size}mg/`), label: t(lang, 'pc.relSize', { c: short, mg: F.mg(s.size) }), sub: tn(lang, 'common.shops', s.shops) })),
   ...compoundPairsFor(c.slug).map(([a, b]) => ({ href: L(`/compare/${pairSlug(a, b)}/`), label: `${compoundShort(a)} vs ${compoundShort(b)}`, sub: t(lang, 'cmp.relPair') })),
+  ...peerLinks,
   ...Array.from(new Set(reps.map((r) => labKeyOf(r.report.lab)?.slug).filter(Boolean) as string[])).slice(0, 3).map((s) => ({ href: L(`/labs/${s}/`), label: t(lang, 'v.relLab', { lab: labKeyOf(reps.find((r) => labKeyOf(r.report.lab)?.slug === s)!.report.lab)!.name }), sub: t(lang, 'v.relLabSub') })),
 ];
 ---
@@ -97,11 +105,17 @@ const related = [
     <section class="space-y-4">
       <h2 class="h2">{t(lang, 'cmp.coverageH')}</h2>
       <p class="text-slate-700 max-w-[70ch]">{reps.length ? t(lang, 'cmp.coverageP', V) : t(lang, 'pc.fa3none', V)}</p>
+      {coaVendors.length > 0 && (
+        <p class="text-sm text-slate-700 max-w-[75ch]">
+          <strong class="text-slate-900">{t(lang, 'nav.shops')}:</strong>{' '}
+          {coaVendors.map((v, i) => <>{i > 0 && ', '}<a href={L(`/vendors/${v.slug}/`)} class="text-link">{v.name}</a></>)}
+        </p>
+      )}
       <FillChart rows={fillRows} title={t(lang, 'pc.chartTitle', V)} />
     </section>
 
     <FAQ items={faqs} />
-    <RelatedLinks links={uniqRel([...related, ...compoundExtras(lang, c.slug), ...hubs(lang, ['compare'])])} />
+    <RelatedLinks links={uniqRel([...related, ...compoundExtras(lang, c.slug), ...hubs(lang, ['compare', 'discountCodes', 'vendors'])])} />
     {hasPrices && <Disclosure compact />}
     <p class="text-sm text-slate-600 max-w-[75ch]">{t(lang, 'cmp.ruo')}</p>
   </div>
