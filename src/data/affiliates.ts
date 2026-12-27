@@ -438,12 +438,16 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'proton-supply': {
     slug: 'proton-supply',
     baseUrl: 'https://protonsupply.com/',
-    // Audited 2026-12-27 following inbound submission from hello@protonsupply.com; operator offered to issue a reader code once review is live.
-    affiliateUrl: 'https://protonsupply.com/',
-    isApproved: false,
+    // Approved 2026-12-27 by email (hello@protonsupply.com): tracking link + code LABINDEX (25% off first order),
+    // 10% commission on paid product total (excl. shipping), monthly email reporting.
+    affiliateUrl: 'https://protonsupply.com/?utm_source=peptidelabindex&utm_medium=listing',
+    isApproved: true,
     hasProgram: true,
     network: 'In-House',
-    codeOnlyOnVendorPage: true,
+    promoCode: 'LABINDEX',
+    discountPercent: 25,
+    discountNote: '25% OFF first order',
+    codeOnlyOnVendorPage: false,
   },
 };
 

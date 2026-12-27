@@ -16745,7 +16745,7 @@
     "reportReadAt": "2026-12-27"
    },
    {
-    "compound": "cjc-1295",
+    "compound": "cjc-1295-dac",
     "shopProductName": "CJC-1295 with DAC 5mg (maker-ordered)",
     "labelMg": 5,
     "measuredMg": 4.88,
@@ -16874,7 +16874,7 @@
    "not published"
   ],
   "freeShippingThreshold": "$150 (US flat shipping $9.95 below $150)",
-  "dispatchInfo": "Pre-launch US-only store opening January 31, 2027. US delivery is $9.95 flat and free from $150 of vials; dispatch cutoff and payment methods are not yet published.",
+  "dispatchInfo": "Pre-launch US-only store opening January 31, 2027. US delivery is $9.95 flat and free from $150 of vials; evervial.com/shipping-and-returns states orders leave within 2 business days (Mon-Fri), with courier and payment details to follow.",
   "products": [
    {
     "compound": "bpc-157",
@@ -17225,7 +17225,7 @@
   },
   "subscore_reasons": {
    "labVerification": "All 17 Janoshik links resolve directly on verify.janoshik.com (spot-verified under manufacturer client zztai Peptide Ltd, batch unknown), but reports are ordered by the manufacturer rather than EverVial and shipped vials may be from another batch.",
-   "fillAccuracy": "Published manufacturer Janoshik results across 9 indexed single-compound COAs span 97.6%-121.6% of label (e.g. CJC-1295 DAC 5mg 4.88 mg, GHK-Cu 100mg 98.51 mg, NAD+ 500mg 607.76 mg); buyer-side lot testing is not performed.",
+   "fillAccuracy": "Published manufacturer Janoshik results across 12 indexed single-compound COAs span 93.2%-121.6% of label (lowest: 5-Amino-1MQ 50mg at 46.61 mg / 93.2%; CJC-1295 DAC 5mg 4.88 mg; GHK-Cu 100mg 98.51 mg; NAD+ 500mg 607.76 mg); buyer-side lot testing is not performed.",
    "panelDepth": "Covers measured mg content (all 17 reports) and HPLC purity (12 of 17 reports) only. No endotoxin, sterility, or heavy-metals testing is published.",
    "entityTransparency": "No registered legal company name, physical address, or phone line is published on-site (email contact only), although EverVial openly discloses this and keeps strictly RUO copy.",
    "dispatchReliability": "States US-only shipping at $9.95 flat (free from $150 of vials) with orders opening January 31, 2027; checkout payment methods and shipping cutoff are not yet live.",
@@ -17255,7 +17255,8 @@
    "https://evervial.com/terms",
    "https://evervial.com/coa/janoshik-coa-bpc-157-10mg.jpg",
    "https://evervial.com/coa/janoshik-coa-ghk-cu-100mg.jpg",
-   "https://evervial.com/coa/janoshik-coa-nad-plus-500mg.jpg"
+   "https://evervial.com/coa/janoshik-coa-nad-plus-500mg.jpg",
+   "https://evervial.com/shipping-and-returns"
   ],
   "readAt": "2026-12-27",
   "overallScore": 2.5,

@@ -39,6 +39,12 @@ const NOTES: Record<string, Partial<Record<Lang, string>>> = {
     fr: '15 % de remise sur les flacons (ouverture le 31/01/2027)',
     it: '15% di sconto sulle fiale (ordini dal 31/01/2027)',
   },
+  '25% OFF first order': {
+    de: '25 % Rabatt auf die erste Bestellung',
+    es: '25 % de descuento en el primer pedido',
+    fr: '25 % de remise sur la première commande',
+    it: '25% di sconto sul primo ordine',
+  },
 };
 
 export function discountNote(lang: Lang, note: string | undefined): string | undefined {
