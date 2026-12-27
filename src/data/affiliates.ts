@@ -435,6 +435,16 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     discountNote: '15% OFF vial prices (orders open Jan 31, 2027)',
     codeOnlyOnVendorPage: false,
   },
+  'proton-supply': {
+    slug: 'proton-supply',
+    baseUrl: 'https://protonsupply.com/',
+    // Audited 2026-12-27 following inbound submission from hello@protonsupply.com; operator offered to issue a reader code once review is live.
+    affiliateUrl: 'https://protonsupply.com/',
+    isApproved: false,
+    hasProgram: true,
+    network: 'In-House',
+    codeOnlyOnVendorPage: true,
+  },
 };
 
 export function resolveVendorLink(slug: string): {

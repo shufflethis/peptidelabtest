@@ -104,6 +104,34 @@ export const SEASONAL_PROMOS: SeasonalPromo[] = [
       },
     },
   },
+  {
+    id: 'realpeptides-newyear-2027',
+    slug: 'real-peptides',
+    brand: 'Real Peptides',
+    startsAt: '2026-12-26T00:00:00Z',
+    endsAt: '2027-01-02T05:59:59Z',
+    ctaUrl: 'https://www.realpeptides.co/ref/peptidelabtest',
+    isSponsored: true,
+    scopes: ['banner', 'deals', 'review'],
+    copy: {
+      en: {
+        badge: "Early New Year Sale · Through Jan 1, 2027",
+        headline: 'Real Peptides Early New Year Sale: Up to 70% Off Sitewide',
+        summary:
+          'Official early New Year sale active through January 1, 2027: up to 70% off sitewide with discounts automatically applied at checkout (no promo code needed). Strictly Research Use Only (RUO).',
+        windowLabel: 'Through Jan 1',
+        ctaLabel: 'Open Real Peptides Sale',
+      },
+      de: {
+        badge: 'Neujahrs-Sale · Bis 01.01.2027',
+        headline: 'Real Peptides Neujahrs-Sale: Bis zu 70 % Rabatt im Shop',
+        summary:
+          'Offizieller frueher Neujahrs-Sale bis 01.01.2027: bis zu 70 % Rabatt auf ausgewaehlte Produkte, automatisch im Checkout abgezogen (kein Gutscheincode noetig). Strikt nur Forschungszwecke (RUO).',
+        windowLabel: 'Bis 01.01.',
+        ctaLabel: 'Zum Real Peptides Sale',
+      },
+    },
+  },
 ];
 
 export function promoText(promo: SeasonalPromo, lang: Lang): SeasonalPromoText {
