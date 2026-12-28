@@ -754,18 +754,18 @@
     },
     "gated": {
       "title": [
-        "{name} peptidi: stato, siti e cosa abbiamo verificato",
-        "{name} peptidi: verifica dello stato"
+        "{name} Stato 2026: Verifica email istituzionale e alternative verificate",
+        "{name} Peptidi: Stato e alternative"
       ],
       "description": [
-        "{name} peptidi verificato il {date}: il catalogo appare solo dopo una verifica ricercatore (data di nascita e dichiarazione) e {sitesUse}. Cosa abbiamo potuto verificare e cosa no.",
-        "{name} peptidi: verifica ricercatore prima del catalogo e {sitesN} con il nome, verificato il {date}."
+        "Stato di {name} aggiornato al {date}: email ai clienti annuncia la verifica con email istituzionale solo per laboratori accreditati. Alternative USA verificate con COA pubblici.",
+        "Stato di {name} {date}: verifica istituzionale annunciata e {sitesN} che usano il nome."
       ],
-      "h1": "{name} peptidi: stato e cosa abbiamo potuto verificare",
-      "answer": "{name} mostra il catalogo solo dopo una verifica ricercatore che chiede la data di nascita e una dichiarazione di uso per ricerca. Non compiliamo moduli, quindi non abbiamo potuto leggere prezzi né referti e non abbiamo valutato il negozio. {sitesUse}. Verificato il {date}.",
-      "fa1": "I siti erano online alla verifica del {date}; il catalogo è dietro una verifica ricercatore, quindi non abbiamo visto disponibilità né prezzi.",
-      "fa2": "Abbiamo trovato {sitesN} con il nome. Dalle pagine leggibili non abbiamo potuto confermare quale sia l'originale.",
-      "fa3": "No. Senza accesso a catalogo e referti non abbiamo potuto valutarlo; non fa parte della nostra verifica di {shops} negozi."
+      "h1": "{name} stato 2026: verifica email istituzionale e alternative",
+      "answer": "Il 28 dicembre 2026 {name} ha comunicato ai clienti l'introduzione nelle prossime settimane della verifica tramite email istituzionale riservata ai laboratori accreditati, aggiungendo di non poter garantire la continuità operativa attuale. {sitesUse}. Aggiornato al {date}.",
+      "fa1": "Il 28 dicembre 2026 Amino Club ha annunciato la verifica tramite email istituzionale per soli laboratori accreditati e di non poter garantire il mantenimento dell'operatività attuale.",
+      "fa2": "Abbiamo rilevato {sitesN} con questo nome (aminoclub.com e aminoclub.org). L'avviso del 28/12/2026 è arrivato da marketing.aminoclub.com (Elmwood Park, NJ).",
+      "fa3": "No. Senza accesso pubblico a catalogo e certificati non abbiamo assegnato un punteggio ad Amino Club; le alternative USA verificate sono elencate sopra."
     },
     "unclear": {
       "title": [

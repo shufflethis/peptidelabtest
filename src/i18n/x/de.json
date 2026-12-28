@@ -754,18 +754,18 @@
     },
     "gated": {
       "title": [
-        "{name} Peptide: Status, Websites & was wir prüften",
-        "{name} Peptide: Status-Check"
+        "{name} Status 2026: Institutionelle E-Mail-Prüfung & geprüfte Alternativen",
+        "{name} Peptide: Status-Check & Alternativen"
       ],
       "description": [
-        "{name} Peptide, geprüft am {date}: Der Katalog erscheint erst nach einer Forscher-Abfrage (Geburtsdatum und Erklärung), und {sitesUse}. Was wir prüfen konnten und was nicht.",
-        "{name} Peptide: Forscher-Abfrage vor dem Katalog und {sitesN} mit dem Namen, geprüft am {date}."
+        "{name} Status aktualisiert am {date}: Kunden-E-Mail kündigt Verifizierung per institutioneller Labor-E-Mail für akkreditierte Labore an. Geprüfte US-Alternativen mit offenen COAs.",
+        "{name} Status {date}: Institutionelle E-Mail-Prüfung angekündigt, {sitesN} mit diesem Namen."
       ],
-      "h1": "{name} Peptide: Status und was wir prüfen konnten",
-      "answer": "{name} zeigt den Katalog erst nach einer Forscher-Abfrage mit Geburtsdatum und Erklärung zum Forschungszweck. Wir füllen keine Formulare aus, konnten daher weder Preise noch Laborberichte lesen und haben den Shop nicht bewertet. {sitesUse}. Geprüft am {date}.",
-      "fa1": "Die Websites waren bei unserer Prüfung am {date} online; der Katalog liegt hinter einer Forscher-Abfrage, daher konnten wir weder Bestand noch Preise sehen.",
-      "fa2": "Wir fanden {sitesN} mit dem Namen. Anhand der lesbaren Seiten konnten wir nicht bestätigen, welche das Original ist.",
-      "fa3": "Nein. Ohne Zugang zu Katalog und Berichten konnten wir den Shop nicht bewerten; er ist nicht Teil unseres Tests von {shops} Shops."
+      "h1": "{name} Status 2026: Institutionelle E-Mail-Prüfung & Alternativen",
+      "answer": "Am 28. Dezember 2026 informierte {name} Kunden per E-Mail, dass in den kommenden Wochen eine Verifizierung über institutionelle E-Mail-Adressen für akkreditierte Labore eingeführt wird und nicht garantiert werden kann, wie bisher weiterzubetreiben. Zuvor lag der Katalog hinter einer Forscher-Abfrage. {sitesUse}. Stand {date}.",
+      "fa1": "Am 28. Dezember 2026 kündigte Amino Club an, Käufe in den kommenden Wochen per institutioneller E-Mail auf akkreditierte Labore zu beschränken und den bisherigen Betrieb nicht garantieren zu können.",
+      "fa2": "Wir fanden {sitesN} mit diesem Namen (aminoclub.com und aminoclub.org). Das Compliance-Update vom 28.12.2026 kam von marketing.aminoclub.com mit Adresse in Elmwood Park, NJ.",
+      "fa3": "Nein. Ohne offenen Katalog und öffentliche Laborberichte wurde Amino Club nicht bewertet und gehört nicht zu unserem {shops}-Shop-Audit. Geprüfte US-Alternativen stehen oben."
     },
     "unclear": {
       "title": [

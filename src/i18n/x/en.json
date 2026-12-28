@@ -754,18 +754,18 @@
     },
     "gated": {
       "title": [
-        "{name} Peptides: Status, Sites & What We Checked",
-        "{name} Peptides: Status Check"
+        "{name} Status 2026: Institutional Email Check & Audited Alternatives",
+        "{name} Peptides: Status Check & Alternatives"
       ],
       "description": [
-        "{name} peptides checked {date}: the catalog is shown only after a researcher check (date of birth and a declaration), and {sitesUse}. What we could and could not verify.",
-        "{name} peptides: researcher check before the catalog and {sitesN} using the name, checked {date}."
+        "{name} status updated {date}: customer email announced institutional lab email verification for accredited labs only. Verified US alternatives with public COAs.",
+        "{name} status {date}: institutional email check announced and {sitesN} using the name."
       ],
-      "h1": "{name} peptides: status and what we could check",
-      "answer": "{name} shows its catalog only after a researcher check that asks for a date of birth and a research-use declaration. We do not fill in forms, so we could not read prices or lab reports and did not score the shop. {sitesUse}. Checked {date}.",
-      "fa1": "The sites were online when we checked on {date}; the catalog is behind a researcher check, so we could not see stock or prices.",
-      "fa2": "We found {sitesN} using the name. We could not confirm which one is the original from the pages we were able to read.",
-      "fa3": "No. Without access to the catalog and reports we could not score it; it is not part of our {shops}-shop audit."
+      "h1": "{name} status 2026: institutional email check & alternatives",
+      "answer": "On December 28, 2026, {name} emailed customers that it is rolling out institutional email verification restricted to accredited laboratories over the coming weeks and cannot promise it will keep operating the way it does today. Previously, its catalog sat behind a researcher check. {sitesUse}. Updated {date}.",
+      "fa1": "On December 28, 2026, Amino Club announced it is rolling out institutional email verification to limit purchases to accredited labs and noted it cannot promise to keep operating the way it does today.",
+      "fa2": "We found {sitesN} using the name (aminoclub.com and aminoclub.org). The Dec 28, 2026 compliance notice was sent from marketing.aminoclub.com listing an Elmwood Park, NJ address.",
+      "fa3": "No. Without public catalog access and open lab reports we did not score Amino Club; it is not part of our {shops}-shop audit. Audited US alternatives with verified COAs are listed above."
     },
     "unclear": {
       "title": [

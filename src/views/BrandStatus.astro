@@ -20,8 +20,11 @@ const b = brandBySlug(brand)!;
 const v = b.vendor ? vendorBySlug(b.vendor) : undefined;
 const partnerDomain = b.domains.find((d) => d.affiliate);
 const partnerLink = partnerDomain ? resolveVendorLink(b.slug) : undefined;
-const checked = v?.reviewedAt ?? '2026-11-21';
+const checked = v?.reviewedAt ?? b.checkedAt ?? '2026-11-21';
 const date = fmtDate(lang, checked);
+const usPartnerAlts = b.updateNotice
+  ? PARTNERS.filter((p) => p.region === 'US').slice(0, 4)
+  : [];
 const V = { name: b.name, n: b.domains.length, date, shops: TOTALS.shops, score: v ? F.score(v.overallScore) : '', rank: v ? publicVendorRank(v.slug) : '', opened: v?.coaStats.opened ?? 0, portal: v?.coaStats.portalVerified ?? 0, sitesUse: tn(lang, 'br.sitesUse', b.domains.length), sitesN: tn(lang, 'br.sitesN', b.domains.length) };
 const faqs = [1, 2, 3].map((i) => ({ q: t(lang, `br.fq${i}`, V), a: t(lang, `br.${b.status}.fa${i}`, V) }));
 const crumbs = [{ name: t(lang, 'common.home'), url: L('/') }, { name: t(lang, 'br.crumb'), url: L('/brands/') }, { name: b.name, url: L(`/brands/${b.slug}/`) }];
@@ -29,6 +32,66 @@ const crumbs = [{ name: t(lang, 'common.home'), url: L('/') }, { name: t(lang, '
 <BaseLayout lang={lang} title={tt(lang, `br.${b.status}.title`, V)} description={td(lang, `br.${b.status}.description`, V)} crumbs={crumbs} jsonLd={faqSchema(faqs)} checkedAt={checked}>
   <PageHero lang={lang} checked={checked} crumbs={crumbs} title={t(lang, `br.${b.status}.h1`, V)} eyebrow={t(lang, 'br.eyebrow')} intro={t(lang, `br.${b.status}.answer`, V)} />
   <div class="wrap mt-12 space-y-14">
+    {b.updateNotice && (
+      <section class="rounded-xl border border-amber-300 bg-amber-50/70 p-5 md:p-6 space-y-3" aria-labelledby="brand-update-title">
+        <p class="text-xs font-semibold uppercase tracking-wide text-amber-900">{b.updateNotice.date}</p>
+        <h2 id="brand-update-title" class="text-xl font-semibold text-slate-900">{b.updateNotice.heading[lang] ?? b.updateNotice.heading.en}</h2>
+        <p class="text-slate-700 max-w-[72ch]">{b.updateNotice.body[lang] ?? b.updateNotice.body.en}</p>
+        <blockquote class="border-l-2 border-amber-400 pl-4 text-sm italic text-slate-700 max-w-[70ch]">
+          “{b.updateNotice.quote}”
+          <footer class="mt-1 not-italic text-xs text-slate-500">{b.updateNotice.sender}</footer>
+        </blockquote>
+      </section>
+    )}
+    {b.updateNotice && usPartnerAlts.length > 0 && (
+      <section class="space-y-4" aria-labelledby="brand-alts-title">
+        <div class="max-w-[72ch]">
+          <h2 id="brand-alts-title" class="h2">{b.updateNotice.altHeading[lang] ?? b.updateNotice.altHeading.en}</h2>
+          <p class="mt-2 text-slate-700">{b.updateNotice.altIntro[lang] ?? b.updateNotice.altIntro.en}</p>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">{t(lang, 'common.vendor')}</th>
+                <th scope="col" class="num">{t(lang, 'common.score')}</th>
+                <th scope="col" class="num">{t(lang, 'v.reports')}</th>
+                <th scope="col">{t(lang, 'dc.colCode')}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {usPartnerAlts.map((p) => {
+                const link = resolveVendorLink(p.slug);
+                return (
+                  <tr>
+                    <td class="font-semibold text-slate-900">
+                      <a href={L(`/vendors/${p.slug}/`)} class="text-link">{p.name}</a>
+                    </td>
+                    <td class="num font-semibold">{F.score(p.overallScore)}/5</td>
+                    <td class="num">{p.coaStats.portalVerified}/{p.coaStats.opened}</td>
+                    <td>
+                      <div class="flex flex-wrap items-center gap-2">
+                        {link.promoCode && <CodeBadge slug={p.slug} />}
+                        {link.isSponsored && (
+                          <a href={link.href} rel="sponsored nofollow noopener noreferrer" data-brand={p.slug} data-slot="brand-alt" class="text-link text-sm">
+                            {t(lang, 'c.visit', { shop: p.name })}
+                          </a>
+                        )}
+                      </div>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        <p class="text-sm text-slate-600">
+          <a href={L('/discount-codes/')} class="text-link">{t(lang, 'dc.crumb')}</a>
+          {' · '}
+          <a href={L('/vendors/usa/')} class="text-link">{t(lang, 'reg.us.h1')}</a>
+        </p>
+      </section>
+    )}
     <section class="space-y-4">
       <div class="max-w-[70ch]"><h2 class="h2">{t(lang, 'br.domainsH', V)}</h2><p class="mt-2 text-slate-700">{t(lang, 'br.domainsP', V)}</p></div>
       <div class="table-wrap">

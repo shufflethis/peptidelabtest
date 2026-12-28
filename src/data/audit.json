@@ -5699,6 +5699,501 @@
   "rank": 11
  },
  {
+  "slug": "purity-forge-labs",
+  "name": "Purity Forge Labs",
+  "auditStatus": "audited",
+  "shopUrl": "https://purityforgelabs.com/",
+  "region": "US",
+  "originCountry": "US",
+  "shipsTo": [
+   "US"
+  ],
+  "legalEntity": "Purity Forge LLC (Florida Document L26000281802)",
+  "registrationNumber": "L26000281802",
+  "registeredOffice": "12973 SW 112 Street, Unit 147, Miami, FL 33186 (correspondence)",
+  "businessAddress": null,
+  "businessMailbox": "12973 SW 112 Street, Unit 147, Miami, FL 33186",
+  "dispatchOrigin": {
+   "country": "US",
+   "state": "FL",
+   "address": null
+  },
+  "testingLabs": [
+   "Freedom Diagnostics Testing",
+   "ILS Laboratories"
+  ],
+  "labEvidenceStatus": {
+   "Freedom Diagnostics Testing": "lab_reports_read",
+   "ILS Laboratories": "shop_pdfs_read_portal_token_and_access_code_published"
+  },
+  "coaAccess": "All 11 catalog products have public lot-specific COA PDFs and lab verification links at /coas/. We downloaded and verified all 7 Freedom Diagnostics Testing PDFs directly on coas.freedomdiagnosticstesting.com (matching live shop lots and client name Purity Forge Labs). The 4 ILS Laboratories shop PDFs list COA numbers, access codes and portal.ils-lab.com/verify links, though the ILS SPA was not interactively unlocked in this desk check.",
+  "coaExamples": [
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 10mg",
+    "labelMg": 10,
+    "measuredMg": 10.85,
+    "purityPercent": 99.83,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Puri2609100315",
+    "testDate": "2026-09-11",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Puri2609100315.pdf",
+    "shopCopyUrl": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-BPC10-2609-775-Freedom-COA.pdf",
+    "clientAsPrinted": "Purity Forge Labs",
+    "lotAsPrinted": "PFL-BPC10-2609-775",
+    "catalogLotMatch": true,
+    "verifiable": true,
+    "reportReadAt": "2026-12-28"
+   },
+   {
+    "compound": "tb-500",
+    "shopProductName": "TB-500 (Thymosin Beta-4) 10mg",
+    "labelMg": 10,
+    "measuredMg": 9.28,
+    "purityPercent": 99.03,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Puri2609100312",
+    "testDate": "2026-09-11",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Puri2609100312.pdf",
+    "shopCopyUrl": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-TB10-2609-641-Freedom-COA.pdf",
+    "clientAsPrinted": "Purity Forge Labs",
+    "lotAsPrinted": "PFL-TB10-2609-641",
+    "catalogLotMatch": true,
+    "verifiable": true,
+    "reportReadAt": "2026-12-28"
+   },
+   {
+    "compound": "kpv",
+    "shopProductName": "KPV 10mg",
+    "labelMg": 10,
+    "measuredMg": 10.58,
+    "purityPercent": 99.59,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Puri2609100314",
+    "testDate": "2026-09-11",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Puri2609100314.pdf",
+    "shopCopyUrl": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-KPV10-2609-637-Freedom-COA.pdf",
+    "clientAsPrinted": "Purity Forge Labs",
+    "lotAsPrinted": "PFL-KPV10-2609-637",
+    "catalogLotMatch": true,
+    "verifiable": true,
+    "reportReadAt": "2026-12-28"
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-C 20mg",
+    "labelMg": 20,
+    "measuredMg": 23.71,
+    "purityPercent": 99.53,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Puri2609100313",
+    "testDate": "2026-09-11",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Puri2609100313.pdf",
+    "shopCopyUrl": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-MOTS20-2609-882-Freedom-COA.pdf",
+    "clientAsPrinted": "Purity Forge Labs",
+    "lotAsPrinted": "PFL-MOTS20-2609-882",
+    "catalogLotMatch": true,
+    "verifiable": true,
+    "reportReadAt": "2026-12-28"
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 1000mg",
+    "labelMg": 1000,
+    "measuredMg": 1080.74,
+    "purityPercent": 99.95,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Puri2609100311",
+    "testDate": "2026-09-11",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Puri2609100311.pdf",
+    "shopCopyUrl": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-NAD1000-2609-356-Freedom-COA.pdf",
+    "clientAsPrinted": "Purity Forge Labs",
+    "lotAsPrinted": "PFL-NAD1000-2609-356",
+    "catalogLotMatch": true,
+    "verifiable": true,
+    "reportReadAt": "2026-12-28"
+   },
+   {
+    "compound": "bpc-157-tb-500",
+    "shopProductName": "BPC-157 + TB-500 Blend 10mg (BPC-157 5.73 mg + TB-500 4.86 mg)",
+    "labelMg": 10,
+    "measuredMg": 10.59,
+    "purityPercent": 99.39,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Puri2609100317",
+    "testDate": "2026-09-11",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Puri2609100317.pdf",
+    "shopCopyUrl": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-BPC-TB-5-5-2609-359-Freedom-COA.pdf",
+    "clientAsPrinted": "Purity Forge Labs",
+    "lotAsPrinted": "PFL-BPC/TB/5/5-2609-359",
+    "catalogLotMatch": true,
+    "verifiable": true,
+    "reportReadAt": "2026-12-28"
+   },
+   {
+    "compound": "cjc-1295-ipamorelin",
+    "shopProductName": "CJC-1295 (No DAC) + Ipamorelin Blend 10mg (CJC-1295 6.54 mg + Ipamorelin 5.75 mg)",
+    "labelMg": 10,
+    "measuredMg": 12.29,
+    "purityPercent": 99.8,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Puri2609100316",
+    "testDate": "2026-09-11",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Puri2609100316.pdf",
+    "shopCopyUrl": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-CJC-IPA-5-5-2609-389-Freedom-COA.pdf",
+    "clientAsPrinted": "Purity Forge Labs",
+    "lotAsPrinted": "PFL-CJC/IPA/5/5-2609-389",
+    "catalogLotMatch": true,
+    "verifiable": true,
+    "reportReadAt": "2026-12-28"
+   },
+   {
+    "compound": "ghk-cu",
+    "shopProductName": "GHK-Cu 100mg",
+    "labelMg": 100,
+    "measuredMg": 105.37,
+    "purityPercent": 99.47,
+    "lab": "ILS Laboratories",
+    "reportId": "COA-2026-UXLX8F (access P33HK8CM)",
+    "testDate": "2026-08-31",
+    "dateType": "analyzed",
+    "url": "https://portal.ils-lab.com/verify/s-n9VFZxrI43gBoi",
+    "shopCopyUrl": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-GHK100-2608-843-ILS-COA.pdf",
+    "clientAsPrinted": "Purity Forge Labs",
+    "lotAsPrinted": "PFL-GHK100-2608-843",
+    "catalogLotMatch": true,
+    "verifiable": false,
+    "reportReadAt": "2026-12-28"
+   },
+   {
+    "compound": "semaglutide",
+    "shopProductName": "Semaglutide 20mg",
+    "labelMg": 20,
+    "measuredMg": 20.81,
+    "purityPercent": 99.85,
+    "lab": "ILS Laboratories",
+    "reportId": "COA-2026-B1PX6Z (access WT2KHQUP)",
+    "testDate": "2026-08-29",
+    "dateType": "analyzed",
+    "url": "https://portal.ils-lab.com/verify/rnz06DxQHpmuic7E",
+    "shopCopyUrl": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-SM20-2608-516-ILS-COA.pdf",
+    "clientAsPrinted": "Purity Forge Labs",
+    "lotAsPrinted": "PFL-SM20-2608-516",
+    "catalogLotMatch": true,
+    "verifiable": false,
+    "reportReadAt": "2026-12-28"
+   },
+   {
+    "compound": "tirzepatide",
+    "shopProductName": "Tirzepatide 20mg",
+    "labelMg": 20,
+    "measuredMg": 20.49,
+    "purityPercent": 99.8,
+    "lab": "ILS Laboratories",
+    "reportId": "COA-2026-AIHQEI (access PPNHZY77)",
+    "testDate": "2026-08-29",
+    "dateType": "analyzed",
+    "url": "https://portal.ils-lab.com/verify/UsBDy2QRSH-BLBbO",
+    "shopCopyUrl": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-TZ20-2608-284-ILS-COA.pdf",
+    "clientAsPrinted": "Purity Forge Labs",
+    "lotAsPrinted": "PFL-TZ20-2608-284",
+    "catalogLotMatch": true,
+    "verifiable": false,
+    "reportReadAt": "2026-12-28"
+   },
+   {
+    "compound": "retatrutide",
+    "shopProductName": "Retatrutide 20mg",
+    "labelMg": 20,
+    "measuredMg": 21.25,
+    "purityPercent": 99.64,
+    "lab": "ILS Laboratories",
+    "reportId": "COA-2026-Z9TOA1 (access RD5RL2DH)",
+    "testDate": "2026-09-28",
+    "dateType": "analyzed",
+    "url": "https://portal.ils-lab.com/verify/mBXip8mx5nCZtY5R",
+    "shopCopyUrl": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/ils-retatrutide-20mg-PFL-RT20-2608-731-COA-2026-Z9TOA1.pdf",
+    "clientAsPrinted": "Purity Forge Labs",
+    "lotAsPrinted": "PFL-RT20-2608-731",
+    "catalogLotMatch": true,
+    "verifiable": false,
+    "reportReadAt": "2026-12-28"
+   }
+  ],
+  "coaStats": {
+   "opened": 11,
+   "portalVerified": 7,
+   "purityMin": 99.03,
+   "purityMax": 99.95,
+   "purityMedian": 99.64,
+   "fillMinPct": 92.8,
+   "fillMaxPct": 122.9
+  },
+  "panels": {
+   "hplc": true,
+   "lcms": true,
+   "identity": true,
+   "mass": true,
+   "endotoxin": false,
+   "sterility": false,
+   "heavyMetals": false,
+   "fentanylScreen": true
+  },
+  "panelLabels": [
+   "HPLC purity",
+   "LC-MS identity",
+   "Identity",
+   "Measured mg"
+  ],
+  "paymentMethods": [
+   "Zelle (card payments temporarily unavailable)"
+  ],
+  "freeShippingThreshold": "$0 (Free standard US shipping, no minimum; $12.95 expedited 2-3 day)",
+  "dispatchInfo": "Orders dispatch within 24 hours after Zelle payment confirmation, including weekends, with carrier tracking emailed on handoff. Free standard US shipping (3-5 business days, no minimum) or $12.95 expedited (2-3 business days). Ships to the 50 US states and DC only; street address required.",
+  "products": [
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 10mg",
+    "vialMg": 10,
+    "price": 27.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purityforgelabs.com/product/bpc-157/",
+    "inStock": true,
+    "priceReadAt": "2026-12-28",
+    "stockReadAt": "2026-12-28",
+    "pricePerMg": 2.799
+   },
+   {
+    "compound": "tb-500",
+    "shopProductName": "TB-500 (Thymosin Beta-4) 10mg",
+    "vialMg": 10,
+    "price": 39.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purityforgelabs.com/product/tb-500/",
+    "inStock": true,
+    "priceReadAt": "2026-12-28",
+    "stockReadAt": "2026-12-28",
+    "pricePerMg": 3.999
+   },
+   {
+    "compound": "kpv",
+    "shopProductName": "KPV 10mg",
+    "vialMg": 10,
+    "price": 27.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purityforgelabs.com/product/kpv/",
+    "inStock": true,
+    "priceReadAt": "2026-12-28",
+    "stockReadAt": "2026-12-28",
+    "pricePerMg": 2.799
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-C 20mg",
+    "vialMg": 20,
+    "price": 39.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purityforgelabs.com/product/mots-c/",
+    "inStock": true,
+    "priceReadAt": "2026-12-28",
+    "stockReadAt": "2026-12-28",
+    "pricePerMg": 2.0
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 1000mg",
+    "vialMg": 1000,
+    "price": 54.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purityforgelabs.com/product/nad/",
+    "inStock": true,
+    "priceReadAt": "2026-12-28",
+    "stockReadAt": "2026-12-28",
+    "pricePerMg": 0.055
+   },
+   {
+    "compound": "ghk-cu",
+    "shopProductName": "GHK-Cu 100mg",
+    "vialMg": 100,
+    "price": 29.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purityforgelabs.com/product/ghk-cu/",
+    "inStock": true,
+    "priceReadAt": "2026-12-28",
+    "stockReadAt": "2026-12-28",
+    "pricePerMg": 0.3
+   },
+   {
+    "compound": "semaglutide",
+    "shopProductName": "Semaglutide 20mg",
+    "vialMg": 20,
+    "price": 74.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purityforgelabs.com/product/semaglutide/",
+    "inStock": true,
+    "priceReadAt": "2026-12-28",
+    "stockReadAt": "2026-12-28",
+    "pricePerMg": 3.749
+   },
+   {
+    "compound": "tirzepatide",
+    "shopProductName": "Tirzepatide 20mg",
+    "vialMg": 20,
+    "price": 44.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purityforgelabs.com/product/tirzepatide/",
+    "inStock": true,
+    "priceReadAt": "2026-12-28",
+    "stockReadAt": "2026-12-28",
+    "pricePerMg": 2.25
+   },
+   {
+    "compound": "retatrutide",
+    "shopProductName": "Retatrutide 20mg",
+    "vialMg": 20,
+    "price": 49.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purityforgelabs.com/product/retatrutide/",
+    "inStock": true,
+    "priceReadAt": "2026-12-28",
+    "stockReadAt": "2026-12-28",
+    "pricePerMg": 2.5
+   }
+  ],
+  "blendProducts": [
+   {
+    "blend": "wolverine",
+    "shopProductName": "BPC-157 + TB-500 Blend 10mg (5mg + 5mg)",
+    "totalMg": 10,
+    "composition": {
+     "bpc-157": 5,
+     "tb-500": 5
+    },
+    "price": 39.99,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": true,
+    "url": "https://purityforgelabs.com/product/bpc-157-tb-500-blend/",
+    "readAt": "2026-12-28",
+    "pricePerMg": 3.999
+   },
+   {
+    "blend": "cjc-ipamorelin",
+    "shopProductName": "CJC-1295 (Without DAC) + Ipamorelin Blend 10mg (5mg + 5mg)",
+    "totalMg": 10,
+    "composition": {
+     "cjc-1295": 5,
+     "ipamorelin": 5
+    },
+    "price": 37.99,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": true,
+    "url": "https://purityforgelabs.com/product/cjc-1295-ipamorelin-blend/",
+    "readAt": "2026-12-28",
+    "pricePerMg": 3.799
+   }
+  ],
+  "blendReports": [
+   {
+    "blend": "wolverine",
+    "lab": "Freedom Diagnostics Testing",
+    "lot": "PFL-BPC/TB/5/5-2609-359",
+    "reportId": "Puri2609100317",
+    "testDate": "2026-09-11",
+    "purityPercent": 99.39,
+    "labelMg": 10,
+    "measured": 10.59,
+    "url": "https://coas.freedomdiagnosticstesting.com/Puri2609100317.pdf",
+    "verifiable": true,
+    "readAt": "2026-12-28",
+    "note": "Freedom Diagnostics report lists BPC-157 5.73 mg + Thymosin Beta-4 4.86 mg (10.59 mg combined) with LC-MS identity and HPLC purity 99.39%."
+   },
+   {
+    "blend": "cjc-ipamorelin",
+    "lab": "Freedom Diagnostics Testing",
+    "lot": "PFL-CJC/IPA/5/5-2609-389",
+    "reportId": "Puri2609100316",
+    "testDate": "2026-09-11",
+    "purityPercent": 99.8,
+    "labelMg": 10,
+    "measured": 12.29,
+    "url": "https://coas.freedomdiagnosticstesting.com/Puri2609100316.pdf",
+    "verifiable": true,
+    "readAt": "2026-12-28",
+    "note": "Freedom Diagnostics report lists CJC-1295 (No DAC) 6.54 mg + Ipamorelin 5.75 mg (12.29 mg combined) with LC-MS identity and HPLC purity 99.80%."
+   }
+  ],
+  "subscores": {
+   "labVerification": 8,
+   "fillAccuracy": 7,
+   "panelDepth": 4,
+   "entityTransparency": 8,
+   "dispatchReliability": 7,
+   "valuePerMg": 10
+  },
+  "overallScore": 3.5,
+  "verdict": "Purity Forge Labs (Purity Forge LLC, Miami, FL) operates a focused 11-SKU US research catalog with some of the lowest audited per-mg prices in the US index (including #1 lowest on Retatrutide at $2.50/mg, TB-500 at $4.00/mg, KPV at $2.80/mg and NAD+ at $0.055/mg) plus free US shipping with no minimum. All 7 Freedom Diagnostics COAs verified directly on the lab's domain (99.03%-99.95% purity, tight 92.8%-122.9% fill range across all 11 reports), but current reports explicitly omit endotoxin, sterility and heavy-metals testing, and checkout is Zelle-only.",
+  "summary": "Florida-registered US research peptide vendor (Purity Forge LLC, L26000281802) offering 11 publicly priced SKUs with lot-matched Freedom Diagnostics and ILS Laboratories COAs and free US shipping with no minimum. Current COAs cover purity, identity and net content without endotoxin, sterility or heavy-metals panels.",
+  "strengths": [
+   "All 7 Freedom Diagnostics Testing PDFs downloaded and verified directly on coas.freedomdiagnosticstesting.com with exact client and lot matches, plus 4 lot-matched ILS Laboratories PDFs with printed access codes",
+   "Ranks #1 lowest US price/mg on Retatrutide ($2.50/mg), TB-500 ($4.00/mg), KPV ($2.80/mg) and NAD+ ($0.055/mg), and #2 on BPC-157 ($2.80/mg), MOTS-C ($2.00/mg) and GHK-Cu ($0.30/mg), with free US shipping and no minimum",
+   "Transparent legal entity disclosure (Purity Forge LLC, Florida doc L26000281802, Miami correspondence address and phone) and clear disclosure that safety panels are not yet included"
+  ],
+  "weaknesses": [
+   "Current COAs do not include endotoxin, sterility or heavy-metals testing (explicitly disclosed on /coas/), and the 4 ILS reports use HPLC retention-time identity rather than LC-MS mass spectrometry",
+   "Zelle-only checkout (card payments temporarily unavailable) and orders require an account, organization name and primary research field",
+   "TB-500 10mg lot PFL-TB10-2609-641 measured slightly below label at 9.28 mg (92.8%), and the 4 ILS portal SPA pages were not interactively unlocked with their access codes in this desk audit"
+  ],
+  "subscore_reasons": {
+   "labVerification": "All 7 Freedom Diagnostics PDFs were verified directly on coas.freedomdiagnosticstesting.com naming Purity Forge Labs and matching live catalog lots. Four ILS Laboratories PDFs publish valid access codes and portal.ils-lab.com/verify links but were not unlocked in the SPA.",
+   "fillAccuracy": "Across all 11 opened reports, measured net content ranges from 92.8% (TB-500 10mg at 9.28 mg) to 122.9% (CJC/IPA blend at 12.29 mg), with 9 of 11 lots tightly between 92.8% and 108.5%.",
+   "panelDepth": "Reports cover HPLC purity and measured net content on all 11 lots, LC-MS identity on the 7 Freedom Diagnostics lots, and HPLC retention-time identity plus fentanyl immunoassay on the 4 ILS lots. Endotoxin, sterility and heavy metals are not tested.",
+   "entityTransparency": "Publishes Florida LLC name (Purity Forge LLC), Florida document number L26000281802, Miami correspondence address, US phone number and explicit notice that the correspondence address is not a returns facility.",
+   "dispatchReliability": "Clear policy updated Dec 27, 2026: free standard US shipping with no minimum, 24h dispatch after Zelle payment confirmation including weekends, tracking on handoff and replacement/refund terms. Zelle-only checkout limits payment flexibility.",
+   "valuePerMg": "Top-ranked US pricing across the entire catalog: #1 lowest audited US price/mg on Retatrutide ($2.50/mg), TB-500 ($4.00/mg), KPV ($2.80/mg) and NAD+ ($0.055/mg), and #2 on BPC-157, MOTS-C and GHK-Cu, plus free shipping with no minimum."
+  },
+  "notes": "Read-only desk audit on 2026-12-28 following a free-queue listing request from support@purityforgelabs.com. All 11 products (9 single compounds + 2 blends) were read from https://purityforgelabs.com/shop/ (all in stock; public promo code FORGE10 for 10% off excludes Retatrutide and is not applied to base prices). All 7 Freedom Diagnostics PDFs (Puri2609100311-317, reported 2026-09-11) were downloaded directly from https://coas.freedomdiagnosticstesting.com/<ID>.pdf (HTTP 200) and matched live shop lots. The 4 ILS Laboratories PDFs (GHK-Cu COA-2026-UXLX8F, Semaglutide COA-2026-B1PX6Z, Tirzepatide COA-2026-AIHQEI, Retatrutide COA-2026-Z9TOA1) were downloaded from the shop and include printed access codes and portal.ils-lab.com/verify links (HTTP 200 SPA shell), marked verifiable: false because the interactive access-code check was not run. No account, checkout or test order was placed.",
+  "sources": [
+   "https://purityforgelabs.com/",
+   "https://purityforgelabs.com/shop/",
+   "https://purityforgelabs.com/coas/",
+   "https://purityforgelabs.com/about/",
+   "https://purityforgelabs.com/shipping-policy/",
+   "https://purityforgelabs.com/terms/",
+   "https://purityforgelabs.com/privacy-policy/",
+   "https://coas.freedomdiagnosticstesting.com/Puri2609100315.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Puri2609100312.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Puri2609100314.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Puri2609100313.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Puri2609100311.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Puri2609100317.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Puri2609100316.pdf",
+   "https://portal.ils-lab.com/verify/s-n9VFZxrI43gBoi",
+   "https://portal.ils-lab.com/verify/rnz06DxQHpmuic7E",
+   "https://portal.ils-lab.com/verify/UsBDy2QRSH-BLBbO",
+   "https://portal.ils-lab.com/verify/mBXip8mx5nCZtY5R"
+  ],
+  "readAt": "2026-12-28",
+  "rank": 12
+ },
+ {
   "slug": "certa-peptides",
   "name": "CertaPeptides",
   "shopUrl": "https://certapeptides.com",
@@ -6439,7 +6934,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 12
+  "rank": 13
  },
  {
   "slug": "helion-research",
@@ -6779,7 +7274,7 @@
     "note": "published on coa.html; GLOW 70mg not currently listed in live 11-item products.json catalog"
    }
   ],
-  "rank": 13
+  "rank": 14
  },
  {
   "slug": "peptidprofi",
@@ -7430,7 +7925,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 14
+  "rank": 15
  },
  {
   "slug": "simple-peptide",
@@ -7666,7 +8161,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 15
+  "rank": 16
  },
  {
   "slug": "ghostlabz-research",
@@ -8544,7 +9039,7 @@
     "note": "values as shown on the shop page (shop copy)"
    }
   ],
-  "rank": 16
+  "rank": 17
  },
  {
   "slug": "peptid24",
@@ -9158,7 +9653,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 17
+  "rank": 18
  },
  {
   "slug": "ez-peptides",
@@ -9720,7 +10215,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 18
+  "rank": 19
  },
  {
   "slug": "glowing-peptides",
@@ -9975,7 +10470,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 19
+  "rank": 20
  },
  {
   "slug": "bluum-peptides",
@@ -10200,7 +10695,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 20
+  "rank": 21
  },
  {
   "slug": "real-peptides",
@@ -10858,7 +11353,7 @@
     "readAt": "2026-11-21"
    }
   ],
-  "rank": 21
+  "rank": 22
  },
  {
   "slug": "avellon-peptides",
@@ -11352,7 +11847,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 22
+  "rank": 23
  },
  {
   "slug": "ascension-peptides",
@@ -11939,7 +12434,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 23
+  "rank": 24
  },
  {
   "slug": "core-peptides",
@@ -12621,7 +13116,7 @@
     "note": "shop states >99% purity by HPLC"
    }
   ],
-  "rank": 24
+  "rank": 25
  },
  {
   "slug": "biolongevity-labs",
@@ -12988,7 +13483,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 25
+  "rank": 26
  },
  {
   "slug": "mizan-supply",
@@ -13156,7 +13651,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 26
+  "rank": 27
  },
  {
   "slug": "primal-peptides",
@@ -13414,7 +13909,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 27
+  "rank": 28
  },
  {
   "slug": "bioboostx",
@@ -13701,7 +14196,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 28
+  "rank": 29
  },
  {
   "slug": "molequa",
@@ -14345,7 +14840,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 29
+  "rank": 30
  },
  {
   "slug": "genesis-peptides",
@@ -14926,7 +15421,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 30
+  "rank": 31
  },
  {
   "slug": "drakon-peptides",
@@ -15135,7 +15630,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 31
+  "rank": 32
  },
  {
   "slug": "limitless-life-nootropics",
@@ -15429,7 +15924,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 32
+  "rank": 33
  },
  {
   "slug": "purified-peptide",
@@ -16022,7 +16517,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 33
+  "rank": 34
  },
  {
   "slug": "penguin-peptides",
@@ -16219,7 +16714,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 34
+  "rank": 35
  },
  {
   "slug": "pure-peptides",
@@ -16736,7 +17231,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 35
+  "rank": 36
  },
  {
   "slug": "fit-peptides",
@@ -16946,7 +17441,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 36
+  "rank": 37
  },
  {
   "slug": "white-label-labs",
@@ -17251,7 +17746,7 @@
     "note": "Freedom Diagnostics reports 5.12 mg Ipamorelin and 5.71 mg CJC-1295 (10.83 mg combined)"
    }
   ],
-  "rank": 37
+  "rank": 38
  },
  {
   "slug": "evervial",
@@ -17965,7 +18460,7 @@
     "note": "Manufacturer-ordered Janoshik report lists GHK-Cu 47.84 mg + BPC-157 9.46 mg + TB-500 (TB4) 9.12 mg (66.42 mg combined)."
    }
   ],
-  "rank": 38
+  "rank": 39
  },
  {
   "slug": "peptides-eu",
@@ -18595,7 +19090,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 39
+  "rank": 40
  },
  {
   "slug": "cenexa-labs",
@@ -19191,7 +19686,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 40
+  "rank": 41
  },
  {
   "slug": "onyx-peptides",
@@ -19520,7 +20015,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 41
+  "rank": 42
  },
  {
   "slug": "biotech-peptides",
@@ -19948,7 +20443,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 42
+  "rank": 43
  },
  {
   "slug": "glacier-aminos",
@@ -20177,7 +20672,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 43
+  "rank": 44
  },
  {
   "slug": "pepup-performance",
@@ -20565,7 +21060,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 44
+  "rank": 45
  },
  {
   "slug": "modern-aminos",
@@ -20825,7 +21320,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 45
+  "rank": 46
  },
  {
   "slug": "biolab-shop",
@@ -21008,7 +21503,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 46
+  "rank": 47
  },
  {
   "slug": "pen-peptide",
@@ -21433,7 +21928,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 47
+  "rank": 48
  },
  {
   "slug": "peptide-pro",
@@ -21514,7 +22009,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 48
+  "rank": 49
  },
  {
   "slug": "nordic-peptides",
@@ -21867,6 +22362,6 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 49
+  "rank": 50
  }
 ]

@@ -754,18 +754,18 @@
     },
     "gated": {
       "title": [
-        "{name} peptides : statut, sites et vérifications",
-        "{name} peptides : statut"
+        "{name} Statut 2026 : Vérification e-mail institutionnel et alternatives",
+        "{name} Peptides : Statut et alternatives"
       ],
       "description": [
-        "{name} peptides vérifié le {date} : le catalogue ne s'affiche qu'après une vérification chercheur (date de naissance et déclaration), et {sitesUse}. Ce que nous avons pu vérifier ou non.",
-        "{name} peptides : vérification chercheur avant le catalogue et {sitesN} utilisant le nom, vérifié le {date}."
+        "Statut {name} mis à jour le {date} : un e-mail annonce une vérification par adresse institutionnelle réservée aux laboratoires accrédités. Alternatives américaines auditées.",
+        "Statut {name} {date} : vérification institutionnelle annoncée et {sitesN} utilisant ce nom."
       ],
-      "h1": "{name} peptides : statut et ce que nous avons pu vérifier",
-      "answer": "{name} n'affiche son catalogue qu'après une vérification chercheur demandant une date de naissance et une déclaration d'usage en recherche. Nous ne remplissons pas de formulaires : nous n'avons donc pu lire ni prix ni rapports et n'avons pas noté la boutique. {sitesUse}. Vérifié le {date}.",
-      "fa1": "Les sites étaient en ligne lors de notre vérification du {date} ; le catalogue est derrière une vérification chercheur, nous n'avons donc vu ni stock ni prix.",
-      "fa2": "Nous avons trouvé {sitesN} utilisant le nom. Les pages lisibles ne nous ont pas permis de confirmer lequel est l'original.",
-      "fa3": "Non. Sans accès au catalogue ni aux rapports, nous n'avons pas pu la noter ; elle ne fait pas partie de notre audit de {shops} boutiques."
+      "h1": "{name} statut 2026 : vérification par e-mail institutionnel et alternatives",
+      "answer": "Le 28 décembre 2026, {name} a informé ses clients du déploiement d'une vérification par adresse e-mail institutionnelle réservée aux laboratoires accrédités, en précisant ne pas pouvoir garantir la poursuite de ses activités sous leur forme actuelle. {sitesUse}. Mis à jour le {date}.",
+      "fa1": "Le 28 décembre 2026, Amino Club a annoncé restreindre les achats aux laboratoires accrédités via e-mail institutionnel et ne pas pouvoir garantir son fonctionnement actuel.",
+      "fa2": "Nous avons trouvé {sitesN} utilisant ce nom (aminoclub.com et aminoclub.org). Le message du 28/12/2026 provenait de marketing.aminoclub.com (Elmwood Park, NJ).",
+      "fa3": "Non. Sans accès public au catalogue ni aux rapports de laboratoire, Amino Club n'est pas noté dans notre audit de {shops} boutiques ; des alternatives américaines vérifiées figurent ci-dessus."
     },
     "unclear": {
       "title": [

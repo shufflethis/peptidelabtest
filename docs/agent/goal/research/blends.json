@@ -1491,6 +1491,40 @@
       "url": "https://www.forgeperformanceco.com/product/cjc-1295-no-dac-ipa-10mg/",
       "readAt": "2026-12-28",
       "pricePerMg": 6.0
+    },
+    {
+      "shop": "purity-forge-labs",
+      "blend": "wolverine",
+      "shopProductName": "BPC-157 + TB-500 Blend 10mg (5mg + 5mg)",
+      "totalMg": 10,
+      "composition": {
+        "bpc-157": 5,
+        "tb-500": 5
+      },
+      "price": 39.99,
+      "salePrice": null,
+      "currency": "USD",
+      "inStock": true,
+      "url": "https://purityforgelabs.com/product/bpc-157-tb-500-blend/",
+      "readAt": "2026-12-28",
+      "pricePerMg": 3.999
+    },
+    {
+      "shop": "purity-forge-labs",
+      "blend": "cjc-ipamorelin",
+      "shopProductName": "CJC-1295 (Without DAC) + Ipamorelin Blend 10mg (5mg + 5mg)",
+      "totalMg": 10,
+      "composition": {
+        "cjc-1295": 5,
+        "ipamorelin": 5
+      },
+      "price": 37.99,
+      "salePrice": null,
+      "currency": "USD",
+      "inStock": true,
+      "url": "https://purityforgelabs.com/product/cjc-1295-ipamorelin-blend/",
+      "readAt": "2026-12-28",
+      "pricePerMg": 3.799
     }
   ],
   "reports": [
@@ -1780,6 +1814,36 @@
       "verifiable": true,
       "readAt": "2026-12-28",
       "note": "2-vial Freedom Diagnostics average: Ipamorelin 5.09 mg + CJC-1295 (No DAC) 4.91 mg (9.99 mg combined), plus passing endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens."
+    },
+    {
+      "shop": "purity-forge-labs",
+      "blend": "wolverine",
+      "lab": "Freedom Diagnostics Testing",
+      "lot": "PFL-BPC/TB/5/5-2609-359",
+      "reportId": "Puri2609100317",
+      "testDate": "2026-09-11",
+      "purityPercent": 99.39,
+      "labelMg": 10,
+      "measured": 10.59,
+      "url": "https://coas.freedomdiagnosticstesting.com/Puri2609100317.pdf",
+      "verifiable": true,
+      "readAt": "2026-12-28",
+      "note": "Freedom Diagnostics report lists BPC-157 5.73 mg + Thymosin Beta-4 4.86 mg (10.59 mg combined) with LC-MS identity and HPLC purity 99.39%."
+    },
+    {
+      "shop": "purity-forge-labs",
+      "blend": "cjc-ipamorelin",
+      "lab": "Freedom Diagnostics Testing",
+      "lot": "PFL-CJC/IPA/5/5-2609-389",
+      "reportId": "Puri2609100316",
+      "testDate": "2026-09-11",
+      "purityPercent": 99.8,
+      "labelMg": 10,
+      "measured": 12.29,
+      "url": "https://coas.freedomdiagnosticstesting.com/Puri2609100316.pdf",
+      "verifiable": true,
+      "readAt": "2026-12-28",
+      "note": "Freedom Diagnostics report lists CJC-1295 (No DAC) 6.54 mg + Ipamorelin 5.75 mg (12.29 mg combined) with LC-MS identity and HPLC purity 99.80%."
     }
   ]
 }

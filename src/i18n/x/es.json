@@ -754,18 +754,18 @@
     },
     "gated": {
       "title": [
-        "{name} péptidos: estado, webs y qué revisamos",
-        "{name} péptidos: estado"
+        "{name} Estado 2026: Verificación por correo institucional y alternativas",
+        "{name} Péptidos: Estado y alternativas"
       ],
       "description": [
-        "{name} péptidos revisado el {date}: el catálogo solo se muestra tras una verificación de investigador (fecha de nacimiento y declaración) y {sitesUse}. Qué pudimos y qué no pudimos verificar.",
-        "{name} péptidos: verificación de investigador antes del catálogo y {sitesN} con el nombre, revisado el {date}."
+        "Estado de {name} actualizado el {date}: aviso a clientes anuncia verificación con correo institucional solo para laboratorios acreditados. Alternativas auditadas en EE. UU.",
+        "Estado de {name} {date}: verificación institucional anunciada y {sitesN} usando el nombre."
       ],
-      "h1": "{name} péptidos: estado y qué pudimos revisar",
-      "answer": "{name} solo muestra su catálogo tras una verificación de investigador que pide fecha de nacimiento y una declaración de uso en investigación. No rellenamos formularios, así que no pudimos leer precios ni informes y no puntuamos la tienda. {sitesUse}. Revisado el {date}.",
-      "fa1": "Las webs estaban en línea cuando revisamos el {date}; el catálogo está tras una verificación de investigador, así que no pudimos ver existencias ni precios.",
-      "fa2": "Encontramos {sitesN} con el nombre. Con las páginas que pudimos leer no pudimos confirmar cuál es la original.",
-      "fa3": "No. Sin acceso al catálogo ni a los informes no pudimos puntuarla; no forma parte de nuestra auditoría de {shops} tiendas."
+      "h1": "{name} estado 2026: verificación por correo institucional y alternativas",
+      "answer": "El 28 de diciembre de 2026, {name} comunicó por correo que en las próximas semanas implementará verificación por correo electrónico institucional restringida a laboratorios acreditados y que no puede garantizar seguir operando igual. {sitesUse}. Actualizado {date}.",
+      "fa1": "El 28 de diciembre de 2026 Amino Club anunció que limitará las compras mediante correo institucional a laboratorios acreditados y no puede prometer mantener su operación actual.",
+      "fa2": "Encontramos {sitesN} con el nombre (aminoclub.com y aminoclub.org). El aviso del 28/12/2026 procedió de marketing.aminoclub.com con dirección en Elmwood Park, NJ.",
+      "fa3": "No. Sin acceso abierto al catálogo ni a informes de laboratorio no puntuamos a Amino Club; las alternativas auditadas en EE. UU. figuran arriba."
     },
     "unclear": {
       "title": [
