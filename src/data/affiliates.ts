@@ -468,6 +468,21 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     discountNote: '10% OFF eligible items (excl. Retatrutide & sale)',
     codeOnlyOnVendorPage: false,
   },
+  'purple-peptides': {
+    slug: 'purple-peptides',
+    baseUrl: 'https://purplepeptides.net/',
+    // Inbound offer 2026-12-29 (admin@purplepeptides.net): 20% off first order code, 25% first-order commission + 10%
+    // repeat for 12 months. Keep isApproved: false until Adam issues our LABINDEX link/code and confirms non-Zelle payout.
+    affiliateUrl: 'https://purplepeptides.net/',
+    isApproved: false,
+    hasProgram: true,
+    network: 'In-House',
+    signupUrl: 'https://purplepeptides.net/partner-program',
+    promoCode: 'LABINDEX',
+    discountPercent: 20,
+    discountNote: '20% OFF first order',
+    codeOnlyOnVendorPage: false,
+  },
 };
 
 export function resolveVendorLink(slug: string): {

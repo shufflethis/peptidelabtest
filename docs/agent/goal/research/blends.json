@@ -1525,6 +1525,94 @@
       "url": "https://purityforgelabs.com/product/cjc-1295-ipamorelin-blend/",
       "readAt": "2026-12-28",
       "pricePerMg": 3.799
+    },
+    {
+      "shop": "purple-peptides",
+      "blend": "wolverine",
+      "shopProductName": "Wolverine Blend 10mg (BPC-157 5mg + TB-500 5mg)",
+      "totalMg": 10,
+      "composition": {
+        "bpc-157": 5,
+        "tb-500": 5
+      },
+      "price": 109.99,
+      "salePrice": null,
+      "currency": "USD",
+      "inStock": true,
+      "url": "https://purplepeptides.net/products/bpc-tb-500",
+      "readAt": "2026-12-29",
+      "pricePerMg": 10.999
+    },
+    {
+      "shop": "purple-peptides",
+      "blend": "wolverine",
+      "shopProductName": "Wolverine Blend 20mg (BPC-157 10mg + TB-500 10mg)",
+      "totalMg": 20,
+      "composition": {
+        "bpc-157": 10,
+        "tb-500": 10
+      },
+      "price": 139.0,
+      "salePrice": null,
+      "currency": "USD",
+      "inStock": true,
+      "url": "https://purplepeptides.net/products/bpc-tb-500",
+      "readAt": "2026-12-29",
+      "pricePerMg": 6.95
+    },
+    {
+      "shop": "purple-peptides",
+      "blend": "cjc-ipamorelin",
+      "shopProductName": "CJC-1295 + Ipamorelin Blend 10mg (5mg + 5mg)",
+      "totalMg": 10,
+      "composition": {
+        "cjc-1295": 5,
+        "ipamorelin": 5
+      },
+      "price": 89.0,
+      "salePrice": null,
+      "currency": "USD",
+      "inStock": true,
+      "url": "https://purplepeptides.net/products/cjc-ipa",
+      "readAt": "2026-12-29",
+      "pricePerMg": 8.9
+    },
+    {
+      "shop": "purple-peptides",
+      "blend": "glow",
+      "shopProductName": "GLOW Blend 70mg (GHK-Cu 50mg + BPC-157 10mg + TB-500 10mg)",
+      "totalMg": 70,
+      "composition": {
+        "ghk-cu": 50,
+        "bpc-157": 10,
+        "tb-500": 10
+      },
+      "price": 169.0,
+      "salePrice": null,
+      "currency": "USD",
+      "inStock": true,
+      "url": "https://purplepeptides.net/products/glow",
+      "readAt": "2026-12-29",
+      "pricePerMg": 2.414
+    },
+    {
+      "shop": "purple-peptides",
+      "blend": "klow",
+      "shopProductName": "KLOW Blend 80mg (GHK-Cu 50mg + BPC-157 10mg + TB-500 10mg + KPV 10mg)",
+      "totalMg": 80,
+      "composition": {
+        "ghk-cu": 50,
+        "bpc-157": 10,
+        "tb-500": 10,
+        "kpv": 10
+      },
+      "price": 175.99,
+      "salePrice": null,
+      "currency": "USD",
+      "inStock": true,
+      "url": "https://purplepeptides.net/products/klow",
+      "readAt": "2026-12-29",
+      "pricePerMg": 2.2
     }
   ],
   "reports": [
@@ -1844,6 +1932,66 @@
       "verifiable": true,
       "readAt": "2026-12-28",
       "note": "Freedom Diagnostics report lists CJC-1295 (No DAC) 6.54 mg + Ipamorelin 5.75 mg (12.29 mg combined) with LC-MS identity and HPLC purity 99.80%."
+    },
+    {
+      "shop": "purple-peptides",
+      "blend": "wolverine",
+      "lab": "Freedom Diagnostics Testing",
+      "lot": "Black Cap",
+      "reportId": "Purp2610010529",
+      "testDate": "2026-10-03",
+      "purityPercent": 99.6,
+      "labelMg": 10,
+      "measured": 10.95,
+      "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010529.pdf",
+      "verifiable": true,
+      "readAt": "2026-12-29",
+      "note": "2-vial Freedom Diagnostics average: BPC-157 5.68 mg + TB-500 5.27 mg (10.95 mg combined), plus passing endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens."
+    },
+    {
+      "shop": "purple-peptides",
+      "blend": "cjc-ipamorelin",
+      "lab": "Freedom Diagnostics Testing",
+      "lot": "Black Cap",
+      "reportId": "Purp2610010515",
+      "testDate": "2026-10-03",
+      "purityPercent": 99.45,
+      "labelMg": 10,
+      "measured": 11.56,
+      "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010515.pdf",
+      "verifiable": true,
+      "readAt": "2026-12-29",
+      "note": "2-vial Freedom Diagnostics average: Ipamorelin 5.95 mg + CJC-1295 5.61 mg (11.56 mg combined), plus passing endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens."
+    },
+    {
+      "shop": "purple-peptides",
+      "blend": "glow",
+      "lab": "Freedom Diagnostics Testing",
+      "lot": "Orange Cap",
+      "reportId": "Purp2610010550",
+      "testDate": "2026-10-03",
+      "purityPercent": 99.88,
+      "labelMg": 70,
+      "measured": 82.72,
+      "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010550.pdf",
+      "verifiable": true,
+      "readAt": "2026-12-29",
+      "note": "2-vial Freedom Diagnostics average: GHK-Cu 59.20 mg + TB-500 12.00 mg + BPC-157 11.52 mg (82.72 mg combined), plus passing endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens."
+    },
+    {
+      "shop": "purple-peptides",
+      "blend": "klow",
+      "lab": "Freedom Diagnostics Testing",
+      "lot": "Black Cap",
+      "reportId": "Purp2610010578",
+      "testDate": "2026-10-03",
+      "purityPercent": 99.93,
+      "labelMg": 80,
+      "measured": 88.97,
+      "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010578.pdf",
+      "verifiable": true,
+      "readAt": "2026-12-29",
+      "note": "2-vial Freedom Diagnostics average: GHK-Cu 54.95 mg + TB-500 11.91 mg + BPC-157 11.17 mg + KPV 10.95 mg (88.97 mg combined), plus passing endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens."
     }
   ]
 }

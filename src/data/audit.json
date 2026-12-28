@@ -10698,6 +10698,1001 @@
   "rank": 21
  },
  {
+  "slug": "purple-peptides",
+  "name": "Purple Peptides",
+  "auditStatus": "audited",
+  "shopUrl": "https://purplepeptides.net/",
+  "region": "US",
+  "originCountry": "US",
+  "shipsTo": [
+   "US"
+  ],
+  "legalEntity": "Purple Peptides (Pierce Purple P; Wyoming governing law; no LLC registration or street address published)",
+  "registrationNumber": null,
+  "registeredOffice": null,
+  "businessAddress": null,
+  "businessMailbox": null,
+  "dispatchOrigin": {
+   "country": "US",
+   "state": null,
+   "address": null
+  },
+  "testingLabs": [
+   "Freedom Diagnostics Testing",
+   "Horizon Analytical"
+  ],
+  "labEvidenceStatus": {
+   "Freedom Diagnostics Testing": "lab_reports_read",
+   "Horizon Analytical": "shop_pdf_only"
+  },
+  "coaAccess": "All 26 peptide SKUs link to public COA PDFs at /coas and /peptide-purity-report. We independently downloaded and verified 24 of 26 Freedom Diagnostics Testing PDFs directly on coas.freedomdiagnosticstesting.com (all naming Purple Peptides with 2-vial conformity and 7-8 test safety panels). Two Freedom Diagnostics links (AOD-9604 Purp2610010501 and DSIP Purp2610010536) returned HTTP 404 on the lab domain, and reports identify lots by cap color only rather than alphanumeric lot codes.",
+  "coaExamples": [
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 5mg (2-vial avg)",
+    "labelMg": 5,
+    "measuredMg": 4.72,
+    "purityPercent": 99.24,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010522",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010522.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "White Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "tb-500",
+    "shopProductName": "TB-500 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 13.26,
+    "purityPercent": 99.5,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010648",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010648.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "White Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "ghk-cu",
+    "shopProductName": "GHK-Cu 50mg (2-vial avg)",
+    "labelMg": 50,
+    "measuredMg": 59.05,
+    "purityPercent": 99.92,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010557",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010557.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "retatrutide",
+    "shopProductName": "GLP-3R / Reta-PP 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 12.32,
+    "purityPercent": 99.92,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010627",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010627.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "tirzepatide",
+    "shopProductName": "GLP2-T / Tirzepatide 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 11.38,
+    "purityPercent": 99.77,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610190021",
+    "testDate": "2026-10-19",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610190021.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "epithalon",
+    "shopProductName": "Epitalon 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 13.61,
+    "purityPercent": 99.74,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010543",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010543.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Red Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "glutathione",
+    "shopProductName": "Glutathione 1500mg (2-vial avg)",
+    "labelMg": 1500,
+    "measuredMg": 1570.44,
+    "purityPercent": 99.88,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010564",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010564.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "kpv",
+    "shopProductName": "KPV 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 11.75,
+    "purityPercent": 99.52,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010585",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010585.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Green Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-c 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 12.28,
+    "purityPercent": 99.32,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010592",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010592.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Yellow Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "melanotan-ii",
+    "shopProductName": "Melanotan-II 10mg (2-vial avg: 6.62 mg underfill)",
+    "labelMg": 10,
+    "measuredMg": 6.62,
+    "purityPercent": 99.61,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010599",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010599.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "White Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "ss-31",
+    "shopProductName": "PP-31 / SS-31 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 12.13,
+    "purityPercent": 99.78,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010606",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010606.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Clear Cap/Blue Crimp",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 500mg (2-vial avg)",
+    "labelMg": 500,
+    "measuredMg": 511.34,
+    "purityPercent": 99.82,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010613",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010613.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "pt-141",
+    "shopProductName": "PT-141 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 10.29,
+    "purityPercent": 99.93,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010620",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010620.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "selank",
+    "shopProductName": "Selank 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 11.69,
+    "purityPercent": 99.18,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010634",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010634.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Blue Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "semax",
+    "shopProductName": "Semax 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 12.56,
+    "purityPercent": 99.61,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010641",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010641.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "tesamorelin",
+    "shopProductName": "Tesamorelin 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 11.14,
+    "purityPercent": 99.49,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010655",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010655.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "thymosin-alpha-1",
+    "shopProductName": "Thymosin Alpha-1 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 11.55,
+    "purityPercent": 99.54,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010669",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010669.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "ara-290",
+    "shopProductName": "ARA-290 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 11.58,
+    "purityPercent": 99.22,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010508",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010508.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Clear Red Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "kisspeptin",
+    "shopProductName": "Kisspeptin 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 11.05,
+    "purityPercent": 99.77,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010571",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010571.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "White Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "bpc-157-tb-500",
+    "shopProductName": "Wolverine BPC-157/TB-500 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 10.95,
+    "purityPercent": 99.6,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010529",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010529.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "cjc-1295-ipamorelin",
+    "shopProductName": "CJC-1295/Ipamorelin 10mg (2-vial avg)",
+    "labelMg": 10,
+    "measuredMg": 11.56,
+    "purityPercent": 99.45,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010515",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010515.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "glow",
+    "shopProductName": "GLOW 70mg (2-vial avg)",
+    "labelMg": 70,
+    "measuredMg": 82.72,
+    "purityPercent": 99.88,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010550",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010550.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Orange Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "klow",
+    "shopProductName": "KLOW 80mg (2-vial avg)",
+    "labelMg": 80,
+    "measuredMg": 88.97,
+    "purityPercent": 99.93,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010578",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010578.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   },
+   {
+    "compound": "bpc-157-tb-500-cartalax",
+    "shopProductName": "MATRIX BPC-157/TB-500/Cartalax 30mg (2-vial avg: Cartalax 12.20 mg, BPC-157 11.32 mg, TB-500 9.97 mg)",
+    "labelMg": 30,
+    "measuredMg": 33.48,
+    "purityPercent": 99.17,
+    "lab": "Freedom Diagnostics Testing",
+    "reportId": "Purp2610010676",
+    "testDate": "2026-10-03",
+    "dateType": "reported",
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010676.pdf",
+    "clientAsPrinted": "Purple Peptides",
+    "lotAsPrinted": "Black Cap",
+    "catalogLotMatch": null,
+    "verifiable": true,
+    "reportReadAt": "2026-12-29"
+   }
+  ],
+  "coaStats": {
+   "opened": 24,
+   "portalVerified": 24,
+   "purityMin": 99.17,
+   "purityMax": 99.93,
+   "purityMedian": 99.61,
+   "fillMinPct": 66.2,
+   "fillMaxPct": 136.1
+  },
+  "panels": {
+   "hplc": true,
+   "lcms": true,
+   "identity": true,
+   "mass": true,
+   "endotoxin": true,
+   "sterility": null,
+   "heavyMetals": true,
+   "microbialPCR": true,
+   "fentanylScreen": true
+  },
+  "panelLabels": [
+   "HPLC purity",
+   "LC-MS identity",
+   "Identity",
+   "Measured mg",
+   "Endotoxin",
+   "Heavy metals"
+  ],
+  "paymentMethods": [
+   "not published pre-checkout"
+  ],
+  "freeShippingThreshold": "$199 standard ($9.99 flat under $199)",
+  "dispatchInfo": "Orders placed before 12:00 PM PT (3:00 PM ET) ship the same business day via USPS with emailed tracking. $9.99 standard US shipping, free at $199+. Ships within the United States only.",
+  "products": [
+   {
+    "compound": "aod-9604",
+    "shopProductName": "AOD-9604 5mg",
+    "vialMg": 5,
+    "price": 39.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/aod-9604",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 7.8
+   },
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 5mg",
+    "vialMg": 5,
+    "price": 39.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/bpc-157",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 7.8
+   },
+   {
+    "compound": "bpc-157",
+    "shopProductName": "BPC-157 10mg",
+    "vialMg": 10,
+    "price": 79.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/bpc-157",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 7.9
+   },
+   {
+    "compound": "dsip",
+    "shopProductName": "DSIP 5mg",
+    "vialMg": 5,
+    "price": 29.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/dsip",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 5.8
+   },
+   {
+    "compound": "epithalon",
+    "shopProductName": "Epithalon 10mg",
+    "vialMg": 10,
+    "price": 39.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/epithalon",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 3.9
+   },
+   {
+    "compound": "ghk-cu",
+    "shopProductName": "GHK-Cu 50mg",
+    "vialMg": 50,
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/ghk-cu",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 0.98
+   },
+   {
+    "compound": "retatrutide",
+    "shopProductName": "Reta (Reta-PP) 5mg",
+    "vialMg": 5,
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/glp-3r",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 9.8
+   },
+   {
+    "compound": "retatrutide",
+    "shopProductName": "Reta (Reta-PP) 10mg",
+    "vialMg": 10,
+    "price": 119.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/glp-3r",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 11.9
+   },
+   {
+    "compound": "retatrutide",
+    "shopProductName": "Reta (Reta-PP) 30mg",
+    "vialMg": 30,
+    "price": 219.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/glp-3r",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 7.3
+   },
+   {
+    "compound": "glutathione",
+    "shopProductName": "Glutathione 1500mg",
+    "vialMg": 1500,
+    "price": 65.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/glutathione",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 0.044
+   },
+   {
+    "compound": "kpv",
+    "shopProductName": "KPV 10mg",
+    "vialMg": 10,
+    "price": 39.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/kpv",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 3.9
+   },
+   {
+    "compound": "melanotan-ii",
+    "shopProductName": "Melanotan-2 10mg",
+    "vialMg": 10,
+    "price": 39.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/melanotan-2",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 3.9
+   },
+   {
+    "compound": "mots-c",
+    "shopProductName": "MOTS-c 10mg",
+    "vialMg": 10,
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/mots-c",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 4.9
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 500mg",
+    "vialMg": 500,
+    "price": 76.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/nad-plus",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 0.154
+   },
+   {
+    "compound": "nad-plus",
+    "shopProductName": "NAD+ 1000mg",
+    "vialMg": 1000,
+    "price": 129.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/nad-plus",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 0.129
+   },
+   {
+    "compound": "ss-31",
+    "shopProductName": "SS-31 10mg",
+    "vialMg": 10,
+    "price": 54.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/ss-31",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 5.499
+   },
+   {
+    "compound": "pt-141",
+    "shopProductName": "PT-141 10mg",
+    "vialMg": 10,
+    "price": 54.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/pt-141",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 5.499
+   },
+   {
+    "compound": "selank",
+    "shopProductName": "Selank 10mg",
+    "vialMg": 10,
+    "price": 39.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/selank",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 3.9
+   },
+   {
+    "compound": "semax",
+    "shopProductName": "Semax 10mg",
+    "vialMg": 10,
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/semax",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 4.9
+   },
+   {
+    "compound": "tb-500",
+    "shopProductName": "TB-500 10mg",
+    "vialMg": 10,
+    "price": 69.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/tb-500",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 6.9
+   },
+   {
+    "compound": "tesamorelin",
+    "shopProductName": "Tesamorelin 10mg",
+    "vialMg": 10,
+    "price": 79.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/tesamorelin",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 7.9
+   },
+   {
+    "compound": "thymosin-alpha-1",
+    "shopProductName": "Thymosin Alpha-1 10mg",
+    "vialMg": 10,
+    "price": 76.99,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/thymosin-alpha-1",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 7.699
+   },
+   {
+    "compound": "tirzepatide",
+    "shopProductName": "Tirzepatide (Tirz) 10mg",
+    "vialMg": 10,
+    "price": 99.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/tirz",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 9.9
+   },
+   {
+    "compound": "tirzepatide",
+    "shopProductName": "Tirzepatide (Tirz) 30mg",
+    "vialMg": 30,
+    "price": 189.0,
+    "currency": "USD",
+    "salePrice": null,
+    "url": "https://purplepeptides.net/products/tirz",
+    "inStock": true,
+    "priceReadAt": "2026-12-29",
+    "stockReadAt": "2026-12-29",
+    "pricePerMg": 6.3
+   }
+  ],
+  "blendProducts": [
+   {
+    "blend": "wolverine",
+    "shopProductName": "Wolverine Blend 10mg (BPC-157 5mg + TB-500 5mg)",
+    "totalMg": 10,
+    "composition": {
+     "bpc-157": 5,
+     "tb-500": 5
+    },
+    "price": 109.99,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": true,
+    "url": "https://purplepeptides.net/products/bpc-tb-500",
+    "readAt": "2026-12-29",
+    "pricePerMg": 10.999
+   },
+   {
+    "blend": "wolverine",
+    "shopProductName": "Wolverine Blend 20mg (BPC-157 10mg + TB-500 10mg)",
+    "totalMg": 20,
+    "composition": {
+     "bpc-157": 10,
+     "tb-500": 10
+    },
+    "price": 139.0,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": true,
+    "url": "https://purplepeptides.net/products/bpc-tb-500",
+    "readAt": "2026-12-29",
+    "pricePerMg": 6.95
+   },
+   {
+    "blend": "cjc-ipamorelin",
+    "shopProductName": "CJC-1295 + Ipamorelin Blend 10mg (5mg + 5mg)",
+    "totalMg": 10,
+    "composition": {
+     "cjc-1295": 5,
+     "ipamorelin": 5
+    },
+    "price": 89.0,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": true,
+    "url": "https://purplepeptides.net/products/cjc-ipa",
+    "readAt": "2026-12-29",
+    "pricePerMg": 8.9
+   },
+   {
+    "blend": "glow",
+    "shopProductName": "GLOW Blend 70mg (GHK-Cu 50mg + BPC-157 10mg + TB-500 10mg)",
+    "totalMg": 70,
+    "composition": {
+     "ghk-cu": 50,
+     "bpc-157": 10,
+     "tb-500": 10
+    },
+    "price": 169.0,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": true,
+    "url": "https://purplepeptides.net/products/glow",
+    "readAt": "2026-12-29",
+    "pricePerMg": 2.414
+   },
+   {
+    "blend": "klow",
+    "shopProductName": "KLOW Blend 80mg (GHK-Cu 50mg + BPC-157 10mg + TB-500 10mg + KPV 10mg)",
+    "totalMg": 80,
+    "composition": {
+     "ghk-cu": 50,
+     "bpc-157": 10,
+     "tb-500": 10,
+     "kpv": 10
+    },
+    "price": 175.99,
+    "salePrice": null,
+    "currency": "USD",
+    "inStock": true,
+    "url": "https://purplepeptides.net/products/klow",
+    "readAt": "2026-12-29",
+    "pricePerMg": 2.2
+   }
+  ],
+  "blendReports": [
+   {
+    "blend": "wolverine",
+    "lab": "Freedom Diagnostics Testing",
+    "lot": "Black Cap",
+    "reportId": "Purp2610010529",
+    "testDate": "2026-10-03",
+    "purityPercent": 99.6,
+    "labelMg": 10,
+    "measured": 10.95,
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010529.pdf",
+    "verifiable": true,
+    "readAt": "2026-12-29",
+    "note": "2-vial Freedom Diagnostics average: BPC-157 5.68 mg + TB-500 5.27 mg (10.95 mg combined), plus passing endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens."
+   },
+   {
+    "blend": "cjc-ipamorelin",
+    "lab": "Freedom Diagnostics Testing",
+    "lot": "Black Cap",
+    "reportId": "Purp2610010515",
+    "testDate": "2026-10-03",
+    "purityPercent": 99.45,
+    "labelMg": 10,
+    "measured": 11.56,
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010515.pdf",
+    "verifiable": true,
+    "readAt": "2026-12-29",
+    "note": "2-vial Freedom Diagnostics average: Ipamorelin 5.95 mg + CJC-1295 5.61 mg (11.56 mg combined), plus passing endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens."
+   },
+   {
+    "blend": "glow",
+    "lab": "Freedom Diagnostics Testing",
+    "lot": "Orange Cap",
+    "reportId": "Purp2610010550",
+    "testDate": "2026-10-03",
+    "purityPercent": 99.88,
+    "labelMg": 70,
+    "measured": 82.72,
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010550.pdf",
+    "verifiable": true,
+    "readAt": "2026-12-29",
+    "note": "2-vial Freedom Diagnostics average: GHK-Cu 59.20 mg + TB-500 12.00 mg + BPC-157 11.52 mg (82.72 mg combined), plus passing endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens."
+   },
+   {
+    "blend": "klow",
+    "lab": "Freedom Diagnostics Testing",
+    "lot": "Black Cap",
+    "reportId": "Purp2610010578",
+    "testDate": "2026-10-03",
+    "purityPercent": 99.93,
+    "labelMg": 80,
+    "measured": 88.97,
+    "url": "https://coas.freedomdiagnosticstesting.com/Purp2610010578.pdf",
+    "verifiable": true,
+    "readAt": "2026-12-29",
+    "note": "2-vial Freedom Diagnostics average: GHK-Cu 54.95 mg + TB-500 11.91 mg + BPC-157 11.17 mg + KPV 10.95 mg (88.97 mg combined), plus passing endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens."
+   }
+  ],
+  "subscores": {
+   "labVerification": 8,
+   "fillAccuracy": 4,
+   "panelDepth": 8,
+   "entityTransparency": 4,
+   "dispatchReliability": 7,
+   "valuePerMg": 6
+  },
+  "overallScore": 3.2,
+  "verdict": "Purple Peptides publishes a broad 27-SKU US catalog (including Wolverine, CJC/IPA, GLOW and KLOW blends) with 24 Freedom Diagnostics Testing 2-vial reports verified directly on the lab's domain (99.17%-99.93% purity plus endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens). The score is held back by a severe 33.8% underfill on Melanotan-II 10mg (6.62 mg average across both vials), two 404 lab-domain COA links (AOD-9604 and DSIP), cap-color-only lot labels, and no published LLC registration or street address.",
+  "summary": "US research peptide vendor publishing a structured products.json feed and 27 public COAs across single compounds and blends. 24 Freedom Diagnostics PDFs with broad safety panels verified on the lab domain, alongside one notable Melanotan-II underfill (66.2%) and limited corporate entity disclosure.",
+  "strengths": [
+   "24 Freedom Diagnostics Testing 2-vial PDFs independently verified directly on coas.freedomdiagnosticstesting.com, covering HPLC purity (99.17%-99.93%), LC-MS identity, net content, endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens",
+   "Complete live catalog transparency via public /products.json feed covering 24 single-compound sizes and all four tracked blends (Wolverine, CJC-1295/Ipamorelin, GLOW, KLOW)",
+   "Clear domestic USPS shipping terms ($9.99 flat, free at $199+, 12:00 PM PT / 3:00 PM ET same-day cutoff with emailed tracking)"
+  ],
+  "weaknesses": [
+   "Melanotan-II 10mg (Purp2610010599) measured 6.62 mg average across both vials (66.2% of label, a 33.8% underfill), while Epitalon 10mg measured 136.1% and BPC-157 5mg measured 94.3%",
+   "Two listed Freedom Diagnostics reports (AOD-9604 Purp2610010501 and DSIP Purp2610010536) returned HTTP 404 on coas.freedomdiagnosticstesting.com, and certificates identify batches by cap color rather than alphanumeric lot codes",
+   "Legal terms cite 'Purple Peptides (Pierce Purple P)' under Wyoming law with a phone number (+1 323-393-3703), but do not disclose a registered LLC entity name, registration number, street address, or pre-checkout payment methods"
+  ],
+  "subscore_reasons": {
+   "labVerification": "24 of 26 Freedom Diagnostics Testing PDFs verified directly on coas.freedomdiagnosticstesting.com naming Purple Peptides as client. AOD-9604 and DSIP returned HTTP 404 on the lab domain, Horizon Analytical Tirzepatide 15mg was not portal-verified, and lots are labeled by cap color only.",
+   "fillAccuracy": "Across 24 verified Freedom Diagnostics reports, measured net mass spans 66.2% to 136.1% of label. Most batches sit between 102.9% and 132.6%, but Melanotan-II 10mg (Purp2610010599) underfilled sharply at 6.62 mg average (66.2%).",
+   "panelDepth": "Freedom Diagnostics reports include HPLC purity, LC-MS identity, 2-vial net content, USP <85> endotoxin, microbial PCR, ICP-MS heavy metals (As, Cd, Pb, Hg) and fentanyl screening (Thymosin Alpha-1 omits fentanyl). Microbial PCR does not replace USP <71> culture sterility.",
+   "entityTransparency": "Terms name 'Purple Peptides (Pierce Purple P)', Wyoming governing law, email and phone, but publish no registered LLC entity name, filing number or physical address.",
+   "dispatchReliability": "Published shipping policy specifies 12:00 PM PT (3:00 PM ET) same-day USPS dispatch, $9.99 standard shipping and $199+ free threshold; payment methods are not published pre-checkout and actual delivery was not tested.",
+   "valuePerMg": "Mid-range US pricing across single compounds and blends (e.g., BPC-157 $7.80-$7.90/mg, GHK-Cu $0.98/mg, KPV $3.90/mg, Reta 30mg $7.30/mg, Tirz 30mg $6.30/mg, Glutathione $0.044/mg)."
+  },
+  "notes": "Read-only desk audit on 2026-12-29 following an inbound listing request from admin@purplepeptides.net. All 27 products, sizes, prices and stock statuses were read from https://purplepeptides.net/products.json (updated 2026-12-28). 24 of 26 Freedom Diagnostics PDFs (Purp2610010508 through Purp2610190021) were fetched directly from https://coas.freedomdiagnosticstesting.com/<ID>.pdf (HTTP 200) and parsed; Purp2610010501 (AOD-9604 5mg) and Purp2610010536 (DSIP 5mg) returned HTTP 404 on the lab domain and are excluded from coaExamples. The Horizon Analytical Tirzepatide 15mg shop PDF was not independently verified on a lab portal. No account or test order was placed.",
+  "sources": [
+   "https://purplepeptides.net/",
+   "https://purplepeptides.net/products.json",
+   "https://purplepeptides.net/coas",
+   "https://purplepeptides.net/peptide-purity-report",
+   "https://purplepeptides.net/shipping",
+   "https://purplepeptides.net/terms",
+   "https://purplepeptides.net/about",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010522.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010648.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010557.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010627.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610190021.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010543.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010564.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010585.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010592.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010599.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010606.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010613.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010620.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010634.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010641.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010655.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010669.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010508.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010571.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010529.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010515.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010550.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010578.pdf",
+   "https://coas.freedomdiagnosticstesting.com/Purp2610010676.pdf"
+  ],
+  "readAt": "2026-12-29",
+  "rank": 22
+ },
+ {
   "slug": "real-peptides",
   "name": "Real Peptides",
   "shopUrl": "https://realpeptides.co",
@@ -11353,7 +12348,7 @@
     "readAt": "2026-11-21"
    }
   ],
-  "rank": 22
+  "rank": 23
  },
  {
   "slug": "avellon-peptides",
@@ -11847,7 +12842,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 23
+  "rank": 24
  },
  {
   "slug": "ascension-peptides",
@@ -12434,7 +13429,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 24
+  "rank": 25
  },
  {
   "slug": "core-peptides",
@@ -13116,7 +14111,7 @@
     "note": "shop states >99% purity by HPLC"
    }
   ],
-  "rank": 25
+  "rank": 26
  },
  {
   "slug": "biolongevity-labs",
@@ -13483,7 +14478,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 26
+  "rank": 27
  },
  {
   "slug": "mizan-supply",
@@ -13651,7 +14646,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 27
+  "rank": 28
  },
  {
   "slug": "primal-peptides",
@@ -13909,7 +14904,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 28
+  "rank": 29
  },
  {
   "slug": "bioboostx",
@@ -14196,7 +15191,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 29
+  "rank": 30
  },
  {
   "slug": "molequa",
@@ -14840,7 +15835,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 30
+  "rank": 31
  },
  {
   "slug": "genesis-peptides",
@@ -15421,7 +16416,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 31
+  "rank": 32
  },
  {
   "slug": "drakon-peptides",
@@ -15630,7 +16625,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 32
+  "rank": 33
  },
  {
   "slug": "limitless-life-nootropics",
@@ -15924,7 +16919,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 33
+  "rank": 34
  },
  {
   "slug": "purified-peptide",
@@ -16517,7 +17512,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 34
+  "rank": 35
  },
  {
   "slug": "penguin-peptides",
@@ -16714,7 +17709,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 35
+  "rank": 36
  },
  {
   "slug": "pure-peptides",
@@ -17231,7 +18226,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 36
+  "rank": 37
  },
  {
   "slug": "fit-peptides",
@@ -17441,7 +18436,7 @@
   ],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 37
+  "rank": 38
  },
  {
   "slug": "white-label-labs",
@@ -17746,7 +18741,7 @@
     "note": "Freedom Diagnostics reports 5.12 mg Ipamorelin and 5.71 mg CJC-1295 (10.83 mg combined)"
    }
   ],
-  "rank": 38
+  "rank": 39
  },
  {
   "slug": "evervial",
@@ -18460,7 +19455,7 @@
     "note": "Manufacturer-ordered Janoshik report lists GHK-Cu 47.84 mg + BPC-157 9.46 mg + TB-500 (TB4) 9.12 mg (66.42 mg combined)."
    }
   ],
-  "rank": 39
+  "rank": 40
  },
  {
   "slug": "peptides-eu",
@@ -19090,7 +20085,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 40
+  "rank": 41
  },
  {
   "slug": "cenexa-labs",
@@ -19686,7 +20681,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 41
+  "rank": 42
  },
  {
   "slug": "onyx-peptides",
@@ -20015,7 +21010,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 42
+  "rank": 43
  },
  {
   "slug": "biotech-peptides",
@@ -20443,7 +21438,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 43
+  "rank": 44
  },
  {
   "slug": "glacier-aminos",
@@ -20672,7 +21667,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 44
+  "rank": 45
  },
  {
   "slug": "pepup-performance",
@@ -21060,7 +22055,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 45
+  "rank": 46
  },
  {
   "slug": "modern-aminos",
@@ -21320,7 +22315,7 @@
    }
   ],
   "blendReports": [],
-  "rank": 46
+  "rank": 47
  },
  {
   "slug": "biolab-shop",
@@ -21503,7 +22498,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 47
+  "rank": 48
  },
  {
   "slug": "pen-peptide",
@@ -21928,7 +22923,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 48
+  "rank": 49
  },
  {
   "slug": "peptide-pro",
@@ -22009,7 +23004,7 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 49
+  "rank": 50
  },
  {
   "slug": "nordic-peptides",
@@ -22362,6 +23357,6 @@
   "panelLabels": [],
   "blendProducts": [],
   "blendReports": [],
-  "rank": 50
+  "rank": 51
  }
 ]
