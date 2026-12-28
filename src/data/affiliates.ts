@@ -172,14 +172,17 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'peptidprofi': {
     slug: 'peptidprofi',
     baseUrl: 'https://peptidprofi.de/',
+    // Confirmed active 2026-12-28 by partner email (hello@peptidprofi.de): ref=LABINDEX + code LABINDEX (10% off),
+    // full-cart commission, stacks with Jan 1-4 New Year free-peptide tiers.
     affiliateUrl: 'https://peptidprofi.de/?ref=LABINDEX',
-    isApproved: false,
+    isApproved: true,
     hasProgram: true,
     network: 'In-House',
     signupUrl: 'https://peptidprofi.de/affiliate',
     promoCode: 'LABINDEX',
     discountPercent: 10,
     discountNote: '10% OFF EU/DE orders',
+    codeOnlyOnVendorPage: false,
   },
   'purified-peptide': {
     slug: 'purified-peptide',
@@ -447,6 +450,22 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     promoCode: 'LABINDEX',
     discountPercent: 25,
     discountNote: '25% OFF first order',
+    codeOnlyOnVendorPage: false,
+  },
+  'purity-forge-labs': {
+    slug: 'purity-forge-labs',
+    baseUrl: 'https://purityforgelabs.com/',
+    // Approved 2026-12-28 (support@purityforgelabs.com): ?aff=15, code LABINDEX (10% off excl. Retatrutide/sale),
+    // 15% commission (20% at 10+ monthly orders), 60-day cookie. HELD at isApproved: false because payouts are
+    // strictly Zelle-only (no ACH, Wise, or PayPal). Flip to true only once non-Zelle payout or Verified Partner is active.
+    affiliateUrl: 'https://purityforgelabs.com/?aff=15',
+    isApproved: false,
+    hasProgram: true,
+    network: 'In-House',
+    signupUrl: 'https://purityforgelabs.com/affiliates/',
+    promoCode: 'LABINDEX',
+    discountPercent: 10,
+    discountNote: '10% OFF eligible items (excl. Retatrutide & sale)',
     codeOnlyOnVendorPage: false,
   },
 };

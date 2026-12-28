@@ -161,6 +161,35 @@ export const SEASONAL_PROMOS: SeasonalPromo[] = [
       },
     },
   },
+  {
+    id: 'peptidprofi-newyear-2027',
+    slug: 'peptidprofi',
+    brand: 'PeptidProfi',
+    code: 'LABINDEX',
+    startsAt: '2026-12-28T00:00:00Z',
+    endsAt: '2027-01-04T22:59:59Z',
+    ctaUrl: 'https://peptidprofi.de/new-year?ref=LABINDEX',
+    isSponsored: true,
+    scopes: ['banner', 'deals', 'review'],
+    copy: {
+      en: {
+        badge: 'EU New Year Offer · Jan 1 to Jan 4 (Stacks With LABINDEX)',
+        headline: 'PeptidProfi New Year: Up to €109.80 in Free Peptides + 10% Off (LABINDEX)',
+        summary:
+          'EU/DE New Year offer running Jan 1 through Jan 4, 2027 (23:59 CET): 1 free peptide on orders from €119 (GHK-Cu, KPV, BPC-157, or Melanotan I) and a 2nd free peptide from €179 (Retatrutide, Tesamorelin, or Cagrilintide), worth up to €109.80 total. Stacks with 10% code LABINDEX. Strictly Research Use Only (RUO).',
+        windowLabel: 'Jan 1 to Jan 4',
+        ctaLabel: 'Open PeptidProfi New Year Offer',
+      },
+      de: {
+        badge: 'Neujahrs-Aktion · 01.01. bis 04.01. (Kombiniert mit LABINDEX)',
+        headline: 'PeptidProfi New Year: Bis 109,80 EUR Gratis-Peptide + 10 % Rabatt (LABINDEX)',
+        summary:
+          'Offizielle Neujahrs-Aktion vom 01.01. bis 04.01.2027 (23:59 CET): ab 119 EUR Warenwert 1 Peptid gratis (GHK-Cu, KPV, BPC-157 oder Melanotan I), ab 179 EUR zusaetzlich ein zweites Peptid gratis (Retatrutide, Tesamorelin oder Cagrilintide) im Wert bis 109,80 EUR. Gilt zusaetzlich zum 10-%-Code LABINDEX. Strikt nur Laborforschung (RUO).',
+        windowLabel: '01.01. bis 04.01.',
+        ctaLabel: 'PeptidProfi Neujahrs-Deal oeffnen',
+      },
+    },
+  },
 ];
 
 export function promoText(promo: SeasonalPromo, lang: Lang): SeasonalPromoText {
