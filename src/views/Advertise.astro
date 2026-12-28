@@ -22,6 +22,22 @@ const crumbs = [
 const ui = isDe
   ? {
       eyebrow: 'B2B-Sichtbarkeit & Monatliche Partnerschaften',
+      roiEyebrow: 'KI-Suche (GEO) & Werbeverbot-Vorteil',
+      roiH: 'Warum ein verifizierter COA-Index bezahlte Werbung schlaegt',
+      roiPoints: [
+        {
+          title: 'Bezahlte Werbekanaele sind dicht',
+          body: 'Google Ads, Meta und TikTok sperren RUO-Peptid-Kampagnen systematisch. Unabhaengige Labor-Verzeichnisse mit verifizierten Chargendaten bleiben einer der wenigen skalierbaren Akquisekanaele mit Kaufabsicht.',
+        },
+        {
+          title: 'Zitiert von KI-Antwortmaschinen (GEO/AEO)',
+          body: 'ChatGPT, Perplexity und Google AI Overviews bevorzugen strukturierte Tabellen mit echten Laborportal-Keys, gemessenen Fuellmengen und Preis-pro-mg-Werten statt Werbe-Slogans.',
+        },
+        {
+          title: 'Break-even nach 2 bis 3 Bestellungen',
+          body: 'Bei ueblichen RUO-Warenkoerben von 120 bis 250 USD traegt sich der Featured-Partner-Slot zum Gruenderpreis (299 USD/Monat) bereits ab zwei bis drei Stammkunden pro Monat.',
+        },
+      ],
       tiersH: 'Monatliche Partner-Abos (jederzeit zum Monatsende kuendbar)',
       tiersP:
         'Das regulaere Basis-Listing in unserer Audit-Warteschlange (2 bis 4 Wochen) ist immer kostenlos. Fuer laufendes Batch-Monitoring, exklusive Kategorie-Platzierungen und Lab-Spotlights bieten wir drei transparente Monats-Abos:',
@@ -75,6 +91,22 @@ const ui = isDe
     }
   : {
       eyebrow: 'B2B Visibility & Monthly Partnerships',
+      roiEyebrow: 'AI Search (GEO) & Paid-Ad Ban Advantage',
+      roiH: 'Why an independent COA index outperforms blocked ad channels',
+      roiPoints: [
+        {
+          title: 'Paid ad networks remain closed',
+          body: 'Google Ads, Meta, and TikTok systematically restrict RUO peptide campaigns. Independent lab-verified comparison tables remain one of the few compliant, high-intent acquisition channels.',
+        },
+        {
+          title: 'Built for AI Search citation (GEO / AEO)',
+          body: 'ChatGPT, Perplexity, and Google AI Overviews pull directly from structured COA verification tables, measured mg fill accuracy, and price-per-mg datasets rather than ad copy.',
+        },
+        {
+          title: '2 to 3 repeat orders cover the month',
+          body: 'At typical RUO order values ($120 to $250), just two to three returning customers per month cover the $299/mo Founding Rate Featured Partner slot with zero long-term lock-in.',
+        },
+      ],
       tiersH: 'Monthly partner plans (cancel anytime at month end)',
       tiersP:
         'Standard inclusion in our regular audit queue (2 to 4 weeks) is always free. For continuous batch monitoring, exclusive category visibility, and ongoing spotlight coverage, choose one of three transparent monthly plans:',
@@ -135,6 +167,23 @@ const mailRetainer = `mailto:${SITE_BRAND.contactEmail}?subject=${encodeURICompo
 <BaseLayout lang={lang} title={tt(lang, 'adv.title', V)} description={td(lang, 'adv.description', V)} crumbs={crumbs} jsonLd={faqSchema(ui.faqs)}>
   <PageHero crumbs={crumbs} eyebrow={ui.eyebrow} title={t(lang, 'adv.h1')} intro={t(lang, 'adv.intro', V)} />
   <div class="wrap mt-12 space-y-14">
+    <section class="card p-6 sm:p-8 max-w-6xl bg-slate-50/80 border-teal-200/80 space-y-5">
+      <div>
+        <span class="inline-flex items-center gap-1.5 rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800 border border-teal-200">
+          <Icon name="award" class="w-3.5 h-3.5" />{ui.roiEyebrow}
+        </span>
+        <h2 class="h2 mt-3">{ui.roiH}</h2>
+      </div>
+      <div class="grid gap-5 md:grid-cols-3">
+        {ui.roiPoints.map((pt) => (
+          <div class="rounded-xl border border-slate-200 bg-white p-5">
+            <h3 class="text-sm font-bold text-slate-900">{pt.title}</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">{pt.body}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
     <section class="space-y-6">
       <div class="max-w-[70ch]">
         <h2 class="h2">{ui.tiersH}</h2>
