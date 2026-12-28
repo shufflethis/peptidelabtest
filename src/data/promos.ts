@@ -55,6 +55,35 @@ export const SEASONAL_PROMOS: SeasonalPromo[] = [
     },
   },
   {
+    id: 'arctic-yearend-stockup-2026',
+    slug: 'arctic-lab-supply',
+    brand: 'Arctic Lab Supply',
+    code: 'VENDORS',
+    startsAt: '2026-12-29T05:00:00Z',
+    endsAt: '2027-01-01T08:59:59Z',
+    ctaUrl: 'https://arcticlabsupply.com/?ref=VENDORS',
+    isSponsored: true,
+    scopes: ['banner', 'deals', 'review'],
+    copy: {
+      en: {
+        badge: 'Year-End Stock-Up · Tue Dec 29 to Thu Dec 31',
+        headline: 'Arctic Lab Supply Year-End Stock-Up: Free BPC-157 10mg on Orders $175+',
+        summary:
+          'Partner Year-End Stock-Up running Tuesday Dec 29 through Thursday Dec 31, 2026: get a free BPC-157 10mg vial on orders of $175+ via our partner link with code VENDORS. Strictly Research Use Only (RUO).',
+        windowLabel: 'Dec 29 to Dec 31',
+        ctaLabel: 'Claim Arctic Year-End Offer',
+      },
+      de: {
+        badge: 'Jahresend-Aktion · Di 29.12. bis Do 31.12.',
+        headline: 'Arctic Lab Supply Year-End Stock-Up: Gratis BPC-157 10mg ab 175 USD',
+        summary:
+          'Partner-Jahresendaktion von Dienstag 29.12. bis Donnerstag 31.12.2026: kostenlose BPC-157-10mg-Vial zu jeder Bestellung ab 175 USD ueber unseren Partner-Link mit Code VENDORS. Strikt nur Laborforschung (RUO).',
+        windowLabel: '29.12. bis 31.12.',
+        ctaLabel: 'Arctic Jahresend-Deal oeffnen',
+      },
+    },
+  },
+  {
     id: 'licensed-holiday-bogo-2026',
     slug: 'licensed-peptides',
     brand: 'LicensedPeptides',
