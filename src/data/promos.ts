@@ -55,11 +55,39 @@ export const SEASONAL_PROMOS: SeasonalPromo[] = [
     },
   },
   {
+    id: 'arctic-bogo-tonight-2026',
+    slug: 'arctic-lab-supply',
+    brand: 'Arctic Lab Supply',
+    startsAt: '2026-12-28T09:00:00Z',
+    endsAt: '2026-12-29T08:59:59Z',
+    ctaUrl: 'https://arcticlabsupply.com/?ref=VENDORS',
+    isSponsored: true,
+    scopes: ['banner', 'deals', 'review'],
+    copy: {
+      en: {
+        badge: 'Live Right Now · Ends Tonight 11:59 PM AKST',
+        headline: 'Arctic Lab Supply Flash BOGO: Buy 1, Get 1 Free (Ends Midnight AKST)',
+        summary:
+          'Active now through 11:59 PM Alaska time (Dec 28): Buy 1, get 1 free automatically in cart via our verified partner link (promo codes do not stack during BOGO; orders still qualify via our partner link). Strictly Research Use Only (RUO).',
+        windowLabel: 'Ends 11:59 PM AKST',
+        ctaLabel: 'Claim Arctic BOGO Now',
+      },
+      de: {
+        badge: 'Jetzt aktiv · Endet um 23:59 AKST (08:59 UTC)',
+        headline: 'Arctic Lab Supply Flash-BOGO: 1 kaufen, 1 gratis (nur noch heute Nacht AKST)',
+        summary:
+          'Jetzt aktiv bis 23:59 Uhr Alaska-Zeit (08:59 UTC / 09:59 MEZ): Buy 1, Get 1 Free automatisch im Warenkorb ueber unseren Partner-Link (Gutscheincodes sind waehrend BOGO nicht kombinierbar; Bestellungen ueber den Partner-Link zaehlen voll). Strikt nur Laborforschung (RUO).',
+        windowLabel: 'Endet 23:59 AKST',
+        ctaLabel: 'Arctic BOGO jetzt oeffnen',
+      },
+    },
+  },
+  {
     id: 'arctic-yearend-stockup-2026',
     slug: 'arctic-lab-supply',
     brand: 'Arctic Lab Supply',
     code: 'VENDORS',
-    startsAt: '2026-12-29T05:00:00Z',
+    startsAt: '2026-12-29T09:00:00Z',
     endsAt: '2027-01-01T08:59:59Z',
     ctaUrl: 'https://arcticlabsupply.com/?ref=VENDORS',
     isSponsored: true,
