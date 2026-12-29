@@ -247,6 +247,34 @@ export const SEASONAL_PROMOS: SeasonalPromo[] = [
       },
     },
   },
+  {
+    id: 'purple-glp-bogo-2026',
+    slug: 'purple-peptides',
+    brand: 'Purple Peptides',
+    startsAt: '2026-12-29T16:00:00Z',
+    endsAt: '2026-12-31T07:59:59Z',
+    ctaUrl: 'https://purplepeptides.net/p/LABINDEX',
+    isSponsored: true,
+    scopes: ['banner', 'deals', 'review'],
+    copy: {
+      en: {
+        badge: 'Flash GLP BOGO · Ends Wed Dec 30 Midnight PT',
+        headline: 'Purple Peptides GLP BOGO: Reta-PP & Tirz 2-for-1 + Free 3 mL BAC Water',
+        summary:
+          'Limited-time GLP BOGO free through Wednesday Dec 30, 2026 midnight Pacific: Reta-PP (5mg $49, 10mg $119, 30mg $219 for 2 vials) and Tirzepatide (10mg $99, 30mg $189 for 2 vials), plus 1 free 3 mL BAC water per pair and free US shipping over $199. Auto-applied in cart (does not stack with discount codes). Strictly Research Use Only (RUO).',
+        windowLabel: 'Ends Dec 30 PT',
+        ctaLabel: 'Open Purple Peptides BOGO',
+      },
+      de: {
+        badge: 'Flash GLP-BOGO · Endet Mi 30.12. Mitternacht PT',
+        headline: 'Purple Peptides GLP-BOGO: Reta-PP & Tirz 2-fuer-1 + Gratis 3 mL BAC Water',
+        summary:
+          'Zeitlich begrenztes GLP-BOGO bis Mittwoch 30.12.2026 Mitternacht Pacific (Do 31.12. 08:59 MEZ): Reta-PP (5mg 49 USD, 10mg 119 USD, 30mg 219 USD fuer 2 Vials) und Tirzepatid (10mg 99 USD, 30mg 189 USD fuer 2 Vials) plus 1 gratis 3 mL BAC Water pro Paar und Gratis-US-Versand ab 199 USD. Automatisch im Warenkorb (nicht mit Codes kombinierbar). Strikt nur Laborforschung (RUO).',
+        windowLabel: 'Endet 30.12. PT',
+        ctaLabel: 'Purple Peptides BOGO oeffnen',
+      },
+    },
+  },
 ];
 
 export function promoText(promo: SeasonalPromo, lang: Lang): SeasonalPromoText {

@@ -471,10 +471,11 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'purple-peptides': {
     slug: 'purple-peptides',
     baseUrl: 'https://purplepeptides.net/',
-    // Inbound offer 2026-12-29 (admin@purplepeptides.net): 20% off first order code, 25% first-order commission + 10%
-    // repeat for 12 months. Keep isApproved: false until Adam issues our LABINDEX link/code and confirms non-Zelle payout.
-    affiliateUrl: 'https://purplepeptides.net/',
-    isApproved: false,
+    // Approved 2026-12-29 by Adam (admin@purplepeptides.net): use https://purplepeptides.net/p/LABINDEX (not the
+    // duplicated labindexlabindex URL from the auto-welcome email), code LABINDEX (20% off first order),
+    // 25% first-order commission + 10% repeat for 12 months, monthly PayPal payout (gordenwuebbe@gmail.com).
+    affiliateUrl: 'https://purplepeptides.net/p/LABINDEX',
+    isApproved: true,
     hasProgram: true,
     network: 'In-House',
     signupUrl: 'https://purplepeptides.net/partner-program',
@@ -482,6 +483,31 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     discountPercent: 20,
     discountNote: '20% OFF first order',
     codeOnlyOnVendorPage: false,
+  },
+  'renuvia-labs': {
+    slug: 'renuvia-labs',
+    baseUrl: 'https://renuviaus.com/',
+    // Inbound offer 2026-12-30 (official@renuviaus.com, Andrew Moore): 20% first order + 20% repeat for 12 months,
+    // 10% reader code. Held at isApproved: false until live tracking link/code & non-Zelle payout are confirmed.
+    affiliateUrl: 'https://renuviaus.com/',
+    isApproved: false,
+    hasProgram: true,
+    network: 'In-House',
+    signupUrl: 'https://renuviaus.com/affiliate',
+    promoCode: 'LABINDEX',
+    discountPercent: 10,
+    discountNote: '10% OFF at checkout',
+    codeOnlyOnVendorPage: false,
+  },
+  'oxygenlab': {
+    slug: 'oxygenlab',
+    baseUrl: 'https://www.oxygenlabus.com/',
+    // Inbound free audit queue request 2026-12-30 (oxygenlab.hq@gmail.com, Nael). No affiliate terms confirmed yet.
+    affiliateUrl: 'https://www.oxygenlabus.com/',
+    isApproved: false,
+    hasProgram: true,
+    network: 'In-House',
+    signupUrl: 'https://www.oxygenlabus.com/affiliate-program/',
   },
 };
 
