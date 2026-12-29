@@ -190,6 +190,35 @@ export const SEASONAL_PROMOS: SeasonalPromo[] = [
       },
     },
   },
+  {
+    id: 'evervial-first500-giveaway-2027',
+    slug: 'evervial',
+    brand: 'EverVial',
+    code: 'LABINDEX',
+    startsAt: '2026-12-29T00:00:00Z',
+    endsAt: '2027-02-01T07:59:59Z',
+    ctaUrl: 'https://evervial.com/LABINDEX/first-500',
+    isSponsored: true,
+    scopes: ['banner', 'deals', 'review'],
+    copy: {
+      en: {
+        badge: 'US Launch Giveaway · Draw Jan 31, 2027 (Free Entry)',
+        headline: 'EverVial First-500 Giveaway: Win 10 Vials of BPC-157 10mg + Free First Delivery',
+        summary:
+          'EverVial opens ordering on Jan 31, 2027. Pick one of 500 numbered caps for free to enter the Jan 31 drawing for 10 vials of BPC-157 10mg, plus free first delivery on opening day (stacks with 15% code LABINDEX). Open to US addresses, age 21+ only. Vials are strictly for laboratory research use only (RUO). Affiliate disclosure: we earn a commission on qualifying orders placed through this link.',
+        windowLabel: 'Draw Jan 31',
+        ctaLabel: 'Pick a Free Cap (21+ US)',
+      },
+      de: {
+        badge: 'US-Launch-Gewinnspiel · Ziehung 31.01.2027 (Kostenlos)',
+        headline: 'EverVial First-500 Giveaway: 10 Vials BPC-157 10mg gewinnen + Gratis-Erstversand',
+        summary:
+          'EverVial startet den Verkauf am 31.01.2027. Kostenlos eine von 500 nummerierten Kappen waehlen fuer die Ziehung am 31.01. (10 Vials BPC-157 10mg) plus kostenloser Erstversand zum Start (kombiniert mit 15-%-Code LABINDEX). Nur fuer Teilnehmer ab 21 Jahren mit US-Adresse. Vials sind strikt nur fuer die Laborforschung bestimmt (RUO). Partner-Hinweis: Wir erhalten eine Provision auf qualifizierte Bestellungen ueber diesen Link.',
+        windowLabel: 'Ziehung 31.01.',
+        ctaLabel: 'Kostenlose Kappe waehlen (US 21+)',
+      },
+    },
+  },
 ];
 
 export function promoText(promo: SeasonalPromo, lang: Lang): SeasonalPromoText {
