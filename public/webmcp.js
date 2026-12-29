@@ -118,6 +118,110 @@
         return asText({ totalMatched: list.length, disclaimer: data.disclaimer, reports: list.slice(0, limit) });
       },
     },
+    {
+      name: 'estimate_order_cost',
+      description: 'Estimate net research order subtotal, price per labelled mg, and COA measured-mg-adjusted price per mg across audited shops with verified partner codes.',
+      inputSchema: {
+        type: 'object',
+        properties: {
+          compound: { type: 'string', description: 'Compound slug, e.g. bpc-157, tb-500, ghk-cu, retatrutide, tirzepatide' },
+          quantity: { type: 'integer', minimum: 1, maximum: 20, default: 1 },
+          currency: { type: 'string', enum: ['USD', 'EUR'] },
+          vial_mg: { type: 'number' },
+          vendor_slug: { type: 'string' },
+          in_stock_only: { type: 'boolean', default: true },
+          limit: { type: 'integer', minimum: 1, maximum: 25, default: 10 },
+        },
+        required: ['compound'],
+        additionalProperties: false,
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async function (args, ctx) {
+        var data = await loadIndex(ctx && ctx.signal);
+        var a = args || {};
+        var compound = String(a.compound || '').toLowerCase().trim();
+        var qty = Math.min(20, Math.max(1, Math.round(Number(a.quantity) || 1)));
+        var cur = a.currency ? String(a.currency).toUpperCase() : null;
+        var mg = typeof a.vial_mg === 'number' ? a.vial_mg : null;
+        var vs = a.vendor_slug ? String(a.vendor_slug).toLowerCase().trim() : null;
+        var inStockOnly = a.in_stock_only !== false;
+        var limit = Math.min(25, Math.max(1, Number(a.limit) || 10));
+        var vmap = {};
+        data.vendors.forEach(function (v) { vmap[v.slug] = v; });
+        var list = data.prices
+          .filter(function (p) {
+            if (p.compound !== compound) return false;
+            if (cur && p.currency !== cur) return false;
+            if (mg !== null && p.vialMg !== mg) return false;
+            if (vs && p.vendorSlug !== vs) return false;
+            if (inStockOnly && p.inStock === false) return false;
+            return typeof p.effectivePrice === 'number' && p.effectivePrice > 0;
+          })
+          .map(function (p) {
+            var v = vmap[p.vendorSlug];
+            var coa = data.coas
+              .filter(function (c) {
+                return c.vendorSlug === p.vendorSlug && c.compound === p.compound && c.portalVerified && typeof c.measuredMg === 'number' && typeof c.labelMg === 'number' && c.labelMg > 0;
+              })
+              .sort(function (x, y) { return String(y.testDate || '').localeCompare(String(x.testDate || '')); })[0];
+            var gross = Number((p.effectivePrice * qty).toFixed(2));
+            var disc = v && v.disclosedPartner && typeof v.readerDiscountPercent === 'number' ? v.readerDiscountPercent : 0;
+            var net = Number((gross * (1 - disc / 100)).toFixed(2));
+            var netUnit = Number((p.effectivePrice * (1 - disc / 100)).toFixed(2));
+            var netPerMg = p.vialMg ? Number((netUnit / p.vialMg).toFixed(4)) : null;
+            var fillPct = coa && coa.labelMg ? Number(((coa.measuredMg / coa.labelMg) * 100).toFixed(1)) : null;
+            var adjPerMg = netPerMg !== null && fillPct ? Number((netPerMg / (fillPct / 100)).toFixed(4)) : null;
+            var row = {
+              vendorSlug: p.vendorSlug,
+              vendorName: p.vendorName,
+              region: p.region,
+              vendorScore: p.vendorScore,
+              productName: p.productName,
+              vialMg: p.vialMg,
+              currency: p.currency,
+              unitPrice: p.effectivePrice,
+              grossSubtotal: gross,
+              partnerDiscountPercent: disc,
+              estimatedNetSubtotal: net,
+              estimatedNetPricePerLabelMg: netPerMg,
+              coaFillRatioPct: fillPct,
+              measuredAdjustedPricePerMg: adjPerMg,
+              coaReportId: coa ? coa.reportId : null,
+              freeShippingThreshold: v ? v.freeShippingThreshold || null : null,
+              reviewUrl: p.reviewUrl,
+            };
+            if (v && v.disclosedPartner && v.readerCode) row.partnerCode = v.readerCode;
+            if (p.partnerUrl) row.partnerUrl = p.partnerUrl;
+            return row;
+          })
+          .sort(function (x, y) {
+            return (x.estimatedNetPricePerLabelMg != null ? x.estimatedNetPricePerLabelMg : 1e9) - (y.estimatedNetPricePerLabelMg != null ? y.estimatedNetPricePerLabelMg : 1e9) || x.grossSubtotal - y.grossSubtotal;
+          });
+        return asText({ compound: compound, quantity: qty, totalMatched: list.length, disclaimer: data.disclaimer, estimates: list.slice(0, limit) });
+      },
+    },
+    {
+      name: 'get_methodology_and_docs',
+      description: 'Return PeptideLabIndex 0-to-5 scoring rubric, lab verification rules, open API endpoints, and B2B monthly sponsorship rates.',
+      inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async function (_args, ctx) {
+        var data = await loadIndex(ctx && ctx.signal);
+        return asText({
+          domain: 'www.peptidelabtest.org',
+          counts: data.counts,
+          scoring_formula: { labVerification: '30%', fillAccuracy: '20%', panelDepth: '20%', entityTransparency: '15%', dispatchReliability: '10%', valuePerMg: '5%' },
+          ruo_compliance_policy: 'Strictly Research Use Only (RUO) analytical index. Zero human or veterinary dosing or medical claims.',
+          mcp_endpoint: 'https://www.peptidelabtest.org/api/mcp',
+          advertise_url: 'https://www.peptidelabtest.org/advertise/',
+          b2b_monthly_plans_usd: [
+            { name: 'Batch Monitoring', price_usd_monthly: 149 },
+            { name: 'Exclusive Featured Partner (Founding Rate)', price_usd_monthly: 299, stripe_checkout_url: 'https://buy.stripe.com/7sY9AU9TW97j25H3X44sE0l?client_reference_id=peptidelabtest' },
+            { name: 'Featured Partner + Spotlight Retainer', price_usd_monthly: 499 },
+          ],
+        });
+      },
+    },
   ];
 
   function registerOn(target) {

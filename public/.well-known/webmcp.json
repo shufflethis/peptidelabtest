@@ -57,6 +57,35 @@
       }
     },
     {
+      "name": "estimate_order_cost",
+      "description": "Estimate net research order subtotal, price per labelled mg, and COA measured-mg-adjusted price per mg across audited shops with verified partner codes.",
+      "readOnly": true,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "compound": { "type": "string", "description": "Compound slug, e.g. bpc-157, tb-500, ghk-cu, retatrutide, tirzepatide" },
+          "quantity": { "type": "integer", "minimum": 1, "maximum": 20, "default": 1 },
+          "currency": { "type": "string", "enum": ["USD", "EUR"] },
+          "vial_mg": { "type": "number" },
+          "vendor_slug": { "type": "string" },
+          "in_stock_only": { "type": "boolean", "default": true },
+          "limit": { "type": "integer", "minimum": 1, "maximum": 25, "default": 10 }
+        },
+        "required": ["compound"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_methodology_and_docs",
+      "description": "Return PeptideLabIndex 0-to-5 scoring rubric, lab verification rules, open API endpoints, and B2B monthly sponsorship rates.",
+      "readOnly": true,
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
       "name": "get_page_summary",
       "description": "Return a structured summary of the current PeptideLabIndex page, canonical URL, language, headings, and key links.",
       "readOnly": true,

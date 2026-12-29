@@ -2390,6 +2390,23 @@
         "catalogLotMatch": true,
         "verifiable": true,
         "reportReadAt": "2026-12-28"
+      },
+      {
+        "compound": "tb-500",
+        "shopProductName": "TB-500 10mg (3-vial avg)",
+        "labelMg": 10,
+        "measuredMg": 10.91,
+        "purityPercent": 99.03,
+        "lab": "Freedom Diagnostics Testing",
+        "reportId": "Forg2612281067",
+        "testDate": "2026-12-28",
+        "dateType": "reported",
+        "url": "https://coas.freedomdiagnosticstesting.com/Forg2612281067.pdf",
+        "clientAsPrinted": "Forge Performance Co.",
+        "lotAsPrinted": "TB50010-2612-01-RED-SLV",
+        "catalogLotMatch": null,
+        "verifiable": true,
+        "reportReadAt": "2026-12-29"
       }
     ],
     "panels": {
@@ -2689,7 +2706,8 @@
       "https://coas.freedomdiagnosticstesting.com/Forg2610140522.pdf",
       "https://coas.freedomdiagnosticstesting.com/Forg2610290558.pdf",
       "https://coas.freedomdiagnosticstesting.com/Forg2612181197.pdf",
-      "https://coas.freedomdiagnosticstesting.com/Forg2609030297.pdf"
+      "https://coas.freedomdiagnosticstesting.com/Forg2609030297.pdf",
+      "https://coas.freedomdiagnosticstesting.com/Forg2612281067.pdf"
     ],
     "readAt": "2026-12-28",
     "overallScore": 4.0,
