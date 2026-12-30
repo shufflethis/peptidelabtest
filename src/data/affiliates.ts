@@ -487,8 +487,7 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'renuvia-labs': {
     slug: 'renuvia-labs',
     baseUrl: 'https://renuviaus.com/',
-    // Inbound offer 2026-12-30 (official@renuviaus.com, Andrew Moore): 20% first order + 20% repeat for 12 months,
-    // 10% reader code. Held at isApproved: false until live tracking link/code & non-Zelle payout are confirmed.
+    // 2026-12-30: Andrew Moore approved 20% 12m + code LABINDEX, but portal requires W-9 + ACH-only payout. Declined by user; kept as free editorial listing.
     affiliateUrl: 'https://renuviaus.com/',
     isApproved: false,
     hasProgram: true,
@@ -508,6 +507,16 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     hasProgram: true,
     network: 'In-House',
     signupUrl: 'https://www.oxygenlabus.com/affiliate-program/',
+  },
+  'tmpl': {
+    slug: 'tmpl',
+    baseUrl: 'https://tmpl.club/',
+    // Inbound free editorial audit request 2026-12-30 (support@tmpl.club). Free editorial audit only per vendor.
+    affiliateUrl: 'https://tmpl.club/',
+    isApproved: false,
+    hasProgram: true,
+    network: 'In-House',
+    signupUrl: 'https://tmpl.club/',
   },
 };
 
