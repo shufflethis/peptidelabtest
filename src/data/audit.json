@@ -1,5 +1,429 @@
 [
   {
+    "slug": "frontier-aminos",
+    "name": "Frontier Aminos",
+    "auditStatus": "audited",
+    "shopUrl": "https://www.frontieraminos.com/",
+    "region": "US",
+    "originCountry": "US",
+    "shipsTo": [
+      "US"
+    ],
+    "legalEntity": "Provisionary Holdings LLC (California operations; not affiliated with Frontier Amino Labs)",
+    "registrationNumber": null,
+    "registeredOffice": "California, USA",
+    "businessAddress": null,
+    "businessMailbox": null,
+    "dispatchOrigin": {
+      "country": "US",
+      "state": "CA",
+      "address": null
+    },
+    "testingLabs": [
+      "ILS Laboratories"
+    ],
+    "labEvidenceStatus": {
+      "ILS Laboratories": "lab_reports_read"
+    },
+    "coaAccess": "COA register at /coa indexes 20 products (23 strengths) with own-brand ILS Laboratories Full 7X QC Panel PDFs matched to vial lot codes. All 6 sampled PDFs name Frontier Aminos as client and verify HTTP 200 directly on portal.ils-lab.com/verify/... (HPLC purity, net content, HPLC-RTM identity, ICP-MS heavy metals, PCR sterility, USP <85> endotoxin, and fentanyl screen, plus 3-to-4-vial conformity testing on sampled batches).",
+    "coaExamples": [
+      {
+        "compound": "retatrutide",
+        "shopProductName": "Retatrutide (GLP-RT) 10mg (lot RT10-19)",
+        "labelMg": 10,
+        "measuredMg": 10.4,
+        "purityPercent": 99.75,
+        "lab": "ILS Laboratories",
+        "reportId": "COA-2026-956994 (lot RT10-19)",
+        "testDate": "2026-08-28",
+        "dateType": "reported",
+        "url": "https://portal.ils-lab.com/verify/9fT1VV_a99cOnSuk",
+        "clientAsPrinted": "Frontier Aminos",
+        "lotAsPrinted": "RT10-19",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2026-12-31"
+      },
+      {
+        "compound": "retatrutide",
+        "shopProductName": "Retatrutide (GLP-RT) 30mg (lot RT30-FA02)",
+        "labelMg": 30,
+        "measuredMg": 30.75,
+        "purityPercent": 99.14,
+        "lab": "ILS Laboratories",
+        "reportId": "COA-2026-0VQVLY (lot RT30-FA02)",
+        "testDate": "2026-08-22",
+        "dateType": "reported",
+        "url": "https://portal.ils-lab.com/verify/oefEDFWmSyMCwzUt",
+        "clientAsPrinted": "Frontier Aminos",
+        "lotAsPrinted": "RT30-FA02",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2026-12-31"
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "Tirzepatide (GLP-TZ) 20mg (lot TRZ20-14)",
+        "labelMg": 20,
+        "measuredMg": 20.59,
+        "purityPercent": 99.9,
+        "lab": "ILS Laboratories",
+        "reportId": "COA-2026-957004 (lot TRZ20-14)",
+        "testDate": "2026-07-08",
+        "dateType": "reported",
+        "url": "https://portal.ils-lab.com/verify/hB3Ba9x3-3B5Fggl",
+        "clientAsPrinted": "Frontier Aminos",
+        "lotAsPrinted": "TRZ20-14",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2026-12-31"
+      },
+      {
+        "compound": "bpc-157",
+        "shopProductName": "BPC-157 10mg (lot BPC10-08)",
+        "labelMg": 10,
+        "measuredMg": 10.68,
+        "purityPercent": 99.9,
+        "lab": "ILS Laboratories",
+        "reportId": "COA-2026-957003 (lot BPC10-08)",
+        "testDate": "2026-07-08",
+        "dateType": "reported",
+        "url": "https://portal.ils-lab.com/verify/ZA7Fuqy_qZi5xyCJ",
+        "clientAsPrinted": "Frontier Aminos",
+        "lotAsPrinted": "BPC10-08",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2026-12-31"
+      },
+      {
+        "compound": "ghk-cu",
+        "shopProductName": "GHK-Cu 50mg (lot GHK-14)",
+        "labelMg": 50,
+        "measuredMg": 52.58,
+        "purityPercent": 99.92,
+        "lab": "ILS Laboratories",
+        "reportId": "COA-2026-956992 (lot GHK-14)",
+        "testDate": "2026-09-03",
+        "dateType": "reported",
+        "url": "https://portal.ils-lab.com/verify/0HmaOGJrOLD_6PWF",
+        "clientAsPrinted": "Frontier Aminos",
+        "lotAsPrinted": "GHK-14",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2026-12-31"
+      }
+    ],
+    "coaStats": {
+      "opened": 6,
+      "portalVerified": 6,
+      "purityMin": 99.14,
+      "purityMax": 99.92,
+      "purityMedian": 99.89,
+      "fillMinPct": 102.5,
+      "fillMaxPct": 106.8
+    },
+    "panels": {
+      "purity": true,
+      "identity": true,
+      "quantity": true,
+      "endotoxin": true,
+      "sterility": true,
+      "heavyMetals": true,
+      "tfa": false,
+      "residualSolvents": false
+    },
+    "panelLabels": [
+      "HPLC purity",
+      "HPLC-RTM identity",
+      "Net content",
+      "ICP-MS heavy metals",
+      "PCR sterility",
+      "USP <85> endotoxin",
+      "Fentanyl screen"
+    ],
+    "paymentMethods": [
+      "not fully published pre-checkout"
+    ],
+    "freeShippingThreshold": "Free shipping on 3-vial packs or any 5+ mixed vials (US only)",
+    "dispatchInfo": "US-only ambient lyophilized shipping from California-based operations; typical order processing 1 to 2 business days after payment verification. Free shipping on 3-vial packs or any 5+ mixed vials.",
+    "products": [
+      {
+        "compound": "retatrutide",
+        "shopProductName": "Retatrutide (GLP-RT) 10mg",
+        "vialMg": 10,
+        "price": 45.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/glp-rt",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 4.599
+      },
+      {
+        "compound": "retatrutide",
+        "shopProductName": "Retatrutide (GLP-RT) 30mg",
+        "vialMg": 30,
+        "price": 94.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/glp-rt",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 3.1663
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "Tirzepatide (GLP-TZ) 20mg",
+        "vialMg": 20,
+        "price": 45.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/glp-tz",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 2.2995
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "Tirzepatide (GLP-TZ) 40mg",
+        "vialMg": 40,
+        "price": 81.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/glp-tz",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 2.0497
+      },
+      {
+        "compound": "bpc-157",
+        "shopProductName": "BPC-157 10mg",
+        "vialMg": 10,
+        "price": 32.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/bpc-157",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 3.299
+      },
+      {
+        "compound": "ghk-cu",
+        "shopProductName": "GHK-Cu 50mg",
+        "vialMg": 50,
+        "price": 21.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/ghk-cu",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 0.4398
+      },
+      {
+        "compound": "tesamorelin",
+        "shopProductName": "Tesamorelin 10mg",
+        "vialMg": 10,
+        "price": 54.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/tesamorelin",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 5.499
+      },
+      {
+        "compound": "semax",
+        "shopProductName": "Semax 10mg",
+        "vialMg": 10,
+        "price": 37.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/semax",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 3.799
+      },
+      {
+        "compound": "selank",
+        "shopProductName": "Selank 10mg",
+        "vialMg": 10,
+        "price": 34.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/selank",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 3.499
+      },
+      {
+        "compound": "kpv",
+        "shopProductName": "KPV 10mg",
+        "vialMg": 10,
+        "price": 37.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/kpv",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 3.799
+      },
+      {
+        "compound": "aod-9604",
+        "shopProductName": "AOD-9604 5mg",
+        "vialMg": 5,
+        "price": 34.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/aod-9604",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 6.998
+      },
+      {
+        "compound": "5-amino-1mq",
+        "shopProductName": "5-Amino-MQ 50mg",
+        "vialMg": 50,
+        "price": 44.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/5-amino-mq",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 0.8998
+      },
+      {
+        "compound": "mots-c",
+        "shopProductName": "MOTS-C 40mg",
+        "vialMg": 40,
+        "price": 89.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/mots-c",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 2.2497
+      },
+      {
+        "compound": "epithalon",
+        "shopProductName": "Epithalon 50mg",
+        "vialMg": 50,
+        "price": 79.99,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://www.frontieraminos.com/product/epithalon",
+        "inStock": true,
+        "priceReadAt": "2026-12-31",
+        "stockReadAt": "2026-12-31",
+        "pricePerMg": 1.5998
+      }
+    ],
+    "blendProducts": [
+      {
+        "blend": "klow",
+        "shopProductName": "KLOW 80mg",
+        "price": 74.99,
+        "currency": "USD",
+        "inStock": true,
+        "url": "https://www.frontieraminos.com/product/klow"
+      },
+      {
+        "blend": "glow",
+        "shopProductName": "GLOW 70mg",
+        "price": 54.99,
+        "currency": "USD",
+        "inStock": true,
+        "url": "https://www.frontieraminos.com/product/glow"
+      },
+      {
+        "blend": "wolverine-bpc-157-tb-500",
+        "shopProductName": "BPC-157 + TB-500 10mg",
+        "price": 59.99,
+        "currency": "USD",
+        "inStock": true,
+        "url": "https://www.frontieraminos.com/product/bpc-157-tb-500"
+      },
+      {
+        "blend": "cjc-1295-ipamorelin",
+        "shopProductName": "CJC-1295 + Ipamorelin 10mg",
+        "price": 43.99,
+        "currency": "USD",
+        "inStock": true,
+        "url": "https://www.frontieraminos.com/product/cjc-1295-ipamorelin"
+      }
+    ],
+    "blendReports": [
+      {
+        "blend": "klow",
+        "lab": "ILS Laboratories",
+        "reportId": "COA-2026-956995 (lot KLW07)",
+        "purityPercent": 99.87,
+        "url": "https://portal.ils-lab.com/verify/wcz2wjKUEpdtEikw",
+        "verifiable": true
+      }
+    ],
+    "subscores": {
+      "labVerification": 9,
+      "fillAccuracy": 9,
+      "panelDepth": 8,
+      "entityTransparency": 7,
+      "dispatchReliability": 7,
+      "valuePerMg": 9
+    },
+    "overallScore": 4.2,
+    "verdict": "Frontier Aminos (Provisionary Holdings LLC, California operations) earns a top-tier US audit score for pairing full 7X ILS Laboratories panels with some of the sharpest US per-mg pricing in the index. All 6 sampled batch PDFs name Frontier Aminos directly, verify HTTP 200 on portal.ils-lab.com, hit tight 102.5% to 106.8% fill accuracy (99.14% to 99.92% purity), and include ICP-MS heavy metals, PCR sterility, USP <85> endotoxin, and fentanyl screening. Minor deductions reflect HPLC retention-time identity (no LC-MS), unindexed LLC filing number/street address, and limited pre-checkout payment disclosure.",
+    "summary": "California-operated US research peptide vendor (Provisionary Holdings LLC) indexing 20 products (23 strengths) with own-brand 7X ILS Laboratories QC panels (purity, net mass, ICP-MS heavy metals, PCR sterility, USP <85> endotoxin, fentanyl screen) and sharp US pricing.",
+    "strengths": [
+      "All 6 sampled own-brand ILS Laboratories COAs verify HTTP 200 directly on portal.ils-lab.com/verify/... naming Frontier Aminos with matching vial lot codes",
+      "Full 7X QC panel on every sampled batch: HPLC purity (99.14% to 99.92%), tight net mass (102.5% to 106.8% with 3-to-4-vial conformity runs), ICP-MS heavy metals (ND), PCR sterility (No Growth), USP <85> endotoxin, and fentanyl screen",
+      "Very sharp US pricing for full 7X-tested vials: Retatrutide 10mg $45.99 ($4.60/mg), Tirzepatide 20mg $45.99 ($2.30/mg), BPC-157 10mg $32.99 ($3.30/mg), GHK-Cu 50mg $21.99 ($0.44/mg), KLOW 80mg $74.99",
+      "Clear legal entity disclosure (Provisionary Holdings LLC), explicit non-affiliation disclaimer regarding Frontier Amino Labs, and clear US shipping policy"
+    ],
+    "weaknesses": [
+      "ILS Laboratories identity confirmation relies on HPLC retention-time matching rather than LC-MS mass spectrometry",
+      "LLC filing number, physical street address, and full checkout payment methods are not published pre-checkout",
+      "Several specialty SKUs (including NAD+ 1500mg and mist applicators) were sold out at audit time; ambient-only US shipping with no cold-chain option"
+    ],
+    "subscore_reasons": {
+      "labVerification": "20 products (23 strengths) indexed with lot-matched own-brand ILS Laboratories PDFs; 6 of 6 sampled certificates verify HTTP 200 on portal.ils-lab.com/verify/... naming Frontier Aminos.",
+      "fillAccuracy": "Measured net content across all 6 verified PDFs stays tightly within 102.5% (Retatrutide 30mg: 30.75 mg) to 106.8% (BPC-157 10mg: 10.68 mg), with 3-to-4-vial conformity testing on sampled batches.",
+      "panelDepth": "Full 7X ILS QC panels cover HPLC purity, net mass, ICP-MS heavy metals, PCR sterility, USP <85> endotoxin, and fentanyl screen; identity is confirmed via HPLC retention time rather than LC-MS.",
+      "entityTransparency": "Names Provisionary Holdings LLC (California operations) and explicitly clarifies non-affiliation with Frontier Amino Labs; LLC filing number and street address are not published.",
+      "dispatchReliability": "Clear US-only shipping policy (1 to 2 business day processing, ambient shipping, free shipping on 3-vial packs or 5+ mixed vials); full payment methods not published pre-checkout.",
+      "valuePerMg": "Highly competitive US per-mg pricing for full 7X-tested batches (Retatrutide 10mg $4.60/mg, 30mg $3.17/mg; Tirzepatide 20mg $2.30/mg; BPC-157 10mg $3.30/mg; GHK-Cu 50mg $0.44/mg)."
+    },
+    "notes": "Read-only desk audit on 2026-12-31 following an inbound listing request from admin@frontieraminos.com (Fritz Frontier). Six own-brand ILS Laboratories PDFs (COA-2026-956994, COA-2026-0VQVLY, COA-2026-957004, COA-2026-957003, COA-2026-956992, COA-2026-956995) were read and all 6 ILS portal verification URLs returned HTTP 200. Catalog prices read directly from frontieraminos.com/shop and product pages. Note: BPC-157 10mg lot BPC10-08 reported USP <85> endotoxin at 0.494 EU/mL; other sampled lots measured <=0.05 to 0.121 EU/mL. No test order was placed.",
+    "sources": [
+      "https://www.frontieraminos.com/",
+      "https://www.frontieraminos.com/shop",
+      "https://www.frontieraminos.com/coa",
+      "https://www.frontieraminos.com/about-us",
+      "https://www.frontieraminos.com/shipping-policy",
+      "https://www.frontieraminos.com/legal/partner-program-terms",
+      "https://www.frontieraminos.com/legal/terms-and-conditions-policy",
+      "https://portal.ils-lab.com/verify/9fT1VV_a99cOnSuk",
+      "https://portal.ils-lab.com/verify/oefEDFWmSyMCwzUt",
+      "https://portal.ils-lab.com/verify/hB3Ba9x3-3B5Fggl",
+      "https://portal.ils-lab.com/verify/ZA7Fuqy_qZi5xyCJ",
+      "https://portal.ils-lab.com/verify/0HmaOGJrOLD_6PWF",
+      "https://portal.ils-lab.com/verify/wcz2wjKUEpdtEikw"
+    ],
+    "readAt": "2026-12-31",
+    "rank": 1
+  },
+  {
     "slug": "licensed-peptides",
     "name": "Licensed Peptides",
     "shopUrl": "https://licensedpeptides.com",
@@ -547,7 +971,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 1
+    "rank": 2
   },
   {
     "slug": "24peptides",
@@ -1301,7 +1725,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 2
+    "rank": 3
   },
   {
     "slug": "arctic-lab-supply",
@@ -1997,7 +2421,7 @@
         "note": "report page on the shop site; values not recorded"
       }
     ],
-    "rank": 3
+    "rank": 4
   },
   {
     "slug": "forge-performance-co",
@@ -2823,7 +3247,7 @@
         "note": "2-vial Freedom Diagnostics average: Ipamorelin 5.09 mg + CJC-1295 (No DAC) 4.91 mg (9.99 mg combined), plus passing endotoxin, microbial PCR, ICP-MS heavy metals and fentanyl screens."
       }
     ],
-    "rank": 4
+    "rank": 5
   },
   {
     "slug": "source-research",
@@ -3170,7 +3594,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 5
+    "rank": 6
   },
   {
     "slug": "ion-peptide",
@@ -3627,7 +4051,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 6
+    "rank": 7
   },
   {
     "slug": "nextself-labs",
@@ -4261,7 +4685,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 7
+    "rank": 8
   },
   {
     "slug": "particle-peptides",
@@ -4747,7 +5171,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 8,
+    "rank": 9,
     "pricesExcludeVat": true
   },
   {
@@ -5133,7 +5557,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 9
+    "rank": 10
   },
   {
     "slug": "purity-forge-labs",
@@ -5628,7 +6052,7 @@
       "https://portal.ils-lab.com/verify/mBXip8mx5nCZtY5R"
     ],
     "readAt": "2026-12-28",
-    "rank": 10
+    "rank": 11
   },
   {
     "slug": "elyvera",
@@ -5950,7 +6374,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 11
+    "rank": 12
   },
   {
     "slug": "novacell-peptides",
@@ -6209,7 +6633,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 12
+    "rank": 13
   },
   {
     "slug": "certa-peptides",
@@ -6952,7 +7376,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 13
+    "rank": 14
   },
   {
     "slug": "helion-research",
@@ -7292,7 +7716,7 @@
         "note": "published on coa.html; GLOW 70mg not currently listed in live 11-item products.json catalog"
       }
     ],
-    "rank": 14
+    "rank": 15
   },
   {
     "slug": "renuvia-labs",
@@ -7724,7 +8148,7 @@
       "https://coas.freedomdiagnosticstesting.com/Renu2610291411.pdf"
     ],
     "readAt": "2026-12-30",
-    "rank": 15
+    "rank": 16
   },
   {
     "slug": "peptidprofi",
@@ -8375,7 +8799,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 16
+    "rank": 17
   },
   {
     "slug": "simple-peptide",
@@ -8611,7 +9035,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 17
+    "rank": 18
   },
   {
     "slug": "bluum-peptides",
@@ -8836,7 +9260,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 18
+    "rank": 19
   },
   {
     "slug": "ez-peptides",
@@ -9398,7 +9822,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 19
+    "rank": 20
   },
   {
     "slug": "ghostlabz-research",
@@ -10276,7 +10700,7 @@
         "note": "values as shown on the shop page (shop copy)"
       }
     ],
-    "rank": 20
+    "rank": 21
   },
   {
     "slug": "glowing-peptides",
@@ -10531,7 +10955,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 21
+    "rank": 22
   },
   {
     "slug": "peptid24",
@@ -11145,7 +11569,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 22
+    "rank": 23
   },
   {
     "slug": "purple-peptides",
@@ -12142,7 +12566,7 @@
       "https://purplepeptides.net/coas/dsip"
     ],
     "readAt": "2026-12-29",
-    "rank": 23
+    "rank": 24
   },
   {
     "slug": "ascension-peptides",
@@ -12729,7 +13153,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 24
+    "rank": 25
   },
   {
     "slug": "avellon-peptides",
@@ -13223,7 +13647,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 25
+    "rank": 26
   },
   {
     "slug": "biolongevity-labs",
@@ -13590,7 +14014,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 26
+    "rank": 27
   },
   {
     "slug": "core-peptides",
@@ -14272,7 +14696,7 @@
         "note": "shop states >99% purity by HPLC"
       }
     ],
-    "rank": 27
+    "rank": 28
   },
   {
     "slug": "mizan-supply",
@@ -14440,7 +14864,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 28
+    "rank": 29
   },
   {
     "slug": "primal-peptides",
@@ -14698,7 +15122,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 29
+    "rank": 30
   },
   {
     "slug": "real-peptides",
@@ -15356,7 +15780,7 @@
         "readAt": "2026-11-21"
       }
     ],
-    "rank": 30
+    "rank": 31
   },
   {
     "slug": "bioboostx",
@@ -15643,7 +16067,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 31
+    "rank": 32
   },
   {
     "slug": "molequa",
@@ -16287,7 +16711,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 32
+    "rank": 33
   },
   {
     "slug": "drakon-peptides",
@@ -16496,7 +16920,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 33
+    "rank": 34
   },
   {
     "slug": "genesis-peptides",
@@ -17077,7 +17501,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 34
+    "rank": 35
   },
   {
     "slug": "tmpl",
@@ -17286,7 +17710,7 @@
       "https://coas.freedomdiagnosticstesting.com/Opti2611231005.pdf"
     ],
     "readAt": "2026-12-30",
-    "rank": 35
+    "rank": 36
   },
   {
     "slug": "limitless-life-nootropics",
@@ -17580,7 +18004,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 36
+    "rank": 37
   },
   {
     "slug": "oxygenlab",
@@ -18342,7 +18766,7 @@
       "https://coas.freedomdiagnosticstesting.com/JBL2609100504.pdf"
     ],
     "readAt": "2026-12-30",
-    "rank": 37
+    "rank": 38
   },
   {
     "slug": "penguin-peptides",
@@ -18539,7 +18963,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 38
+    "rank": 39
   },
   {
     "slug": "purified-peptide",
@@ -19132,7 +19556,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 39
+    "rank": 40
   },
   {
     "slug": "evervial",
@@ -19861,7 +20285,7 @@
         "note": "Manufacturer-ordered Janoshik report lists GHK-Cu 47.84 mg + BPC-157 9.46 mg + TB-500 (TB4) 9.12 mg (66.42 mg combined)."
       }
     ],
-    "rank": 40
+    "rank": 41
   },
   {
     "slug": "fit-peptides",
@@ -20071,7 +20495,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 41
+    "rank": 42
   },
   {
     "slug": "pure-peptides",
@@ -20588,7 +21012,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 42
+    "rank": 43
   },
   {
     "slug": "white-label-labs",
@@ -20893,7 +21317,7 @@
         "note": "Freedom Diagnostics reports 5.12 mg Ipamorelin and 5.71 mg CJC-1295 (10.83 mg combined)"
       }
     ],
-    "rank": 43
+    "rank": 44
   },
   {
     "slug": "peptides-eu",
@@ -21523,7 +21947,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 44
+    "rank": 45
   },
   {
     "slug": "cenexa-labs",
@@ -22119,7 +22543,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 45
+    "rank": 46
   },
   {
     "slug": "onyx-peptides",
@@ -22448,7 +22872,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 46
+    "rank": 47
   },
   {
     "slug": "biotech-peptides",
@@ -22876,7 +23300,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 47
+    "rank": 48
   },
   {
     "slug": "glacier-aminos",
@@ -23105,7 +23529,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 48
+    "rank": 49
   },
   {
     "slug": "pepup-performance",
@@ -23493,7 +23917,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 49
+    "rank": 50
   },
   {
     "slug": "modern-aminos",
@@ -23753,7 +24177,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 50
+    "rank": 51
   },
   {
     "slug": "biolab-shop",
@@ -23936,7 +24360,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 51
+    "rank": 52
   },
   {
     "slug": "pen-peptide",
@@ -24361,7 +24785,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 52
+    "rank": 53
   },
   {
     "slug": "peptide-pro",
@@ -24442,7 +24866,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 53
+    "rank": 54
   },
   {
     "slug": "nordic-peptides",
@@ -24795,6 +25219,6 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 54
+    "rank": 55
   }
 ]

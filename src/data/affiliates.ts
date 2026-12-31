@@ -518,6 +518,17 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     network: 'In-House',
     signupUrl: 'https://tmpl.club/',
   },
+  'frontier-aminos': {
+    slug: 'frontier-aminos',
+    baseUrl: 'https://www.frontieraminos.com/',
+    // Inbound listing request 2026-12-31 (admin@frontieraminos.com, Fritz Frontier): 10%-18% affiliate + 10% reader code offered.
+    // Held at isApproved: false until non-W-9 PayPal/Wise payout or Featured Partner onboarding is confirmed.
+    affiliateUrl: 'https://www.frontieraminos.com/',
+    isApproved: false,
+    hasProgram: true,
+    network: 'In-House',
+    signupUrl: 'https://partners.frontieraminos.com/create-account',
+  },
 };
 
 export function resolveVendorLink(slug: string): {
