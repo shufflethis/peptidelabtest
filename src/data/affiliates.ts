@@ -529,6 +529,17 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     network: 'In-House',
     signupUrl: 'https://partners.frontieraminos.com/create-account',
   },
+  'hello-stacks': {
+    slug: 'hello-stacks',
+    baseUrl: 'https://hellostacks.com/',
+    // Inbound audit & partner outreach 2027-01-01 (johnny@gethellostacks.com, Johnny Vu): 40% total split (e.g. 25% comm + 15% code).
+    // Held at isApproved: false until non-W-9 PayPal/Wise payout and live tracking link/code are confirmed.
+    affiliateUrl: 'https://hellostacks.com/',
+    isApproved: false,
+    hasProgram: true,
+    network: 'In-House',
+    signupUrl: 'https://hellostacks.com/affiliate-registration/',
+  },
 };
 
 export function resolveVendorLink(slug: string): {

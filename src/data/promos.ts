@@ -246,6 +246,34 @@ export const SEASONAL_PROMOS: SeasonalPromo[] = [
       },
     },
   },
+  {
+    id: 'purple-newyear-bogo-1usd-2027',
+    slug: 'purple-peptides',
+    brand: 'Purple Peptides',
+    startsAt: '2026-12-31T16:00:00Z',
+    endsAt: '2027-01-02T07:59:59Z',
+    ctaUrl: 'https://purplepeptides.net/p/LABINDEX',
+    isSponsored: true,
+    scopes: ['banner', 'deals', 'review'],
+    copy: {
+      en: {
+        badge: "New Year's 48h Event · Ends Fri Jan 1 Midnight PT",
+        headline: "Purple Peptides New Year's Event: Buy 1, Get 1 for $1 (Vials & Blends)",
+        summary:
+          '48-hour New Year sale running through Friday Jan 1, 2027 midnight Pacific: buy one single compound or blend and get the second matching vial for $1 (e.g. 2x Reta-PP 10mg $120, 2x BPC-157 10mg $80, 2x GHK-Cu 50mg $50; excludes kits, BAC water, and Purple Volume Box; does not stack with discount codes). Strictly Research Use Only (RUO).',
+        windowLabel: 'Ends Jan 1 PT',
+        ctaLabel: 'Open Purple Peptides $1 BOGO',
+      },
+      de: {
+        badge: 'Neujahrs-48h-Aktion · Endet Fr 01.01. Mitternacht PT',
+        headline: 'Purple Peptides Neujahrs-Aktion: 1 kaufen, 2. Vial fuer 1 USD (Vials & Blends)',
+        summary:
+          '48-Stunden-Neujahrsaktion bis Freitag 01.01.2027 Mitternacht Pacific (Sa 02.01. 08:59 MEZ): 1 Einzel-Peptid oder Blend kaufen und die zweite gleiche Vial fuer 1 USD erhalten (z. B. 2x Reta-PP 10mg 120 USD, 2x BPC-157 10mg 80 USD, 2x GHK-Cu 50mg 50 USD; ohne Kits, BAC Water und Volume Box; nicht mit Codes kombinierbar). Strikt nur Laborforschung (RUO).',
+        windowLabel: 'Endet 01.01. PT',
+        ctaLabel: 'Purple Peptides 1-USD-BOGO oeffnen',
+      },
+    },
+  },
 ];
 
 export function promoText(promo: SeasonalPromo, lang: Lang): SeasonalPromoText {

@@ -3250,6 +3250,661 @@
     "rank": 5
   },
   {
+    "slug": "hello-stacks",
+    "name": "Hello Stacks",
+    "auditStatus": "audited",
+    "shopUrl": "https://hellostacks.com/",
+    "region": "US",
+    "originCountry": "US",
+    "shipsTo": [
+      "US"
+    ],
+    "legalEntity": "PranaCore Life Inc., 3330 Harbor Blvd., 2nd Floor, Costa Mesa, CA 92626, USA",
+    "registrationNumber": null,
+    "registeredOffice": "Costa Mesa, California, USA",
+    "businessAddress": "3330 Harbor Blvd., 2nd Floor, Costa Mesa, CA 92626",
+    "businessMailbox": null,
+    "dispatchOrigin": {
+      "country": "US",
+      "state": "CA",
+      "address": "3330 Harbor Blvd., 2nd Floor, Costa Mesa, CA 92626"
+    },
+    "testingLabs": [
+      "Vanguard Laboratory"
+    ],
+    "labEvidenceStatus": {
+      "Vanguard Laboratory": "lab_reports_read"
+    },
+    "coaAccess": "Lab Tests archive at /lab-tests/ and /coa publishes 30 lot-matched Vanguard Laboratory (A2LA #6377.01.01) own-brand PDFs naming Hello Stacks directly, paired with 31 verifiedbyvanguard.com verification links (5 of 5 sampled verification links returned HTTP 200). Each sampled certificate covers HPLC-UV/VIS purity (>99.80%), quantitative assay (net content), and LAL endotoxin screening (<5.00 EU/mg).",
+    "coaExamples": [
+      {
+        "compound": "bpc-157",
+        "shopProductName": "BPC-157 10mg (lot VR10808250001-10)",
+        "labelMg": 10,
+        "measuredMg": 11.68,
+        "purityPercent": 99.8,
+        "lab": "Vanguard Laboratory",
+        "reportId": "V260407-4 023",
+        "testDate": "2026-04-16",
+        "dateType": "reported",
+        "url": "https://verifiedbyvanguard.com/verify/586bd984-ec34-4287-9bea-498630d331b7",
+        "clientAsPrinted": "Hello Stacks",
+        "lotAsPrinted": "VR10808250001-10",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-01"
+      },
+      {
+        "compound": "retatrutide",
+        "shopProductName": "HS-RT (GLP-R) 10mg (lot VR108082500001-10)",
+        "labelMg": 10,
+        "measuredMg": 10.64,
+        "purityPercent": 99.8,
+        "lab": "Vanguard Laboratory",
+        "reportId": "V260407-4 020",
+        "testDate": "2026-04-16",
+        "dateType": "reported",
+        "url": "https://hellostacks.com/wp-content/uploads/coa/HS-RT_10mg.pdf",
+        "clientAsPrinted": "Hello Stacks",
+        "lotAsPrinted": "VR108082500001-10",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-01"
+      },
+      {
+        "compound": "retatrutide",
+        "shopProductName": "HS-RT (GLP-R) 20mg (lot VR108082500001-20)",
+        "labelMg": 20,
+        "measuredMg": 18.93,
+        "purityPercent": 99.8,
+        "lab": "Vanguard Laboratory",
+        "reportId": "V260407-4 010",
+        "testDate": "2026-04-16",
+        "dateType": "reported",
+        "url": "https://hellostacks.com/wp-content/uploads/coa/HS-RT_20mg.pdf",
+        "clientAsPrinted": "Hello Stacks",
+        "lotAsPrinted": "VR108082500001-20",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-01"
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "HS-TZ (GLP-T) 30mg (lot VR108082500001-30)",
+        "labelMg": 30,
+        "measuredMg": 27.91,
+        "purityPercent": 99.8,
+        "lab": "Vanguard Laboratory",
+        "reportId": "V260407-4 013",
+        "testDate": "2026-04-16",
+        "dateType": "reported",
+        "url": "https://hellostacks.com/wp-content/uploads/coa/HS-TZ_30mg.pdf",
+        "clientAsPrinted": "Hello Stacks",
+        "lotAsPrinted": "VR108082500001-30",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-01"
+      },
+      {
+        "compound": "ghk-cu",
+        "shopProductName": "GHK-Cu 50mg (lot VR108082500001-50)",
+        "labelMg": 50,
+        "measuredMg": 55.84,
+        "purityPercent": 99.8,
+        "lab": "Vanguard Laboratory",
+        "reportId": "V260407-4 002",
+        "testDate": "2026-04-20",
+        "dateType": "reported",
+        "url": "https://hellostacks.com/wp-content/uploads/coa/GHK-Cu_50mg.pdf",
+        "clientAsPrinted": "Hello Stacks",
+        "lotAsPrinted": "VR108082500001-50",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-01"
+      }
+    ],
+    "coaStats": {
+      "opened": 6,
+      "portalVerified": 6,
+      "purityMin": 99.8,
+      "purityMax": 99.8,
+      "purityMedian": 99.8,
+      "fillMinPct": 93.0,
+      "fillMaxPct": 116.8
+    },
+    "panels": {
+      "purity": true,
+      "identity": false,
+      "quantity": true,
+      "endotoxin": true,
+      "sterility": false,
+      "heavyMetals": false,
+      "tfa": false,
+      "residualSolvents": false
+    },
+    "panelLabels": [
+      "HPLC purity",
+      "Quantitative assay",
+      "LAL endotoxin"
+    ],
+    "paymentMethods": [
+      "All major credit cards"
+    ],
+    "freeShippingThreshold": "$150 after discounts (otherwise $9.95 standard, $15 HI, $40 US Overnight)",
+    "dispatchInfo": "US-only shipping from Costa Mesa, California. Orders placed and paid before 2:00 PM PT typically ship the same business day. Standard shipping $9.95 ($15 HI), free over $150; US Overnight $40. Accepts all major credit cards.",
+    "products": [
+      {
+        "compound": "retatrutide",
+        "shopProductName": "HS-RT 10mg",
+        "vialMg": 10,
+        "price": 79.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/hs-rt-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 7.9
+      },
+      {
+        "compound": "retatrutide",
+        "shopProductName": "HS-RT 20mg",
+        "vialMg": 20,
+        "price": 139.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/gr-20mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 6.95
+      },
+      {
+        "compound": "retatrutide",
+        "shopProductName": "HS-RT 40mg",
+        "vialMg": 40,
+        "price": 199.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/hs-rt-40mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 4.975
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "HS-TZ 10mg",
+        "vialMg": 10,
+        "price": 99.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/gt-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 9.9
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "HS-TZ 30mg",
+        "vialMg": 30,
+        "price": 159.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/gt-30mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 5.3
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "HS-TZ 60mg",
+        "vialMg": 60,
+        "price": 229.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/gt-60mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 3.8167
+      },
+      {
+        "compound": "semaglutide",
+        "shopProductName": "HS-SM 10mg",
+        "vialMg": 10,
+        "price": 69.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/gs-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 6.9
+      },
+      {
+        "compound": "semaglutide",
+        "shopProductName": "HS-SM 20mg",
+        "vialMg": 20,
+        "price": 99.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/hs-sm-20mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 4.95
+      },
+      {
+        "compound": "bpc-157",
+        "shopProductName": "BPC-157 10mg",
+        "vialMg": 10,
+        "price": 49.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/bpc-157/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 4.9
+      },
+      {
+        "compound": "tb-500",
+        "shopProductName": "Thymosin Beta-4 (TB-500) 10mg",
+        "vialMg": 10,
+        "price": 59.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/thymosin-beta-4-tb500-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 5.9
+      },
+      {
+        "compound": "ghk-cu",
+        "shopProductName": "GHK-Cu 50mg",
+        "vialMg": 50,
+        "price": 39.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/ghk-cu-50mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 0.78
+      },
+      {
+        "compound": "ghk-cu",
+        "shopProductName": "GHK-Cu 100mg",
+        "vialMg": 100,
+        "price": 69.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/ghk-cu-100mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 0.69
+      },
+      {
+        "compound": "tesamorelin",
+        "shopProductName": "Tesamorelin 10mg",
+        "vialMg": 10,
+        "price": 79.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/tesamorelin-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 7.9
+      },
+      {
+        "compound": "tesamorelin",
+        "shopProductName": "Tesamorelin 20mg",
+        "vialMg": 20,
+        "price": 129.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/tesamorelin-20mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 6.45
+      },
+      {
+        "compound": "ipamorelin",
+        "shopProductName": "Ipamorelin 10mg",
+        "vialMg": 10,
+        "price": 49.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/ipamorelin-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 4.9
+      },
+      {
+        "compound": "nad-plus",
+        "shopProductName": "NAD+ 500mg",
+        "vialMg": 500,
+        "price": 59.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/nad-500mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 0.118
+      },
+      {
+        "compound": "nad-plus",
+        "shopProductName": "NAD+ 1000mg",
+        "vialMg": 1000,
+        "price": 89.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/nad-1000mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 0.089
+      },
+      {
+        "compound": "mots-c",
+        "shopProductName": "MOTS-C 10mg",
+        "vialMg": 10,
+        "price": 59.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/mots-c-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 5.9
+      },
+      {
+        "compound": "mots-c",
+        "shopProductName": "MOTS-C 40mg",
+        "vialMg": 40,
+        "price": 119.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/mots-c-40mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 2.975
+      },
+      {
+        "compound": "ss-31",
+        "shopProductName": "SS-31 10mg",
+        "vialMg": 10,
+        "price": 49.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/ss-31-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 4.9
+      },
+      {
+        "compound": "epithalon",
+        "shopProductName": "Epithalon 10mg",
+        "vialMg": 10,
+        "price": 39.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/epithalon-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 3.9
+      },
+      {
+        "compound": "semax",
+        "shopProductName": "Semax 10mg",
+        "vialMg": 10,
+        "price": 49.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/semax-30mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 4.9
+      },
+      {
+        "compound": "selank",
+        "shopProductName": "Selank 10mg",
+        "vialMg": 10,
+        "price": 45.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/selank-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 4.5
+      },
+      {
+        "compound": "kpv",
+        "shopProductName": "KPV 10mg",
+        "vialMg": 10,
+        "price": 49.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/kpv-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 4.9
+      },
+      {
+        "compound": "aod-9604",
+        "shopProductName": "AOD 9604 10mg",
+        "vialMg": 10,
+        "price": 69.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/aod-9604-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 6.9
+      },
+      {
+        "compound": "dsip",
+        "shopProductName": "DSIP 10mg",
+        "vialMg": 10,
+        "price": 49.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/dsip10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 4.9
+      },
+      {
+        "compound": "5-amino-1mq",
+        "shopProductName": "5-Amino-1MQ 10mg",
+        "vialMg": 10,
+        "price": 39.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/5-amino-1mq-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 3.9
+      },
+      {
+        "compound": "pt-141",
+        "shopProductName": "PT-141 10mg",
+        "vialMg": 10,
+        "price": 49.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/pt-141-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 4.9
+      },
+      {
+        "compound": "slu-pp-332",
+        "shopProductName": "SLU-PP-332 5mg",
+        "vialMg": 5,
+        "price": 79.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/slu-pp-332-5mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 15.8
+      },
+      {
+        "compound": "thymosin-alpha-1",
+        "shopProductName": "Thymosin Alpha 1 10mg",
+        "vialMg": 10,
+        "price": 79.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/thymosin-alpha-1-10mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 7.9
+      },
+      {
+        "compound": "ll-37",
+        "shopProductName": "LL-37 5mg",
+        "vialMg": 5,
+        "price": 49.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/ll-37-5mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 9.8
+      },
+      {
+        "compound": "glutathione",
+        "shopProductName": "Glutathione 1500mg",
+        "vialMg": 1500,
+        "price": 69.0,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://hellostacks.com/product/glutathione-150mg/",
+        "inStock": true,
+        "priceReadAt": "2027-01-01",
+        "stockReadAt": "2027-01-01",
+        "pricePerMg": 0.046
+      }
+    ],
+    "blendProducts": [
+      {
+        "blend": "glow",
+        "shopProductName": "GHK-Cu + BPC-157 + TB-500 (GLOW 70mg)",
+        "price": 129.0,
+        "currency": "USD",
+        "inStock": true,
+        "url": "https://hellostacks.com/product/glow-blend-70mg/"
+      },
+      {
+        "blend": "klow",
+        "shopProductName": "KPV + GHK-Cu + BPC-157 + TB-500 (KLOW 80mg)",
+        "price": 139.0,
+        "currency": "USD",
+        "inStock": true,
+        "url": "https://hellostacks.com/product/klow-blend-80mg/"
+      },
+      {
+        "blend": "wolverine-bpc-157-tb-500",
+        "shopProductName": "BPC-157 (5mg) + TB-500 (5mg)",
+        "price": 79.0,
+        "currency": "USD",
+        "inStock": true,
+        "url": "https://hellostacks.com/product/bpc-5mgtb500-5mg/"
+      },
+      {
+        "blend": "cjc-1295-ipamorelin",
+        "shopProductName": "CJC 1295 (5mg) / Ipamorelin (5mg)",
+        "price": 79.0,
+        "currency": "USD",
+        "inStock": true,
+        "url": "https://hellostacks.com/product/cjc-1295-5mg-ipamorelin-5mg/"
+      }
+    ],
+    "blendReports": [
+      {
+        "blend": "glow",
+        "lab": "Vanguard Laboratory",
+        "reportId": "V260407-4 008",
+        "purityPercent": 99.8,
+        "url": "https://hellostacks.com/wp-content/uploads/coa/GLOW_70mg.pdf",
+        "verifiable": true
+      }
+    ],
+    "subscores": {
+      "labVerification": 9,
+      "fillAccuracy": 7,
+      "panelDepth": 6,
+      "entityTransparency": 9,
+      "dispatchReliability": 9,
+      "valuePerMg": 6
+    },
+    "overallScore": 3.9,
+    "verdict": "Hello Stacks (PranaCore Life Inc., Costa Mesa, CA) earns a top-tier US desk-audit score by combining full corporate transparency, credit-card checkout with 2:00 PM PT same-day dispatch, and 30 lot-matched own-brand Vanguard Laboratory (A2LA #6377.01.01) COAs with verifiedbyvanguard.com verification links. Sampled reports cover HPLC purity (>99.80%), quantitative assay, and LAL endotoxin (<5.00 EU/mg), though they omit LC-MS identity, sterility, and heavy-metal testing, and 2 of 6 sampled lots overfilled modestly above +10%.",
+    "summary": "Costa Mesa, California US research peptide vendor (PranaCore Life Inc.) with a broad 76-SKU vial and StackOne pen catalog, 30 own-brand Vanguard Laboratory COAs with verifiedbyvanguard.com links, credit-card checkout, and 2:00 PM PT same-day dispatch.",
+    "strengths": [
+      "Full US corporate disclosure: PranaCore Life Inc., 3330 Harbor Blvd., 2nd Floor, Costa Mesa, CA 92626, phone (307) 206-2543, and direct support@hellostacks.com",
+      "30 lot-matched own-brand Vanguard Laboratory (A2LA #6377.01.01) COAs naming Hello Stacks directly, backed by verifiedbyvanguard.com verification URLs (5 of 5 sampled verified HTTP 200)",
+      "Sampled Vanguard certificates include LAL endotoxin screening (Pass <5.00 EU/mg) alongside HPLC-UV/VIS purity (>99.80%) and quantitative net-content assay",
+      "Accepts all major credit cards with a clear 2:00 PM PT same-day shipping cutoff, $9.95 standard shipping ($40 overnight), and free shipping over $150"
+    ],
+    "weaknesses": [
+      "Sampled Vanguard reports cover HPLC purity, quantitative assay, and LAL endotoxin only (no LC-MS identity, PCR sterility, or ICP-MS heavy-metal panels)",
+      "Measured fill spanned 93.0% (HS-TZ 30mg: 27.91 mg) to 116.8% (BPC-157 10mg: 11.68 mg; GHK-Cu 50mg: 55.84 mg / 111.7%), with 2 of 6 sampled lots modestly above +10%",
+      "Single-vial retail pricing sits mid-market ($4.90/mg BPC-157 10mg, $7.90/mg HS-RT 10mg), and sampled Vanguard certificates date from April 2026"
+    ],
+    "subscore_reasons": {
+      "labVerification": "30 lot-matched own-brand Vanguard Laboratory PDFs naming Hello Stacks directly plus 31 verifiedbyvanguard.com verification links (5 of 5 sampled returned HTTP 200).",
+      "fillAccuracy": "Across 6 read Vanguard PDFs, measured mass ranged 93.0% to 116.8% of label (4 of 6 within +/-10%; GHK-Cu 50mg at 111.7% and BPC-157 10mg at 116.8%).",
+      "panelDepth": "Vanguard panels cover HPLC purity, quantitative net-content assay, and LAL endotoxin (<5.00 EU/mg), omitting LC-MS identity, sterility, and ICP-MS heavy metals.",
+      "entityTransparency": "Publishes PranaCore Life Inc., Costa Mesa CA street address (3330 Harbor Blvd., 2nd Floor), phone number, and support email.",
+      "dispatchReliability": "Accepts all major credit cards, ships US-only same business day before 2:00 PM PT, $9.95 standard ($15 HI) / $40 overnight, free over $150.",
+      "valuePerMg": "Mid-market US single-vial pricing across 32 tracked compounds (BPC-157 10mg $4.90/mg, GHK-Cu 50mg $0.78/mg, HS-RT 40mg $4.98/mg, HS-TZ 60mg $3.82/mg, NAD+ 1000mg $0.089/mg)."
+    },
+    "notes": "Read-only desk audit on 2027-01-01 following inbound outreach from johnny@gethellostacks.com (Johnny Vu). Catalog of 76 products read from https://hellostacks.com/wp-json/wc/store/v1/products?per_page=100; 6 Vanguard Laboratory PDFs (V260407-4 023, 020, 010, 013, 002, 008) were downloaded and read, and 5 sampled verifiedbyvanguard.com verification URLs returned HTTP 200. Note: vendor also runs a Jan 2027 BOGO promo on vials and pens. No test order was placed.",
+    "sources": [
+      "https://hellostacks.com/",
+      "https://hellostacks.com/about/",
+      "https://hellostacks.com/contact/",
+      "https://hellostacks.com/shipping/",
+      "https://hellostacks.com/lab-tests/",
+      "https://hellostacks.com/coa",
+      "https://hellostacks.com/affiliate-registration/",
+      "https://hellostacks.com/wp-json/wc/store/v1/products?per_page=100",
+      "https://verifiedbyvanguard.com/verify/586bd984-ec34-4287-9bea-498630d331b7",
+      "https://hellostacks.com/wp-content/uploads/coa/HS-RT_10mg.pdf",
+      "https://hellostacks.com/wp-content/uploads/coa/HS-RT_20mg.pdf",
+      "https://hellostacks.com/wp-content/uploads/coa/HS-TZ_30mg.pdf",
+      "https://hellostacks.com/wp-content/uploads/coa/GHK-Cu_50mg.pdf",
+      "https://hellostacks.com/wp-content/uploads/coa/GLOW_70mg.pdf"
+    ],
+    "readAt": "2027-01-01",
+    "rank": 6
+  },
+  {
     "slug": "source-research",
     "name": "Source Research",
     "shopUrl": "https://sourceresearch.io",
@@ -3594,7 +4249,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 6
+    "rank": 7
   },
   {
     "slug": "ion-peptide",
@@ -4051,7 +4706,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 7
+    "rank": 8
   },
   {
     "slug": "nextself-labs",
@@ -4685,7 +5340,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 8
+    "rank": 9
   },
   {
     "slug": "particle-peptides",
@@ -5171,7 +5826,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 9,
+    "rank": 10,
     "pricesExcludeVat": true
   },
   {
@@ -5557,7 +6212,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 10
+    "rank": 11
   },
   {
     "slug": "purity-forge-labs",
@@ -6052,7 +6707,7 @@
       "https://portal.ils-lab.com/verify/mBXip8mx5nCZtY5R"
     ],
     "readAt": "2026-12-28",
-    "rank": 11
+    "rank": 12
   },
   {
     "slug": "elyvera",
@@ -6374,7 +7029,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 12
+    "rank": 13
   },
   {
     "slug": "novacell-peptides",
@@ -6633,7 +7288,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 13
+    "rank": 14
   },
   {
     "slug": "certa-peptides",
@@ -7376,7 +8031,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 14
+    "rank": 15
   },
   {
     "slug": "helion-research",
@@ -7716,7 +8371,7 @@
         "note": "published on coa.html; GLOW 70mg not currently listed in live 11-item products.json catalog"
       }
     ],
-    "rank": 15
+    "rank": 16
   },
   {
     "slug": "renuvia-labs",
@@ -8148,7 +8803,7 @@
       "https://coas.freedomdiagnosticstesting.com/Renu2610291411.pdf"
     ],
     "readAt": "2026-12-30",
-    "rank": 16
+    "rank": 17
   },
   {
     "slug": "peptidprofi",
@@ -8799,7 +9454,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 17
+    "rank": 18
   },
   {
     "slug": "simple-peptide",
@@ -9035,7 +9690,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 18
+    "rank": 19
   },
   {
     "slug": "bluum-peptides",
@@ -9260,7 +9915,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 19
+    "rank": 20
   },
   {
     "slug": "ez-peptides",
@@ -9822,7 +10477,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 20
+    "rank": 21
   },
   {
     "slug": "ghostlabz-research",
@@ -10700,7 +11355,7 @@
         "note": "values as shown on the shop page (shop copy)"
       }
     ],
-    "rank": 21
+    "rank": 22
   },
   {
     "slug": "glowing-peptides",
@@ -10955,7 +11610,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 22
+    "rank": 23
   },
   {
     "slug": "peptid24",
@@ -11569,7 +12224,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 23
+    "rank": 24
   },
   {
     "slug": "purple-peptides",
@@ -12566,7 +13221,7 @@
       "https://purplepeptides.net/coas/dsip"
     ],
     "readAt": "2026-12-29",
-    "rank": 24
+    "rank": 25
   },
   {
     "slug": "ascension-peptides",
@@ -13153,7 +13808,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 25
+    "rank": 26
   },
   {
     "slug": "avellon-peptides",
@@ -13647,7 +14302,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 26
+    "rank": 27
   },
   {
     "slug": "biolongevity-labs",
@@ -14014,7 +14669,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 27
+    "rank": 28
   },
   {
     "slug": "core-peptides",
@@ -14696,7 +15351,7 @@
         "note": "shop states >99% purity by HPLC"
       }
     ],
-    "rank": 28
+    "rank": 29
   },
   {
     "slug": "mizan-supply",
@@ -14864,7 +15519,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 29
+    "rank": 30
   },
   {
     "slug": "primal-peptides",
@@ -15122,7 +15777,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 30
+    "rank": 31
   },
   {
     "slug": "real-peptides",
@@ -15780,7 +16435,7 @@
         "readAt": "2026-11-21"
       }
     ],
-    "rank": 31
+    "rank": 32
   },
   {
     "slug": "bioboostx",
@@ -16067,7 +16722,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 32
+    "rank": 33
   },
   {
     "slug": "molequa",
@@ -16711,7 +17366,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 33
+    "rank": 34
   },
   {
     "slug": "drakon-peptides",
@@ -16920,7 +17575,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 34
+    "rank": 35
   },
   {
     "slug": "genesis-peptides",
@@ -17501,7 +18156,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 35
+    "rank": 36
   },
   {
     "slug": "tmpl",
@@ -17710,7 +18365,7 @@
       "https://coas.freedomdiagnosticstesting.com/Opti2611231005.pdf"
     ],
     "readAt": "2026-12-30",
-    "rank": 36
+    "rank": 37
   },
   {
     "slug": "limitless-life-nootropics",
@@ -18004,7 +18659,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 37
+    "rank": 38
   },
   {
     "slug": "oxygenlab",
@@ -18766,7 +19421,7 @@
       "https://coas.freedomdiagnosticstesting.com/JBL2609100504.pdf"
     ],
     "readAt": "2026-12-30",
-    "rank": 38
+    "rank": 39
   },
   {
     "slug": "penguin-peptides",
@@ -18963,7 +19618,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 39
+    "rank": 40
   },
   {
     "slug": "purified-peptide",
@@ -19556,7 +20211,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 40
+    "rank": 41
   },
   {
     "slug": "evervial",
@@ -20285,7 +20940,7 @@
         "note": "Manufacturer-ordered Janoshik report lists GHK-Cu 47.84 mg + BPC-157 9.46 mg + TB-500 (TB4) 9.12 mg (66.42 mg combined)."
       }
     ],
-    "rank": 41
+    "rank": 42
   },
   {
     "slug": "fit-peptides",
@@ -20495,7 +21150,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 42
+    "rank": 43
   },
   {
     "slug": "pure-peptides",
@@ -21012,7 +21667,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 43
+    "rank": 44
   },
   {
     "slug": "white-label-labs",
@@ -21317,7 +21972,7 @@
         "note": "Freedom Diagnostics reports 5.12 mg Ipamorelin and 5.71 mg CJC-1295 (10.83 mg combined)"
       }
     ],
-    "rank": 44
+    "rank": 45
   },
   {
     "slug": "peptides-eu",
@@ -21947,7 +22602,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 45
+    "rank": 46
   },
   {
     "slug": "cenexa-labs",
@@ -22543,7 +23198,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 46
+    "rank": 47
   },
   {
     "slug": "onyx-peptides",
@@ -22872,7 +23527,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 47
+    "rank": 48
   },
   {
     "slug": "biotech-peptides",
@@ -23300,7 +23955,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 48
+    "rank": 49
   },
   {
     "slug": "glacier-aminos",
@@ -23529,7 +24184,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 49
+    "rank": 50
   },
   {
     "slug": "pepup-performance",
@@ -23917,7 +24572,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 50
+    "rank": 51
   },
   {
     "slug": "modern-aminos",
@@ -24177,7 +24832,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 51
+    "rank": 52
   },
   {
     "slug": "biolab-shop",
@@ -24360,7 +25015,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 52
+    "rank": 53
   },
   {
     "slug": "pen-peptide",
@@ -24785,7 +25440,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 53
+    "rank": 54
   },
   {
     "slug": "peptide-pro",
@@ -24866,7 +25521,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 54
+    "rank": 55
   },
   {
     "slug": "nordic-peptides",
@@ -25219,6 +25874,6 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 55
+    "rank": 56
   }
 ]
