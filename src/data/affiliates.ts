@@ -521,13 +521,16 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'frontier-aminos': {
     slug: 'frontier-aminos',
     baseUrl: 'https://www.frontieraminos.com/',
-    // Inbound listing request 2026-12-31 (admin@frontieraminos.com, Fritz Frontier): 10%-18% affiliate + 10% reader code offered.
-    // Held at isApproved: false until non-W-9 PayPal/Wise payout or Featured Partner onboarding is confirmed.
-    affiliateUrl: 'https://www.frontieraminos.com/',
-    isApproved: false,
+    // Approved 2027-01-01 (admin@frontieraminos.com, Fritz Frontier): 10%-18% commission via GoAffPro, code LABINDEX (10% off), PayPal/Wise without W-9 confirmed.
+    affiliateUrl: 'https://www.frontieraminos.com/?ref=kwzrjeun',
+    isApproved: true,
     hasProgram: true,
     network: 'In-House',
     signupUrl: 'https://partners.frontieraminos.com/create-account',
+    promoCode: 'LABINDEX',
+    discountPercent: 10,
+    discountNote: '10% OFF all vials',
+    codeOnlyOnVendorPage: false,
   },
   'hello-stacks': {
     slug: 'hello-stacks',
