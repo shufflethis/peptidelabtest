@@ -24,34 +24,32 @@ const labs = v.testingLabs.map((l) => l.replace(/\s*\(.*\)\s*$/, '')).slice(0, 3
 const s = v.coaStats;
 const origin = countryName(lang, (AUDIT as any[]).find((a) => a.slug === v.slug)?.originCountry);
 ---
-<article class="card card-hover p-5 sm:p-6 flex flex-col gap-4 h-full">
-  <div class="flex items-start gap-4">
+<article class="card card-hover shop-card p-5 sm:p-6">
+  <header class="shop-card-header flex items-start gap-4">
     <ScoreRing score={v.overallScore} size={70} />
     <div class="min-w-0 flex-1">
-      <div class="flex flex-wrap items-center gap-2 text-sm text-slate-600">
+      <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-slate-600">
         {rank != null && <span class="chip bg-teal-800 text-white">{t(lang, 'c.rank', { n: rank })}</span>}
-        <span class="inline-flex items-center gap-1"><Icon name="map-pin" class="w-4 h-4" />{v.region} · {origin}</span>
+        <span class="inline-flex items-center gap-1 whitespace-nowrap"><Icon name="map-pin" class="w-4 h-4 shrink-0" />{v.region} · {origin}</span>
       </div>
-      <h3 class="mt-1 text-xl font-extrabold text-slate-900 leading-tight">
+      <h3 class="mt-1.5 text-xl font-extrabold text-slate-900 leading-tight">
         <a href={lp(lang, `/vendors/${v.slug}/`)} class="tap hover:text-teal-800 hover:underline underline-offset-2">{v.name}</a>
       </h3>
       <div class="mt-2"><VerifyBadge level={vendorVerify(v)} text={s.opened ? t(lang, 'c.portalOf', { p: s.portalVerified, o: s.opened }) : undefined} /></div>
     </div>
-  </div>
-  <dl class="facts text-[0.94rem]">
+  </header>
+  <dl class="shop-facts">
     <div><dt>{t(lang, 'c.labs')}</dt><dd>{labs.join(', ')}</dd></div>
     <div><dt>{t(lang, 'c.hplcPurity')}</dt><dd class="tabular-nums">{s.purityMin == null ? t(lang, 'common.notPublished') : F.rawPctRange(s.purityMin, s.purityMax!)}</dd></div>
     <div><dt>{t(lang, 'c.measuredVsLabel')}</dt><dd class="tabular-nums">{s.fillMinPct == null ? t(lang, 'common.notPublished') : F.pctRange(s.fillMinPct, s.fillMaxPct!)}</dd></div>
-    <div><dt>{t(lang, 'c.priceExample')}</dt><dd>{cheap ? `${compoundShort(cheap.compound)} ${F.mg(cheap.vialMg)}: ${F.perMg(cheap.pricePerMg, cheap.currency)}` : t(lang, 'c.pricesNotPublished')}</dd></div>
+    <div><dt>{t(lang, 'c.priceExample')}</dt><dd class="tabular-nums">{cheap ? `${compoundShort(cheap.compound)} ${F.mg(cheap.vialMg)}: ${F.perMg(cheap.pricePerMg, cheap.currency)}` : t(lang, 'c.pricesNotPublished')}</dd></div>
   </dl>
-  <div class="mt-auto flex flex-col gap-3">
-    {partner && <CodeBadge slug={v.slug} />}
-    <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
-      {href ? (
-        <a href={href} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="shop-card" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(v.name) })} <Icon name="external-link" class="w-4 h-4" /></a>
-      ) : null}
-      <a href={href ? lp(lang, `/vendors/${v.slug}/#lab-reports`) : lp(lang, `/vendors/${v.slug}/`)} class={href ? 'text-link' : 'btn-primary'}>{href ? t(lang, 'c.seeReports') : t(lang, 'c.readReview')}</a>
-    </div>
-    {href && <p class="text-sm text-slate-600">{t(lang, 'c.partnerNote')}</p>}
-  </div>
+  <div class="shop-code-slot">{partner && <CodeBadge slug={v.slug} block />}</div>
+  <footer class="shop-card-footer">
+    {href ? (
+      <a href={href} rel={REL_SPONSORED} target="_blank" data-brand={v.slug} data-slot="shop-card" class="btn-primary w-full justify-center">{t(lang, 'c.visit', { shop: shopShort(v.name) })} <Icon name="external-link" class="w-4 h-4 shrink-0" /></a>
+    ) : null}
+    <a href={href ? lp(lang, `/vendors/${v.slug}/#lab-reports`) : lp(lang, `/vendors/${v.slug}/`)} class={href ? 'inline-flex items-center justify-center min-h-[44px] w-full text-link text-[0.94rem]' : 'btn-primary w-full justify-center'}>{href ? t(lang, 'c.seeReports') : t(lang, 'c.readReview')}</a>
+    {href && <p class="text-[0.82rem] leading-snug text-slate-600 text-center">{t(lang, 'c.partnerNote')}</p>}
+  </footer>
 </article>

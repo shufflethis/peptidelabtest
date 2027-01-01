@@ -178,6 +178,116 @@
   .facts dt { color: #475569; font-size: 0.92rem; }
   .facts dd { color: #0f172a; font-size: 0.95rem; }
 
+  /* Partner card grids: align header, each fact row, code badge, and CTA footer across sibling cards via CSS subgrid */
+  .shop-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 1.25rem;
+    row-gap: 0;
+    margin-block-end: -1.25rem;
+  }
+  @media (min-width: 768px) {
+    .shop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1024px) {
+    .shop-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+
+  .shop-card {
+    display: grid;
+    grid-template-rows: auto 1fr auto auto;
+    row-gap: 0;
+    margin-block-end: 1.25rem;
+  }
+  .shop-card-header {
+    padding-block-end: 0.85rem;
+  }
+  .shop-facts {
+    display: grid;
+    grid-template-rows: repeat(4, auto);
+    row-gap: 0;
+  }
+  .shop-facts > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.25rem 0.75rem;
+    padding-block: 0.6rem;
+    border-top: 1px solid #e2e8f0;
+  }
+  .shop-facts > div:last-child {
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .shop-facts dt {
+    color: #475569;
+    font-size: 0.875rem;
+    line-height: 1.4;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+  .shop-facts dd {
+    color: #0f172a;
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: right;
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+  @media (max-width: 399px) {
+    .shop-facts > div { flex-wrap: wrap; }
+    .shop-facts dt { white-space: normal; }
+    .shop-facts dd { margin-inline-start: auto; }
+  }
+  .shop-code-slot {
+    display: flex;
+    align-items: stretch;
+  }
+  .shop-code-slot:not(:empty) {
+    padding-block-start: 0.85rem;
+  }
+  .shop-card-footer {
+    padding-block-start: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .compare-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 0.75rem;
+    row-gap: 0;
+    margin-block-end: -0.75rem;
+  }
+  @media (min-width: 640px) {
+    .compare-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1024px) {
+    .compare-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .compare-card {
+    display: grid;
+    grid-template-rows: 1fr auto auto;
+    row-gap: 0;
+    margin-block-end: 0.75rem;
+  }
+
+  @supports (grid-template-rows: subgrid) {
+    .shop-card {
+      grid-row: span 7;
+      grid-template-rows: subgrid;
+    }
+    .shop-facts {
+      grid-row: span 4;
+      grid-template-rows: subgrid;
+    }
+    .compare-card {
+      grid-row: span 3;
+      grid-template-rows: subgrid;
+    }
+  }
+
   .stat { border-radius: 1rem; background: #fff; border: 1px solid #e2e8f0; padding: 0.85rem 1rem; }
   .stat dt { font-size: 0.85rem; color: #475569; }
   .stat dd { font-size: 1.2rem; font-weight: 800; color: #0f172a; font-variant-numeric: tabular-nums; }

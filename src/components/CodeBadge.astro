@@ -8,8 +8,9 @@ interface Props {
   slug: string;
   onOwnPage?: boolean;
   size?: 'xs' | 'sm' | 'md';
+  block?: boolean;
 }
-const { slug, onOwnPage = false, size = 'sm' } = Astro.props;
+const { slug, onOwnPage = false, size = 'sm', block = false } = Astro.props;
 const lang = splitLang(Astro.url.pathname).lang;
 const c = codeInfo(slug, onOwnPage);
 const note = c.kind === 'code' ? (discountNote(lang, c.note) ?? (c.note && c.percent ? t(lang, 'c.codeNote', { n: c.percent }) : undefined)) : undefined;
@@ -21,7 +22,20 @@ const note = c.kind === 'code' ? (discountNote(lang, c.note) ?? (c.note && c.per
     <button type="button" data-copy={c.code} data-brand={slug} class="inline-flex items-center justify-center w-11 h-11 -my-1.5 rounded-lg text-teal-800 hover:bg-teal-50" aria-label={t(lang, 'c.copyCode', { code: c.code })}><Icon name="copy" class="w-4 h-4" /></button>
   </span>
 )}
-{c.kind === 'code' && size !== 'xs' && (
+{c.kind === 'code' && size !== 'xs' && block && (
+  <span class="flex w-full items-center justify-between gap-2 min-h-[46px] rounded-xl border border-dashed border-teal-400 bg-teal-50/90 px-2.5 py-1.5">
+    <span class="inline-flex flex-wrap items-center gap-x-1.5 gap-y-0.5 min-w-0">
+      <Icon name="tag" class="w-4 h-4 text-teal-800 shrink-0" />
+      <span class="text-[0.84rem] text-slate-700">{t(lang, 'c.code')}</span>
+      <code class="font-mono font-bold text-teal-900 text-[0.88rem]">{c.code}</code>
+      {c.percent ? <span class="text-[0.84rem] font-semibold text-teal-900 whitespace-nowrap">{t(lang, 'c.forPct', { n: c.percent })}</span> : null}
+    </span>
+    <button type="button" data-copy={c.code} data-brand={slug} class="inline-flex items-center gap-1 shrink-0 min-h-[44px] -my-2 px-1 text-[0.84rem] font-semibold text-teal-800 hover:text-teal-950 underline underline-offset-2" aria-label={t(lang, 'c.copyCode', { code: c.code })}>
+      <Icon name="copy" class="w-3.5 h-3.5" />{t(lang, 'c.copy')}
+    </button>
+  </span>
+)}
+{c.kind === 'code' && size !== 'xs' && !block && (
   <span class={`inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-xl border border-dashed border-teal-400 bg-teal-50 ${size === 'md' ? 'px-3.5 py-2.5' : 'px-3 py-1.5'}`}>
     <Icon name="tag" class="w-4 h-4 text-teal-800" />
     <span class="text-sm text-slate-700">{t(lang, 'c.code')}</span>
@@ -33,10 +47,26 @@ const note = c.kind === 'code' ? (discountNote(lang, c.note) ?? (c.note && c.per
     {note && size === 'md' && <span class="basis-full text-sm text-slate-700">{note}</span>}
   </span>
 )}
-{c.kind === 'on-review' && (
+{c.kind === 'on-review' && block && (
+  <a href={lp(lang, c.reviewUrl)} class="flex w-full items-center justify-between gap-2 min-h-[46px] rounded-xl border border-dashed border-teal-300 bg-teal-50/45 px-3 py-2 text-sm font-semibold text-teal-800 hover:bg-teal-50 hover:border-teal-400 hover:text-teal-950 transition-colors">
+    <span class="inline-flex items-center gap-1.5 min-w-0"><Icon name="tag" class="w-4 h-4 shrink-0" /><span>{t(lang, 'c.codeOnReview')}</span></span>
+    <Icon name="arrow-right" class="w-4 h-4 shrink-0 opacity-75" />
+  </a>
+)}
+{c.kind === 'on-review' && !block && (
   <a href={lp(lang, c.reviewUrl)} class="inline-flex items-center gap-1.5 min-h-[44px] text-sm font-semibold text-teal-800 underline underline-offset-2 hover:text-teal-950">
     <Icon name="tag" class="w-4 h-4" />{size === 'xs' ? t(lang, 'c.codeOnReviewShort') : t(lang, 'c.codeOnReview')}
   </a>
 )}
-{c.kind === 'link-only' && <span class="inline-flex items-center gap-1.5 text-sm text-slate-600"><Icon name="link" class="w-4 h-4" />{size === 'xs' ? t(lang, 'c.noCode') : t(lang, 'c.linkNoCode')}</span>}
-{c.kind === 'none' && <span class="text-sm text-slate-600">{t(lang, 'c.noReaderCode')}</span>}
+{c.kind === 'link-only' && (
+  <span class={block
+    ? 'flex w-full items-center gap-1.5 min-h-[46px] rounded-xl border border-slate-200 bg-slate-50/80 px-3 py-2 text-sm text-slate-600'
+    : 'inline-flex items-center gap-1.5 text-sm text-slate-600'
+  }><Icon name="link" class="w-4 h-4 shrink-0" />{size === 'xs' ? t(lang, 'c.noCode') : t(lang, 'c.linkNoCode')}</span>
+)}
+{c.kind === 'none' && (
+  <span class={block
+    ? 'flex w-full items-center min-h-[46px] rounded-xl border border-slate-200 bg-slate-50/80 px-3 py-2 text-sm text-slate-600'
+    : 'text-sm text-slate-600'
+  }>{t(lang, 'c.noReaderCode')}</span>
+)}

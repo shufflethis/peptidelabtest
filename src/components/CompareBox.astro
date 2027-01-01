@@ -21,23 +21,25 @@ const fr = (s: VendorProfile) => (s.coaStats.fillMinPct == null ? t(lang, 'commo
   <section class="rounded-2xl border border-teal-200 bg-teal-50/60 p-5 sm:p-6">
     <h2 class="h3 flex items-center gap-2"><Icon name="git-compare" class="w-5 h-5 text-teal-800" />{title}</h2>
     {note && <p class="mt-1.5 text-slate-700 max-w-[70ch]">{note}</p>}
-    <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    <ul class="mt-4 compare-grid">
       {shops.map((s) => {
         const href = shopHref(s.slug);
         return (
-          <li class="card p-4 flex flex-col gap-3">
-            <div class="flex items-center gap-3">
+          <li class="card compare-card p-4">
+            <div class="flex items-start gap-3 pb-3">
               <ScoreRing score={s.overallScore} size={56} />
-              <div>
-                <a href={lp(lang, `/vendors/${s.slug}/`)} class="tap font-bold text-lg text-slate-900 hover:text-teal-800 hover:underline">{s.name}</a>
+              <div class="min-w-0">
+                <a href={lp(lang, `/vendors/${s.slug}/`)} class="tap font-bold text-lg text-slate-900 hover:text-teal-800 hover:underline leading-snug block">{s.name}</a>
                 <div class="text-sm text-slate-600">{s.region} · {t(lang, 'c.portalOf', { p: s.coaStats.portalVerified, o: s.coaStats.opened })}</div>
                 <div class="text-sm text-slate-600">{t(lang, 'c.measuredVsLabel')}: {fr(s)}</div>
               </div>
             </div>
-            <CodeBadge slug={s.slug} />
-            <div class="flex flex-wrap items-center gap-x-4 gap-y-2 mt-auto">
-              {href && <a href={href} rel={REL_SPONSORED} target="_blank" data-brand={s.slug} data-slot="compare-alternatives" class="btn-primary">{t(lang, 'c.visit', { shop: shopShort(s.name) })} <Icon name="external-link" class="w-4 h-4" /></a>}
-              <a href={lp(lang, `/vendors/${s.slug}/#lab-reports`)} class="text-link">{t(lang, 'c.seeReports')}</a>
+            <div class="flex items-stretch pb-3">
+              <CodeBadge slug={s.slug} block />
+            </div>
+            <div class="flex flex-col gap-1.5">
+              {href && <a href={href} rel={REL_SPONSORED} target="_blank" data-brand={s.slug} data-slot="compare-alternatives" class="btn-primary w-full justify-center">{t(lang, 'c.visit', { shop: shopShort(s.name) })} <Icon name="external-link" class="w-4 h-4 shrink-0" /></a>}
+              <a href={lp(lang, `/vendors/${s.slug}/#lab-reports`)} class="inline-flex items-center justify-center min-h-[44px] w-full text-link text-[0.94rem]">{t(lang, 'c.seeReports')}</a>
             </div>
           </li>
         );
