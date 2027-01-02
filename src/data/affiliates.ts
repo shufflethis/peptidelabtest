@@ -501,12 +501,17 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
   'oxygenlab': {
     slug: 'oxygenlab',
     baseUrl: 'https://www.oxygenlabus.com/',
-    // Inbound free audit queue request 2026-12-30 (oxygenlab.hq@gmail.com, Nael). No affiliate terms confirmed yet.
-    affiliateUrl: 'https://www.oxygenlabus.com/',
-    isApproved: false,
+    // Confirmed live 2027-01-02 by Nael (oxygenlab.hq@gmail.com): https://www.oxygenlabus.com/?ref=LABINDEX,
+    // code LABINDEX (10% off first order), 12% commission, 30-day cookie, PayPal or Wise payout to Final Master LLC.
+    affiliateUrl: 'https://www.oxygenlabus.com/?ref=LABINDEX',
+    isApproved: true,
     hasProgram: true,
     network: 'In-House',
     signupUrl: 'https://www.oxygenlabus.com/affiliate-program/',
+    promoCode: 'LABINDEX',
+    discountPercent: 10,
+    discountNote: '10% OFF first order',
+    codeOnlyOnVendorPage: false,
   },
   'tmpl': {
     slug: 'tmpl',
