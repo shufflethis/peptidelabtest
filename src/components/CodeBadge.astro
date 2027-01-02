@@ -13,7 +13,8 @@ interface Props {
 const { slug, onOwnPage = false, size = 'sm', block = false } = Astro.props;
 const lang = splitLang(Astro.url.pathname).lang;
 const c = codeInfo(slug, onOwnPage);
-const note = c.kind === 'code' ? (discountNote(lang, c.note) ?? (c.note && c.percent ? t(lang, 'c.codeNote', { n: c.percent }) : undefined)) : undefined;
+const note = c.kind === 'code' ? (discountNote(lang, c.note) ?? (c.note && c.percent ? t(lang, 'c.codeNote', { n: c.percent }) : c.note)) : undefined;
+const shortBenefit = c.kind === 'code' && !c.percent && c.note?.toUpperCase().includes('BOGO') ? 'BOGO Free' : undefined;
 ---
 {c.kind === 'code' && size === 'xs' && (
   <span class="inline-flex items-center gap-1.5 whitespace-nowrap">
@@ -28,7 +29,7 @@ const note = c.kind === 'code' ? (discountNote(lang, c.note) ?? (c.note && c.per
       <Icon name="tag" class="w-4 h-4 text-teal-800 shrink-0" />
       <span class="text-[0.84rem] text-slate-700">{t(lang, 'c.code')}</span>
       <code class="font-mono font-bold text-teal-900 text-[0.88rem]">{c.code}</code>
-      {c.percent ? <span class="text-[0.84rem] font-semibold text-teal-900 whitespace-nowrap">{t(lang, 'c.forPct', { n: c.percent })}</span> : null}
+      {c.percent ? <span class="text-[0.84rem] font-semibold text-teal-900 whitespace-nowrap">{t(lang, 'c.forPct', { n: c.percent })}</span> : shortBenefit ? <span class="text-[0.84rem] font-semibold text-teal-900 whitespace-nowrap">· {shortBenefit}</span> : null}
     </span>
     <button type="button" data-copy={c.code} data-brand={slug} class="inline-flex items-center gap-1 shrink-0 min-h-[44px] -my-2 px-1 text-[0.84rem] font-semibold text-teal-800 hover:text-teal-950 underline underline-offset-2" aria-label={t(lang, 'c.copyCode', { code: c.code })}>
       <Icon name="copy" class="w-3.5 h-3.5" />{t(lang, 'c.copy')}
@@ -40,7 +41,7 @@ const note = c.kind === 'code' ? (discountNote(lang, c.note) ?? (c.note && c.per
     <Icon name="tag" class="w-4 h-4 text-teal-800" />
     <span class="text-sm text-slate-700">{t(lang, 'c.code')}</span>
     <code class={`font-mono font-bold text-teal-900 ${size === 'md' ? 'text-lg' : 'text-base'}`}>{c.code}</code>
-    {c.percent ? <span class="text-sm font-semibold text-teal-900">{t(lang, 'c.forPct', { n: c.percent })}</span> : null}
+    {c.percent ? <span class="text-sm font-semibold text-teal-900">{t(lang, 'c.forPct', { n: c.percent })}</span> : shortBenefit ? <span class="text-sm font-semibold text-teal-900">· {shortBenefit}</span> : null}
     <button type="button" data-copy={c.code} data-brand={slug} class="inline-flex items-center gap-1 min-h-[44px] -my-2 px-1 text-sm font-semibold text-teal-800 hover:text-teal-950 underline underline-offset-2" aria-label={t(lang, 'c.copyCode', { code: c.code })}>
       <Icon name="copy" class="w-4 h-4" />{t(lang, 'c.copy')}
     </button>

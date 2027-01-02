@@ -543,6 +543,21 @@ export const AFFILIATE_CONFIG: Record<string, VendorAffiliateConfig> = {
     network: 'In-House',
     signupUrl: 'https://hellostacks.com/affiliate-registration/',
   },
+  'biolinx-labs': {
+    slug: 'biolinx-labs',
+    baseUrl: 'https://biolinxlabs.com/',
+    // Confirmed active 2027-01-02 by Jakob Mesina (jakobmesina@gmail.com) & Biolinx Partner Team (iDevAffiliate aid=263):
+    // 25% lifetime commission on orders + reorders, lifetime cookie, code LABINDEX = BOGO FREE (1 free vial of equal or lesser value per order),
+    // approved in writing for both the Biolinx Labs review page and /discount-codes/.
+    affiliateUrl: 'https://biolinxlabs.idevaffiliate.com/263.html',
+    isApproved: true,
+    hasProgram: true,
+    network: 'In-House',
+    signupUrl: 'https://biolinxlabs.com/pages/affiliate-program',
+    promoCode: 'LABINDEX',
+    discountNote: 'BOGO FREE (1 free vial of equal or lesser value per order)',
+    codeOnlyOnVendorPage: false,
+  },
 };
 
 export function resolveVendorLink(slug: string): {

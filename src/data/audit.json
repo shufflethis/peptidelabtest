@@ -2453,8 +2453,25 @@
       "Kovera Labs": "shop_named_public_deep_link_unread",
       "ILS Laboratories": "shop_named_no_public_forge_code_found"
     },
-    "coaAccess": "Forge Performance Co.'s rebuilt catalog (/shop/) and 72-batch COA archive (/coas/) are publicly readable without sign-in. We downloaded and verified 20 current-lot Freedom Diagnostics Testing PDFs directly on coas.freedomdiagnosticstesting.com, matching live shop lot codes and cap colors. Six current batches list Kovera Labs accession codes (and older archive entries cite ILS Laboratories), which were not independently read on those lab portals in this audit.",
+    "coaAccess": "Forge Performance Co.'s rebuilt catalog (/shop/) and 72-batch COA archive (/coas/) are publicly readable without sign-in. We downloaded and verified 21 current-lot Freedom Diagnostics Testing PDFs directly on coas.freedomdiagnosticstesting.com, matching live shop lot codes and cap colors. Six current batches list Kovera Labs accession codes (and older archive entries cite ILS Laboratories), which were not independently read on those lab portals in this audit.",
     "coaExamples": [
+      {
+        "compound": "semax",
+        "shopProductName": "Semax 10mg (3-vial avg: 99.24% purity, 10.92 mg net)",
+        "labelMg": 10,
+        "measuredMg": 10.92,
+        "purityPercent": 99.24,
+        "lab": "Freedom Diagnostics Testing",
+        "reportId": "Forg2612311037",
+        "testDate": "2027-01-01",
+        "dateType": "reported",
+        "url": "https://coas.freedomdiagnosticstesting.com/Forg2612311037.pdf",
+        "clientAsPrinted": "Forge Performance Co.",
+        "lotAsPrinted": "SMX10-2612-01-GRY-SLV",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-02"
+      },
       {
         "compound": "bpc-157",
         "shopProductName": "BPC-157 20mg (3-vial avg: 99.12% purity, 20.33 mg net)",
@@ -3003,9 +3020,9 @@
         "currency": "USD",
         "salePrice": null,
         "url": "https://www.forgeperformanceco.com/product/semax-10mg/",
-        "inStock": false,
+        "inStock": true,
         "priceReadAt": "2026-12-28",
-        "stockReadAt": "2026-12-28",
+        "stockReadAt": "2027-01-02",
         "pricePerMg": 4.0
       },
       {
@@ -3133,11 +3150,11 @@
       "https://coas.freedomdiagnosticstesting.com/Forg2609030297.pdf",
       "https://coas.freedomdiagnosticstesting.com/Forg2612281067.pdf"
     ],
-    "readAt": "2026-12-28",
+    "readAt": "2027-01-02",
     "overallScore": 4.0,
     "coaStats": {
-      "opened": 20,
-      "portalVerified": 20,
+      "opened": 21,
+      "portalVerified": 21,
       "purityMin": 99.05,
       "purityMax": 99.93,
       "purityMedian": 99.74,
@@ -4252,6 +4269,517 @@
     "rank": 7
   },
   {
+    "slug": "biolinx-labs",
+    "name": "Biolinx Labs",
+    "auditStatus": "audited",
+    "shopUrl": "https://biolinxlabs.com/",
+    "region": "US",
+    "originCountry": "US",
+    "shipsTo": [
+      "US"
+    ],
+    "legalEntity": "Not published on site (Terms governed by Wyoming, USA law)",
+    "registrationNumber": null,
+    "registeredOffice": "Wyoming, USA (governing law; street address not published)",
+    "businessAddress": null,
+    "businessMailbox": null,
+    "dispatchOrigin": {
+      "country": "US",
+      "state": null,
+      "address": null
+    },
+    "testingLabs": [
+      "AccuMark Labs"
+    ],
+    "labEvidenceStatus": {
+      "AccuMark Labs": "lab_reports_read"
+    },
+    "coaAccess": "Public COA Library (/coa-library) plus live AccuMark Labs AccuVerify links (accumarklabs.com/accuverify). All 10 sampled bestseller certificates name Biolinx Labs as client and verified HTTP 200 on 2027-01-02 with HPLC purity, identity, measured net content, and chromatograms; 4 of 10 sampled batches (GLP-3R 10mg, GLP-2T 30mg, GHK-Cu 50mg, Tesamorelin 10mg) additionally include an AccuMark Biosafety Panel (Endotoxin LAL <= 5.0 EU/mL Pass and Rapid Sterility PCR Not Detected).",
+    "coaExamples": [
+      {
+        "compound": "retatrutide",
+        "shopProductName": "GLP-3R 10mg (lot 1032, Core + Biosafety)",
+        "labelMg": 10,
+        "measuredMg": 10.37,
+        "purityPercent": 99.9,
+        "lab": "AccuMark Labs",
+        "reportId": "QGKA-H4R2",
+        "testDate": "2026-06-26",
+        "dateType": "reported",
+        "url": "https://accumarklabs.com/accuverify/?accuverify_code=QGKA-H4R2",
+        "clientAsPrinted": "Biolinx Labs",
+        "lotAsPrinted": "1032",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-02"
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "GLP-2T 30mg (lot 1056, Core + Biosafety)",
+        "labelMg": 30,
+        "measuredMg": 32.25,
+        "purityPercent": 99.81,
+        "lab": "AccuMark Labs",
+        "reportId": "2DFT-K7SS",
+        "testDate": "2026-06-26",
+        "dateType": "reported",
+        "url": "https://accumarklabs.com/accuverify/?accuverify_code=2DFT-K7SS",
+        "clientAsPrinted": "Biolinx Labs",
+        "lotAsPrinted": "1056",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-02"
+      },
+      {
+        "compound": "semaglutide",
+        "shopProductName": "GLP-1S 10mg (lot 1050)",
+        "labelMg": 10,
+        "measuredMg": 11.96,
+        "purityPercent": 99.57,
+        "lab": "AccuMark Labs",
+        "reportId": "EZML-JZB9",
+        "testDate": "2026-03-04",
+        "dateType": "reported",
+        "url": "https://accumarklabs.com/accuverify/?accuverify_code=EZML-JZB9",
+        "clientAsPrinted": "Biolinx Labs",
+        "lotAsPrinted": "1050",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-02"
+      },
+      {
+        "compound": "bpc-157",
+        "shopProductName": "BPC-157 10mg (lot 1400)",
+        "labelMg": 10,
+        "measuredMg": 11.13,
+        "purityPercent": 98.2,
+        "lab": "AccuMark Labs",
+        "reportId": "ZLXN-6X8Y",
+        "testDate": "2026-03-16",
+        "dateType": "reported",
+        "url": "https://accumarklabs.com/accuverify/?accuverify_code=ZLXN-6X8Y",
+        "clientAsPrinted": "Biolinx Labs",
+        "lotAsPrinted": "1400",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-02"
+      },
+      {
+        "compound": "tb-500",
+        "shopProductName": "TB-500 10mg (lot 1026)",
+        "labelMg": 10,
+        "measuredMg": 9.66,
+        "purityPercent": 99.1,
+        "lab": "AccuMark Labs",
+        "reportId": "SSH3-8934",
+        "testDate": "2026-02-25",
+        "dateType": "reported",
+        "url": "https://accumarklabs.com/accuverify/?accuverify_code=SSH3-8934",
+        "clientAsPrinted": "Biolinx Labs",
+        "lotAsPrinted": "1026",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-02"
+      },
+      {
+        "compound": "ghk-cu",
+        "shopProductName": "GHK-Cu 50mg (lot 5567, Core + Biosafety)",
+        "labelMg": 50,
+        "measuredMg": 56.93,
+        "purityPercent": 99.82,
+        "lab": "AccuMark Labs",
+        "reportId": "UZ8K-VSDL",
+        "testDate": "2026-07-10",
+        "dateType": "reported",
+        "url": "https://accumarklabs.com/accuverify/?accuverify_code=UZ8K-VSDL",
+        "clientAsPrinted": "Biolinx Labs",
+        "lotAsPrinted": "5567",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-02"
+      },
+      {
+        "compound": "nad-plus",
+        "shopProductName": "NAD+ 500mg (lot 6200)",
+        "labelMg": 500,
+        "measuredMg": 508.97,
+        "purityPercent": 99.68,
+        "lab": "AccuMark Labs",
+        "reportId": "KC9C-NPHQ",
+        "testDate": "2026-05-26",
+        "dateType": "reported",
+        "url": "https://accumarklabs.com/accuverify/?accuverify_code=KC9C-NPHQ",
+        "clientAsPrinted": "Biolinx Labs",
+        "lotAsPrinted": "6200",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-02"
+      },
+      {
+        "compound": "mots-c",
+        "shopProductName": "MOTS-C 10mg (lot 1025)",
+        "labelMg": 10,
+        "measuredMg": 11.45,
+        "purityPercent": 99.84,
+        "lab": "AccuMark Labs",
+        "reportId": "S8P9-WW3U",
+        "testDate": "2026-02-26",
+        "dateType": "reported",
+        "url": "https://accumarklabs.com/accuverify/?accuverify_code=S8P9-WW3U",
+        "clientAsPrinted": "Biolinx Labs",
+        "lotAsPrinted": "1025",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-02"
+      },
+      {
+        "compound": "tesamorelin",
+        "shopProductName": "Tesamorelin 10mg (lot 1002, Core + Biosafety)",
+        "labelMg": 10,
+        "measuredMg": 10.59,
+        "purityPercent": 99.36,
+        "lab": "AccuMark Labs",
+        "reportId": "WU7E-4SEZ",
+        "testDate": "2026-06-26",
+        "dateType": "reported",
+        "url": "https://accumarklabs.com/accuverify/?accuverify_code=WU7E-4SEZ",
+        "clientAsPrinted": "Biolinx Labs",
+        "lotAsPrinted": "1002",
+        "catalogLotMatch": true,
+        "verifiable": true,
+        "reportReadAt": "2027-01-02"
+      }
+    ],
+    "coaStats": {
+      "opened": 10,
+      "portalVerified": 10,
+      "purityMin": 98.2,
+      "purityMax": 99.9,
+      "purityMedian": 99.63,
+      "fillMinPct": 96.6,
+      "fillMaxPct": 119.6
+    },
+    "panels": {
+      "purity": true,
+      "identity": true,
+      "quantity": true,
+      "endotoxin": true,
+      "sterility": true,
+      "heavyMetals": false,
+      "tfa": false,
+      "residualSolvents": false
+    },
+    "panelLabels": [
+      "HPLC purity",
+      "Identity",
+      "Net content",
+      "Endotoxin (LAL, select lots)",
+      "PCR sterility (select lots)"
+    ],
+    "paymentMethods": [
+      "not fully published pre-checkout"
+    ],
+    "freeShippingThreshold": "Free FedEx 2-Day US shipping over $99 ($19.93 flat rate under $99)",
+    "dispatchInfo": "US-only FedEx 2-Day shipping to all 50 states with temperature-controlled packaging; orders placed before 12:00 PM EST Mon-Fri typically ship the same business day. Free over $99, otherwise $19.93 flat rate.",
+    "products": [
+      {
+        "compound": "retatrutide",
+        "shopProductName": "GLP-3R 10mg",
+        "vialMg": 10,
+        "price": 79.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/g3-r-10-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 7.993
+      },
+      {
+        "compound": "retatrutide",
+        "shopProductName": "GLP-3R 30mg",
+        "vialMg": 30,
+        "price": 179.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/g3-r-30-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 5.9977
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "GLP-2T 5mg",
+        "vialMg": 5,
+        "price": 59.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/g2-t-5-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 11.986
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "GLP-2T 10mg",
+        "vialMg": 10,
+        "price": 79.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/g2-t-10-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 7.993
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "GLP-2T 30mg",
+        "vialMg": 30,
+        "price": 179.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/g2-t-30-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 5.9977
+      },
+      {
+        "compound": "tirzepatide",
+        "shopProductName": "GLP-2T 60mg",
+        "vialMg": 60,
+        "price": 249.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/g2-t-60-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 4.1655
+      },
+      {
+        "compound": "semaglutide",
+        "shopProductName": "GLP-1S 5mg",
+        "vialMg": 5,
+        "price": 59.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/g1-s-5-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 11.986
+      },
+      {
+        "compound": "semaglutide",
+        "shopProductName": "GLP-1S 10mg",
+        "vialMg": 10,
+        "price": 79.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/g1-s-10-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 7.993
+      },
+      {
+        "compound": "bpc-157",
+        "shopProductName": "BPC-157 10mg",
+        "vialMg": 10,
+        "price": 64.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/bpc-157-10-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 6.493
+      },
+      {
+        "compound": "tb-500",
+        "shopProductName": "TB-500 10mg",
+        "vialMg": 10,
+        "price": 79.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/tb-500-10-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 7.993
+      },
+      {
+        "compound": "ghk-cu",
+        "shopProductName": "GHK-Cu 50mg",
+        "vialMg": 50,
+        "price": 49.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/ghk-cu-50-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 0.9986
+      },
+      {
+        "compound": "nad-plus",
+        "shopProductName": "NAD+ 500mg",
+        "vialMg": 500,
+        "price": 79.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/nad-500-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 0.1599
+      },
+      {
+        "compound": "mots-c",
+        "shopProductName": "MOTS-C 10mg",
+        "vialMg": 10,
+        "price": 49.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/mots-c-10-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 4.993
+      },
+      {
+        "compound": "mots-c",
+        "shopProductName": "MOTS-C 40mg",
+        "vialMg": 40,
+        "price": 159.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/mots-c-40mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 3.9983
+      },
+      {
+        "compound": "tesamorelin",
+        "shopProductName": "Tesamorelin 2mg",
+        "vialMg": 2,
+        "price": 39.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/tesamorelin-2mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 19.965
+      },
+      {
+        "compound": "tesamorelin",
+        "shopProductName": "Tesamorelin 10mg",
+        "vialMg": 10,
+        "price": 97.93,
+        "currency": "USD",
+        "salePrice": null,
+        "url": "https://biolinxlabs.com/products/tesamorelin-10-mg",
+        "inStock": true,
+        "priceReadAt": "2027-01-02",
+        "stockReadAt": "2027-01-02",
+        "pricePerMg": 9.793
+      }
+    ],
+    "blends": [
+      {
+        "blend": "wolverine-bpc-157-tb-500",
+        "shopProductName": "BPC-157 / TB-500 Blend 10mg",
+        "price": 79.93,
+        "currency": "USD",
+        "inStock": true,
+        "url": "https://biolinxlabs.com/products/bpc-157-tb-500-blend-10-mg"
+      },
+      {
+        "blend": "wolverine-bpc-157-tb-500",
+        "shopProductName": "BPC-157 / TB-500 Blend 20mg",
+        "price": 119.93,
+        "currency": "USD",
+        "inStock": true,
+        "url": "https://biolinxlabs.com/products/bpc-157-tb-500-blend-20-mg"
+      },
+      {
+        "blend": "klow",
+        "shopProductName": "KLOW 80mg",
+        "price": 249.93,
+        "currency": "USD",
+        "inStock": true,
+        "url": "https://biolinxlabs.com/products/klow-ghk-cu-50mg-bpc-157-10mg-tb-500-10mg-kpv-10mg-80mg"
+      }
+    ],
+    "blendReports": [
+      {
+        "blend": "wolverine-bpc-157-tb-500",
+        "lab": "AccuMark Labs",
+        "reportId": "A6GU-ZY8S (lot 5615)",
+        "purityPercent": 98.63,
+        "url": "https://accumarklabs.com/accuverify/?accuverify_code=A6GU-ZY8S",
+        "verifiable": true
+      }
+    ],
+    "subscores": {
+      "labVerification": 9,
+      "fillAccuracy": 7,
+      "panelDepth": 8,
+      "entityTransparency": 5,
+      "dispatchReliability": 8,
+      "valuePerMg": 6
+    },
+    "overallScore": 3.8,
+    "verdict": "Biolinx Labs is a US research peptide vendor with strong live lab-portal verification: all 10 sampled bestseller certificates verified HTTP 200 on AccuMark Labs's AccuVerify portal naming Biolinx Labs directly (98.2% to 99.9% purity, 96.6% to 119.6% measured fill), and 4 of 10 sampled batches add Endotoxin (LAL) and Rapid Sterility (PCR) biosafety panels. Deductions reflect missing legal entity name and street address on /pages/terms, moderate overfill variance up to +19.6% on GLP-1S 10mg, older Feb-Jul 2026 test dates on sampled lots, and mid-to-upper single-vial list prices (offset on 2-vial orders by the active BOGO Free offer).",
+    "summary": "US research peptide store publishing live AccuMark Labs AccuVerify COAs across its top 10 bestsellers (including LAL endotoxin and PCR sterility panels on select lots) with FedEx 2-Day temperature-controlled US shipping.",
+    "strengths": [
+      "10 of 10 sampled bestseller COAs verified live HTTP 200 on accumarklabs.com/accuverify naming Biolinx Labs directly with lot numbers, HPLC chromatograms, purity (98.2% to 99.9%), identity, and net mass",
+      "4 of 10 sampled certificates (GLP-3R 10mg, GLP-2T 30mg, GHK-Cu 50mg, Tesamorelin 10mg) include AccuMark Biosafety Panels passing Endotoxin (LAL <= 5.0 EU/mL) and Rapid Sterility (PCR Not Detected)",
+      "Clear US dispatch terms: FedEx 2-Day shipping to all 50 US states in temperature-controlled packaging, same-business-day cutoff before 12:00 PM EST Mon-Fri, free over $99",
+      "Active reader BOGO Free offer (code LABINDEX: one free vial of equal or lesser value per order) significantly lowers effective per-mg cost on multi-vial orders"
+    ],
+    "weaknesses": [
+      "Legal entity name (LLC/Inc), registration number, and physical street address are not published on /pages/terms or /pages/contact (only Wyoming governing law is stated)",
+      "Measured fill ran above +10% on 4 of 10 sampled batches (up to 119.6% on GLP-1S 10mg lot 1050; 96.6% to 107.5% on the other 6)",
+      "Sampled AccuVerify reports date from February to July 2026 rather than Q4 2026, and heavy metals (ICP-MS) / residual solvents are not part of the sampled AccuMark panels",
+      "Single-vial list prices (e.g. BPC-157 10mg $64.93, GLP-3R 10mg $79.93) sit above lower-cost US peers before BOGO savings"
+    ],
+    "subscore_reasons": {
+      "labVerification": "All 10 sampled bestseller certificates verified live HTTP 200 directly on accumarklabs.com/accuverify naming Biolinx Labs with batch numbers and chromatograms; slight deduction for Feb-Jul 2026 sample dates.",
+      "fillAccuracy": "Measured content across 10 verified COAs spans 96.6% (TB-500 10mg: 9.66 mg) to 119.6% (GLP-1S 10mg: 11.96 mg); 6 of 10 sit within +-10% and none are underfilled below 96.6%.",
+      "panelDepth": "All 10 reports include HPLC purity, identity, and net mass; 4 of 10 add AccuMark Biosafety Panels (LAL endotoxin and PCR sterility). Heavy metals and residual solvents are not shown on sampled lots.",
+      "entityTransparency": "Terms state Wyoming, USA governing law and Mon-Fri 9 AM-5 PM EST support, but no legal LLC/Inc name, filing number, or street address is published on-site.",
+      "dispatchReliability": "FedEx 2-Day US shipping to all 50 states with temperature-controlled packaging, 12:00 PM EST same-day cutoff, free over $99 ($19.93 flat rate below); payment methods not fully listed pre-checkout.",
+      "valuePerMg": "Mid-to-upper US single-vial list pricing (BPC-157 10mg $6.49/mg, GLP-3R 10mg $7.99/mg, GLP-2T 30mg $6.00/mg, GHK-Cu 50mg $1.00/mg), improved substantially on 2-vial orders via BOGO Free code LABINDEX."
+    },
+    "sources": [
+      "https://biolinxlabs.com/",
+      "https://biolinxlabs.com/coa-library",
+      "https://biolinxlabs.com/pages/shipping",
+      "https://biolinxlabs.com/pages/terms",
+      "https://biolinxlabs.com/pages/contact",
+      "https://accumarklabs.com/accuverify/?accuverify_code=QGKA-H4R2",
+      "https://accumarklabs.com/accuverify/?accuverify_code=A6GU-ZY8S",
+      "https://accumarklabs.com/accuverify/?accuverify_code=ZLXN-6X8Y",
+      "https://accumarklabs.com/accuverify/?accuverify_code=2DFT-K7SS",
+      "https://accumarklabs.com/accuverify/?accuverify_code=SSH3-8934",
+      "https://accumarklabs.com/accuverify/?accuverify_code=KC9C-NPHQ",
+      "https://accumarklabs.com/accuverify/?accuverify_code=EZML-JZB9",
+      "https://accumarklabs.com/accuverify/?accuverify_code=UZ8K-VSDL",
+      "https://accumarklabs.com/accuverify/?accuverify_code=S8P9-WW3U",
+      "https://accumarklabs.com/accuverify/?accuverify_code=WU7E-4SEZ"
+    ],
+    "notes": "Read-only desk audit on 2027-01-02 using 10 bestseller AccuVerify codes supplied by Biolinx Labs (all 10 verified HTTP 200 on accumarklabs.com/accuverify naming Biolinx Labs) plus live catalog JSON-LD prices and shipping/terms pages. Blend COA A6GU-ZY8S (BPC-157/TB-500 10mg, lot 5615, 98.63% purity, 9.73 mg total) is indexed under blendReports and counted in coaStats (10 opened, 10 portal-verified). No test order was placed.",
+    "readAt": "2027-01-02",
+    "rank": 8
+  },
+  {
     "slug": "ion-peptide",
     "name": "Ion Peptide",
     "shopUrl": "https://ionpeptide.com/",
@@ -4706,7 +5234,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 8
+    "rank": 9
   },
   {
     "slug": "nextself-labs",
@@ -5340,7 +5868,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 9
+    "rank": 10
   },
   {
     "slug": "particle-peptides",
@@ -5826,7 +6354,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 10,
+    "rank": 11,
     "pricesExcludeVat": true
   },
   {
@@ -6212,7 +6740,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 11
+    "rank": 12
   },
   {
     "slug": "purity-forge-labs",
@@ -6707,7 +7235,7 @@
       "https://portal.ils-lab.com/verify/mBXip8mx5nCZtY5R"
     ],
     "readAt": "2026-12-28",
-    "rank": 12
+    "rank": 13
   },
   {
     "slug": "elyvera",
@@ -7029,7 +7557,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 13
+    "rank": 14
   },
   {
     "slug": "novacell-peptides",
@@ -7288,7 +7816,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 14
+    "rank": 15
   },
   {
     "slug": "certa-peptides",
@@ -8031,7 +8559,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 15
+    "rank": 16
   },
   {
     "slug": "helion-research",
@@ -8371,7 +8899,7 @@
         "note": "published on coa.html; GLOW 70mg not currently listed in live 11-item products.json catalog"
       }
     ],
-    "rank": 16
+    "rank": 17
   },
   {
     "slug": "renuvia-labs",
@@ -8803,7 +9331,7 @@
       "https://coas.freedomdiagnosticstesting.com/Renu2610291411.pdf"
     ],
     "readAt": "2026-12-30",
-    "rank": 17
+    "rank": 18
   },
   {
     "slug": "peptidprofi",
@@ -9454,7 +9982,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 18
+    "rank": 19
   },
   {
     "slug": "simple-peptide",
@@ -9690,7 +10218,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 19
+    "rank": 20
   },
   {
     "slug": "bluum-peptides",
@@ -9915,7 +10443,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 20
+    "rank": 21
   },
   {
     "slug": "ez-peptides",
@@ -10477,7 +11005,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 21
+    "rank": 22
   },
   {
     "slug": "ghostlabz-research",
@@ -11355,7 +11883,7 @@
         "note": "values as shown on the shop page (shop copy)"
       }
     ],
-    "rank": 22
+    "rank": 23
   },
   {
     "slug": "glowing-peptides",
@@ -11610,7 +12138,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 23
+    "rank": 24
   },
   {
     "slug": "peptid24",
@@ -12224,7 +12752,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 24
+    "rank": 25
   },
   {
     "slug": "purple-peptides",
@@ -13221,7 +13749,7 @@
       "https://purplepeptides.net/coas/dsip"
     ],
     "readAt": "2026-12-29",
-    "rank": 25
+    "rank": 26
   },
   {
     "slug": "ascension-peptides",
@@ -13808,7 +14336,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 26
+    "rank": 27
   },
   {
     "slug": "avellon-peptides",
@@ -14302,7 +14830,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 27
+    "rank": 28
   },
   {
     "slug": "biolongevity-labs",
@@ -14669,7 +15197,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 28
+    "rank": 29
   },
   {
     "slug": "core-peptides",
@@ -15351,7 +15879,7 @@
         "note": "shop states >99% purity by HPLC"
       }
     ],
-    "rank": 29
+    "rank": 30
   },
   {
     "slug": "mizan-supply",
@@ -15519,7 +16047,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 30
+    "rank": 31
   },
   {
     "slug": "primal-peptides",
@@ -15777,7 +16305,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 31
+    "rank": 32
   },
   {
     "slug": "real-peptides",
@@ -16435,7 +16963,7 @@
         "readAt": "2026-11-21"
       }
     ],
-    "rank": 32
+    "rank": 33
   },
   {
     "slug": "bioboostx",
@@ -16722,7 +17250,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 33
+    "rank": 34
   },
   {
     "slug": "molequa",
@@ -17366,7 +17894,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 34
+    "rank": 35
   },
   {
     "slug": "drakon-peptides",
@@ -17575,7 +18103,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 35
+    "rank": 36
   },
   {
     "slug": "genesis-peptides",
@@ -18156,7 +18684,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 36
+    "rank": 37
   },
   {
     "slug": "tmpl",
@@ -18365,7 +18893,7 @@
       "https://coas.freedomdiagnosticstesting.com/Opti2611231005.pdf"
     ],
     "readAt": "2026-12-30",
-    "rank": 37
+    "rank": 38
   },
   {
     "slug": "limitless-life-nootropics",
@@ -18659,7 +19187,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 38
+    "rank": 39
   },
   {
     "slug": "oxygenlab",
@@ -19421,7 +19949,7 @@
       "https://coas.freedomdiagnosticstesting.com/JBL2609100504.pdf"
     ],
     "readAt": "2026-12-30",
-    "rank": 39
+    "rank": 40
   },
   {
     "slug": "penguin-peptides",
@@ -19618,7 +20146,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 40
+    "rank": 41
   },
   {
     "slug": "purified-peptide",
@@ -20211,7 +20739,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 41
+    "rank": 42
   },
   {
     "slug": "evervial",
@@ -20940,7 +21468,7 @@
         "note": "Manufacturer-ordered Janoshik report lists GHK-Cu 47.84 mg + BPC-157 9.46 mg + TB-500 (TB4) 9.12 mg (66.42 mg combined)."
       }
     ],
-    "rank": 42
+    "rank": 43
   },
   {
     "slug": "fit-peptides",
@@ -21150,7 +21678,7 @@
     ],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 43
+    "rank": 44
   },
   {
     "slug": "pure-peptides",
@@ -21667,7 +22195,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 44
+    "rank": 45
   },
   {
     "slug": "white-label-labs",
@@ -21972,7 +22500,7 @@
         "note": "Freedom Diagnostics reports 5.12 mg Ipamorelin and 5.71 mg CJC-1295 (10.83 mg combined)"
       }
     ],
-    "rank": 45
+    "rank": 46
   },
   {
     "slug": "peptides-eu",
@@ -22602,7 +23130,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 46
+    "rank": 47
   },
   {
     "slug": "cenexa-labs",
@@ -23198,7 +23726,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 47
+    "rank": 48
   },
   {
     "slug": "onyx-peptides",
@@ -23527,7 +24055,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 48
+    "rank": 49
   },
   {
     "slug": "biotech-peptides",
@@ -23955,7 +24483,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 49
+    "rank": 50
   },
   {
     "slug": "glacier-aminos",
@@ -24184,7 +24712,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 50
+    "rank": 51
   },
   {
     "slug": "pepup-performance",
@@ -24572,7 +25100,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 51
+    "rank": 52
   },
   {
     "slug": "modern-aminos",
@@ -24832,7 +25360,7 @@
       }
     ],
     "blendReports": [],
-    "rank": 52
+    "rank": 53
   },
   {
     "slug": "biolab-shop",
@@ -25015,7 +25543,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 53
+    "rank": 54
   },
   {
     "slug": "pen-peptide",
@@ -25440,7 +25968,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 54
+    "rank": 55
   },
   {
     "slug": "peptide-pro",
@@ -25521,7 +26049,7 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 55
+    "rank": 56
   },
   {
     "slug": "nordic-peptides",
@@ -25874,6 +26402,6 @@
     "panelLabels": [],
     "blendProducts": [],
     "blendReports": [],
-    "rank": 56
+    "rank": 57
   }
 ]
